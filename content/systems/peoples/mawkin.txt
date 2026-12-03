@@ -8,6 +8,7 @@ authority: character-decisions > Mixed ancestry
 authority: spec-orcs > Ancestry and build rules
 authority: gameplay-decisions > 2026-11-23: mechanics review answers
 authority: dommer-decisions > 2026-11-22: the other peoples' names
+attached: planner | Open the character planner
 
 == summary
 The Mawkin are playable people of mixed blood, always exactly half Titanid and half human, who have no homeland that recognizes them. Mawkin towns are meant to be neutral markets that take everyone on ordinary terms.

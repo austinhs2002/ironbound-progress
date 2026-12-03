@@ -75,7 +75,7 @@ box-shadow:0 0 0 3px var(--card),0 0 0 4px var(--pen),0 14px 30px rgba(50,35,20,
 @media (prefers-reduced-motion:reduce){.an .art,.card{animation:none}.layer.ease{transition:none}}
 @media (max-width:640px){h1{font-size:1.3rem;letter-spacing:.08em}.over{font-size:.76rem}.lab{font-size:15.5px}.lab.small,.lab.sea{font-size:12px}}
 </style><link rel="stylesheet" href="../map-theme.css"><script src="../theme.js"></script></head><body><main>
-<header><label class="theme-choice" hidden>Theme <select aria-label="Colour theme"><option value="light">Light</option><option value="dark">Dark</option><option value="system">System</option></select></label>
+<header><div class="map-nav"><a href="../creatures.html#where-they-live">Back to animal habitats</a><label class="theme-choice" hidden>Theme <select aria-label="Colour theme"><option value="light">Light</option><option value="dark">Dark</option><option value="system">System</option></select></label></div>
 <p class="over">Middlerealm</p>
 <h1>The Fauna of the Lands</h1>
 <p class="sub">A chart of each land and the creatures found in it. Select a creature for its notes, or a land to see all that live there.</p>
@@ -204,4 +204,4 @@ function count() { const all = view.classList.contains("all"); let n = 0;
   toks.forEach(([a, b]) => { if ((kind === "all" || a.kind === kind) && (all || a.first)) n++; });
   document.getElementById("count").textContent = n + " of " + toks.length + " shown" + (all ? "" : "; choose a land to see the rest"); }
 filter();
-</script></body></html>
+</script><script src="../map-lands.js"></script></body></html>

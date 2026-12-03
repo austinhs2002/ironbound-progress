@@ -6,6 +6,7 @@ order: 90
 updated: 2026-11-22
 authority: spec-dwarves
 authority: dommer-decisions > The whole world
+attached: planner | Open the character planner
 
 == summary
 There are three dwarf peoples: the stocky Khazan of the mountains, the shaggy Frioden of the cold north, and the Iwami, who live far underground and rarely come up. They are about as different from one another as the human peoples, and all three can have children together.

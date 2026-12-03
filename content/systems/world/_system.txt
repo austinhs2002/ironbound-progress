@@ -1,7 +1,7 @@
 title: World
 icon: 🌍
 order: 10
-line: A ring of lands around an enclosed sea and a central wasteland. The western peninsula, where play begins, is planned in detail.
+line: You can walk the riverbanks around River Yard today. Beyond the village, the planned world stretches from Skaldan’s fjords to the jungles of Wuri.
 home: world-plan
 home: world-outline
 home: dommer-decisions
@@ -25,3 +25,9 @@ The world is a ring of lands around two central things: an enclosed sea, and bes
 The animals and where they live are in [[creatures/where-they-live]], and are not repeated here.
 
 **Standing.** The installed game is a square about 3 km on a side, and only part of it is built: River Yard, the land south of it and a stretch downstream. The continent is a plan. Day and night, travel on foot and mount, a small discovery map, readable lore and one errand that earns standing are in the game. Weather, cold and heat, towns, guards, the law and the mountain are not.
+
+== routes
+Around River Yard | Follow the river, take an errand or leave the road on horseback. | walkable-land travel errand discovery-map readable-lore standing combat-what-you-pass
+Across Tarania | Find the capital, the mountain and the roads between settlements. | tarania hochtaran rivers-roads taranis towns-villages houses watch-towers sacred-places burial-ground law-by-land combat-frontier-camps
+Beyond the Middle Sea | Follow the sea routes to the other lands and the Elven shore. | seas-doors-journeys elven-shore building-other-lands world-edges
+Out in the wild | See how rain, stone, water and light shape a journey. | day-night-weather cold-and-heat ground-forest-fields water-look steep-ground light-and-air materials-rare-places

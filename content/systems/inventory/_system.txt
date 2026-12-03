@@ -1,7 +1,7 @@
 title: Inventory
 icon: 🎒
 order: 70
-line: What you can carry, in what, and what it costs you. One rock in one slot is the measure of everything.
+line: A frame pack full of rock can leave an ordinary character too heavily loaded to sprint. Both the pack and what you put in it count.
 home: none | it is spread across the stats, creatures, food, armour and interface designs
 
 == summary
@@ -23,3 +23,9 @@ Carrying things is meant to be a real decision. Space is measured in slots, wher
 Nothing on this page is designed here. Where two files disagree, the page shows both with their dates and does not pick, except that a newer decision by the developer wins over an older one.
 
 **Standing.** Much of this is in the installed game: carried weight and its load rules, turning and swimming under weight, one rock to a slot, four slots with no pack, a small sack from the storekeeper and a frame pack to buy, the bank and the road chest, and horses, donkeys, carts and hauling a hunted animal. Not there: three of the five packs cannot be obtained, the pack sizes decided Nov 30 are not in, and the newer coinage is not built. A concept marked as partly in the game says which part.
+
+== opening
+## Compare the packs
+Slot totals include the four you have without a pack. You can get the small sack and frame pack today. The game also holds slot counts for packs you can’t get yet.
+
+[Loads for different characters](#packs--numbers) · [Carrying limits](#carry--numbers)

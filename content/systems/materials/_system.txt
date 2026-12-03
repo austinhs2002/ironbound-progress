@@ -1,7 +1,7 @@
 title: Materials and crafting
 icon: ⛏️
 order: 80
-line: Rock types, the ores and metals they give, and the chain from mining to crafting and trade.
+line: Start with a piece of rock. Where you break it down changes what you carry all the way home.
 home: materials
 home: dragons-proposal
 
@@ -25,3 +25,23 @@ What the world is made of and what can be made from it: rocks, ores, metals and 
 **The resource chain it rests on** (intended): mining collects rock from a limited source, extraction happens only at structures and makes ores and intermediates, refining makes metals and alloys, and crafting makes goods.
 
 Related pages elsewhere: [[armour/materials-forms|armour materials]], [[armour/crafted-pieces|crafted armour pieces]], [[creatures/butchery|animal materials]], [[creatures/dragon-rewards|what dragons give]] and [[inventory/money|coins]].
+
+== opening
+## Break it down in the field
+The planned portable extractor is slow. You stay beside the rock while it works, then carry home only the ore.
+
+**2 frame-pack loads** of ore in the worked example for a full steel kit.
+
+[Field extraction and loads](#extracting--numbers)
+
+## Haul it into town
+Carry the whole rock back to a faster extractor. River Yard already has an extractor, a furnace and a work table.
+
+**10 frame-pack loads** of whole rock for the same steel kit.
+
+[From ore to finished gear](#extracting)
+
+== routes
+Rock, ore and metal | Identify a rock and look up what it can yield. | rock-types finds ores metals tungsteel mythril rare-places
+From mining to a finished piece | Work through mining, extracting and crafting, or use the stone whole. | mining extracting crafting whole-stones stone-and-bone dragon-gear combat-crafted-weapons combat-wear-and-repair world-errand
+Trade | Exchange goods with another player or use a broker. | player-trade broker

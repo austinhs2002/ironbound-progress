@@ -22,14 +22,7 @@ There are five packs, from a small sack to a great frame pack. A pack's space is
 
 **The five packs** (the installed game is read from its code):
 
-| Pack | Slots in all | In the game today | Can you get it? | Weight | The pack adds |
-|---|---:|---:|---|---:|---:|
-| None | 4 | 4 | | | |
-| Small sack | 8 | 8 | yes: the storekeeper gives one, once | 1 kg | 4 |
-| Satchel | 12 | 12 | not yet | 2 kg | 8 |
-| Backpack | 24 | 28 | not yet | 4 kg | 20 |
-| Frame pack | 73 | 77 | yes: a vendor sells it for 20 silver | 8 kg | 69 |
-| Great frame pack | 146 | 150 | not yet | 16 kg | 142 |
+[Compare the pack sizes](#pack-sizes).
 
 "Slots in all" is the decided total and counts the 4 bare slots.
 
@@ -58,3 +51,13 @@ Nov 12, 2026 | "it can retain the name and we can just look for an 'even larger 
 
 == history
 - **Until Nov 30, in the stats file:** a pack's slots replaced the bare ones: 4, 8, 24, 73 and 146, with 2 bare.
+
+== comparison
+| Pack | Slots in all | In the game today | Can you get it? | Weight | The pack adds |
+|---|---:|---:|---|---:|---:|
+| None | 4 | 4 | | | |
+| Small sack | 8 | 8 | yes: the storekeeper gives one, once | 1 kg | 4 |
+| Satchel | 12 | 12 | not yet | 2 kg | 8 |
+| Backpack | 24 | 28 | not yet | 4 kg | 20 |
+| Frame pack | 73 | 77 | yes: a vendor sells it for 20 silver | 8 kg | 69 |
+| Great frame pack | 146 | 150 | not yet | 16 kg | 142 |

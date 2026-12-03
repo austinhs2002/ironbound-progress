@@ -20,16 +20,16 @@ Each land has its own animals, living ones and ones lost to the real world not l
 
 | Land | Alive today | Extinct in our world |
 |---|---|---|
-| Nubia (savannah and the Kandake) | Elephant, lion, leopard, giraffe, buffalo, crocodile, ostrich, hyena, hippo, big rhino | Giant long-horned buffalo |
-| The desert | Camel, oryx | Giant camel |
-| Wuri (jungle) | Forest elephant, gorilla, leopard, crocodile, hippo, big rhino (less often) | Giant ape |
-| Mashi | Asian elephant, tiger, panda, a smaller rhino | Stegodon, giant Asian straight-tusked elephant |
-| Yurtan (steppe) | Saiga antelope, wild horse, bison, a mildly smaller rhino (uncommon) | Woolly mammoth, cave lion, cave hyena, the "Siberian unicorn" |
-| Skaldan and Frioden | Moose, reindeer, musk ox, polar bear | Woolly mammoth, cave bear |
-| Dornhald's Spine | Snow leopard, yak, ibex | |
-| Tarania | Bison, and the first animals | Aurochs, giant deer |
-| The Wasteland | | Giant monitor lizard, and the dinosaurs below |
-| The Elven Land | | Straight-tusked elephant, scimitar-toothed cat, giant ground sloth, Sivatherium, Paraceratherium, Borson's mastodon, giant pangolin |
+| [Nubia](attach/animal-map.html#land-nubia-and-the-desert) (savannah and the Kandake) | Elephant, lion, leopard, giraffe, buffalo, crocodile, ostrich, hyena, hippo, big rhino | Giant long-horned buffalo |
+| [The desert](attach/animal-map.html#land-nubia-and-the-desert) | Camel, oryx | Giant camel |
+| [Wuri](attach/animal-map.html#land-wuri) (jungle) | Forest elephant, gorilla, leopard, crocodile, hippo, big rhino (less often) | Giant ape |
+| [Mashi](attach/animal-map.html#land-mashi) | Asian elephant, tiger, panda, a smaller rhino | Stegodon, giant Asian straight-tusked elephant |
+| [Yurtan](attach/animal-map.html#land-yurtan) (steppe) | Saiga antelope, wild horse, bison, a mildly smaller rhino (uncommon) | Woolly mammoth, cave lion, cave hyena, the "Siberian unicorn" |
+| [Skaldan](attach/animal-map.html#land-skaldan) and Frioden | Moose, reindeer, musk ox, polar bear | Woolly mammoth, cave bear |
+| [Dornhald's Spine](attach/animal-map.html#land-the-spine) | Snow leopard, yak, ibex | |
+| [Tarania](attach/animal-map.html#land-tarania) | Bison, and the first animals | Aurochs, giant deer |
+| [The Wasteland](attach/animal-map.html#land-the-wasteland) | | Giant monitor lizard, and the dinosaurs below |
+| [The Elven Land](attach/animal-map.html#land-the-elven-land) | | Straight-tusked elephant, scimitar-toothed cat, giant ground sloth, Sivatherium, Paraceratherium, Borson's mastodon, giant pangolin |
 
 Approved means these animals belong to these lands. For most of them behaviour, numbers, taming and what they give are not yet decided. Where each sits inside its land is a first placing by habitat on the map, not a decision.
 

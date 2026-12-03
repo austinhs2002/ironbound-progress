@@ -1,7 +1,7 @@
 title: Armour
 icon: 🛡️
 order: 50
-line: Worn in layers as it really was: gambeson, mail, plate. Only the outer layer is drawn.
+line: A gambeson, a shirt of mail, a shell of steel. In the planned armour system you see the outside, but each layer you wear counts.
 home: armour-plan
 
 == summary
@@ -11,3 +11,12 @@ Armour is worn in layers, the way people really dressed for a fight: padding, th
 **Standing.** The layered system is not built, and no player can wear any armour today. The installed game's code already holds armour materials with weights and resistances, and the Nov 7 capacity rule, but nothing gives armour to a player. Weight-based turning, swimming and sinking are in the game. The plan was written Nov 9, 2026 and its questions were answered Nov 10. A newer direction of Nov 12 wins over the plan's older parts. Four decisions of Nov 23 (layers combine into one value per body part; the reference table; a gambeson is needed under plate only; the tier between leather and bronze) and the Nov 30 confirmation that mail under plate is optional, are recorded in the decisions file and are **not yet written into the plan**. Until they are, the two files read differently, and the concepts below say where.
 
 **What it rests on.** The plan checks every layer against what was really worn, era by era, from Greek bronze to 1600s cavalry. The numbers for armour capacity and speed are kept with the stats, not here.
+
+== demo
+Gambeson | Quilted padding can be worn on its own. It also forms the foundation for plate.
+Mail | Here a shirt of mail sits over the gambeson. Mail can also be worn on its own.
+Plate | Plate needs a gambeson underneath. In this example the wearer has kept the mail between them.
+
+== routes
+Wearing armour | How layers fit together, what shows and how they protect you. | layers protection crafted-pieces materials-forms
+Weights and penalties | Compare kits, movement, swimming and casting in armour. | weights capacity-speed turning-swimming magic-armour-casting combat-wear-and-repair

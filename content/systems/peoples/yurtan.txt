@@ -6,6 +6,7 @@ order: 60
 updated: 2026-11-10
 authority: spec-peoples
 authority: dommer-decisions > The whole world
+attached: planner | Open the character planner
 
 == summary
 The Yurtan are a widely travelling human people of steppe and forest, more on the move than any other. Their largest city is Merv, and their guarded outposts are better supplied than other empires', with traders, farms and cattle close by. They have no named state, on purpose. You can play one today, though their land is not built yet.

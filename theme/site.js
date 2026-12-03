@@ -1,13 +1,22 @@
 // Keep native disclosure controls usable when opening the site from disk.
 const full = document.querySelector("#full");
 const notes = document.querySelector(".chapter-notes");
+const atlas = document.querySelector(".atlas");
+const updateAtlas = atlas ? bindAtlas(atlas) : null;
+const chapterFolds = document.querySelectorAll(".world-route, .world-more, .board-drawer");
+function updateReadingView() {
+  for (const fold of chapterFolds) fold.open = full.checked;
+  updateAtlas?.();
+}
 if (full) {
   try {
     full.checked = localStorage.getItem("ib-full") === "1";
   } catch { /* Storage is optional for local files. */ }
   if (notes && full.checked) notes.open = true;
+  updateReadingView();
   full.addEventListener("change", () => {
     if (notes) notes.open = full.checked;
+    updateReadingView();
     try {
       localStorage.setItem("ib-full", full.checked ? "1" : "0");
     } catch { /* The current page still responds. */ }
@@ -26,6 +35,7 @@ function revealTarget() {
   if (location.hash === "#full" && full) {
     full.checked = true;
     if (notes) notes.open = true;
+    updateReadingView();
     return;
   }
   let id;
@@ -38,11 +48,16 @@ function revealTarget() {
   for (let el = target; el; el = el.parentElement) {
     if (el.tagName === "DETAILS") el.open = true;
   }
-  const position = target.classList.contains("numbers") && entry ? entry : target;
-  position.scrollIntoView();
+  target.scrollIntoView();
 }
 addEventListener("hashchange", revealTarget);
 addEventListener("load", revealTarget);
+document.addEventListener("click", event => {
+  const a = event.target.closest("a[href]");
+  if (a && a.hash && a.href === location.href && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
+    revealTarget();
+  }
+});
 
 
 const finder = document.querySelector('.finder');
@@ -113,4 +128,53 @@ for (const filters of document.querySelectorAll('.board-filters')) {
   filters.hidden = false;
   filters.addEventListener('change', applyFilters);
   applyFilters();
+}
+
+// Ordinary fragment links and disclosures remain available without scripting.
+function bindAtlas(atlas) {
+  const picker = atlas.querySelector('.atlas-picker');
+  const select = picker.querySelector('select');
+  const cards = [...atlas.querySelectorAll('.land-card')];
+  const pins = [...atlas.querySelectorAll('.land-pin')];
+  const currentHash = () => cards.find(card => '#' + card.id === location.hash);
+  let active = currentHash() || cards[0];
+
+  function showLand(card) {
+    if (!card) return;
+    active = card;
+    select.value = card.id;
+    picker.hidden = full.checked;
+    for (const other of cards) {
+      other.hidden = !full.checked && other !== card;
+      other.open = !other.hidden;
+    }
+    for (const pin of pins) {
+      if (pin.hash === '#' + card.id) pin.setAttribute('aria-current', 'true');
+      else pin.removeAttribute('aria-current');
+    }
+  }
+
+  function choose(card) {
+    showLand(card);
+    if (location.hash !== '#' + card.id) {
+      try { history.pushState(null, '', '#' + card.id); }
+      catch { location.hash = card.id; }
+    }
+  }
+
+  select.addEventListener('change', () => choose(document.getElementById(select.value)));
+  for (const pin of pins) {
+    pin.addEventListener('click', event => {
+      if (event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      const card = document.getElementById(pin.hash.slice(1));
+      choose(card);
+      if (full.checked) card.scrollIntoView({block: 'nearest'});
+    });
+  }
+  // Restore the starting land when Back returns to the page's unselected view.
+  addEventListener('popstate', () => showLand(currentHash() || cards[0]));
+  addEventListener('hashchange', () => { if (currentHash()) showLand(currentHash()); });
+  atlas.classList.add('interactive');
+  return () => showLand(active);
 }

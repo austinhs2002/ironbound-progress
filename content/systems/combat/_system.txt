@@ -1,7 +1,7 @@
 title: Combat and weapons
 icon: ⚔️
 order: 40
-line: Aimed, readable melee, how your body moves, the weapon families, and the law around a fight.
+line: A practice opponent patrols outside River Yard. You can meet it in the game today.
 home: none | combat has no single design file; each concept names where its own rules are kept
 
 == summary
@@ -11,3 +11,20 @@ Fights are aimed and readable: you pick one of four directions to strike or guar
 - **Where things stand.** Directional melee, guarding, feinting, dodging, turn limits, stamina and the movement moves are in the installed game. Every player carries one longsword. There are no PvP rules and no death costs yet.
 - **Linked rules kept in other chapters:** armour layers and protection ([[armour/protection]], [[armour/layers]]), weight against turning and swimming ([[armour/turning-swimming]]), what you can carry ([[inventory/carry]]), losing goods at death ([[inventory/losing-it]]), fighting from the saddle ([[creatures/riding]]) and a mage caught at sword range ([[magic/mage-in-a-fight]]).
 - **Numbers.** "In the installed game" means going by its code as of Nov 30, 2026; nothing was run to confirm it. Other numbers are design numbers.
+
+== opening
+## At the sparring ground
+The opponent fights back once you hit it. If it falls, it’s back on its feet three seconds later for another round.
+
+[Meet the village sparring partner](#sparring-partner)
+
+## Your first exchange
+- Pick a direction, then [hold to charge and release to swing](#melee).
+- [Feint](#melee) to change your mind before the swing lands.
+- [Match the guard](#guard-parry) to catch the incoming blow.
+
+== routes
+A fight at River Yard | Practice, guard, dodge and see where your stamina goes. | sparring-partner melee guard-parry turning-in-a-fight dodge stamina body-in-a-fight fighting-players death
+Weapons and damage | Compare weapon families, shields, damage and wear. | weapon-families unarmed bows shields damage crafted-weapons wear-and-repair combat-skills stats-strength-rating stats-parry-and-strength
+Getting around | Move through water, over a fence or up a ladder. | walking-running crouch-prone jump-vault-climb ladders wading-swimming what-you-pass
+Crime and the law | Find out where a brawl is allowed and who can report a killing. | crime-and-flags murder-reports frontier-camps brawls world-law-by-land world-standing

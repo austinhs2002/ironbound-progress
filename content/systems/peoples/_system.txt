@@ -1,7 +1,7 @@
 title: Peoples and characters
 icon: 👥
 order: 20
-line: The peoples of the world, and how a character is made.
+line: Choose who you’ll play, or visit the lands the peoples call home.
 home: none | spread across the game's specifications and the character decisions
 attached: planner | Try the character planner
 == summary
@@ -13,3 +13,14 @@ The world holds humans, elves, dwarves and orcs, each in several peoples with th
 **What it rests on.** This chapter has no single design file. It is drawn from the specifications for peoples, dwarves, elves, orcs and the body, and from the dated decisions. Where a newer decision differs from a specification, the newer one is shown as current. Several peoples were renamed on Nov 22, 2026; this chapter uses the new names.
 
 The attribute formulas, skills and aptitudes are in the stats chapter, starting at [[stats/attributes]].
+
+== opening
+## Make a character
+Choose a people and a build, spend your points across six attributes, and pick four things you’re good at.
+
+[How character creation works](#creator)
+
+== routes
+Peoples and homelands | Visit the lands and meet the people with ties to them. | overview taranian skaldan nubian wuri yurtan mashi elves dwarves titanids spartoi mawkin
+Making a character | Choose ancestry, age, appearance and build. | creator mixed-ancestry age height-and-build looks
+Character reference | Compare point pools, body size and tolerance for heat and cold. | potential hit-body heat-and-cold

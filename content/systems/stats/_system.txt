@@ -1,7 +1,7 @@
 title: Stats and progression
 icon: 📊
 order: 30
-line: Attributes, skills learned from books, and the formulas behind every number.
+line: Look up what your attributes change, how skills are learned and the numbers behind a character’s movement.
 home: stat-formulas
 home: growth
 home: aptitudes
@@ -17,3 +17,7 @@ These are the numbers under everything: six attributes, what they give you, how 
 **What it rests on.** The stat formulas were settled with the developer on Nov 7, 2026. Labels in that file that say "proposed" record how a part started. Growth by town training and books was settled Nov 9, dice checks Nov 8, aptitudes changed Nov 10, and the spell numbers of Nov 10 are still a proposal. Newer decisions are shown over older text.
 
 Rules written in other chapters are linked and not repeated: [[inventory/carry|carrying]], [[inventory/packs|packs]], [[inventory/hauling|dragging bodies]], [[armour/capacity-speed|armour capacity]], [[armour/turning-swimming|turning and swimming]], [[creatures/taming|taming]] and [[creatures/companions|animals that follow you]]. Peoples, age, height and build are in [[peoples/potential]].
+
+== opening
+## Find a rule
+[How fast can I run?](#speed-jump--numbers) · [What does Strength do in a parry?](#parry-and-strength--numbers) · [What gives me more stamina?](#health-stamina--numbers) · [How do I learn from a book?](#skill-books)

@@ -8,6 +8,7 @@ authority: world-outline > 2. The world in one view
 authority: world-outline > 3. The lands
 authority: world-outline > 6. Judgement calls
 authority: spec-geography > Relative geography
+attached: animal-map | Animal map
 
 == summary
 The world is a ring of lands around an enclosed Middle Sea and, beside it, the dry Wasteland of the Orcs. Tarania, the western peninsula, is where play begins; Skaldan lies north, Yurtan runs east to a long dwarf mountain range with Mashi beyond it, Nubia, a desert and Wuri lie to the south, and the forested Elven Land sits in the south-west. It is about 101 km from west to east and 88 km from north to south, with about 4,300 km² of land.
@@ -19,20 +20,19 @@ about 2,700 m | the height the Spine rises to
 about 100 | players at once in the first smaller region
 more than 1,000 | players the long-term design aims at
 
-== detail
-| Land | People | Where and what | Named places |
-|---|---|---|---|
-| **Tarania** | Taranian | The western peninsula: temperate north, Mediterranean and savannah south; Hochtaran, 2,300 m | Taranis (capital) |
-| **Skaldan** | Skaldan | The cold north: a fjord coast that wraps round the north of Tarania, conifer and birch, upland fells. Its southern march reaches down to the Maw | Hemland (capital), Fjordsted (on the fjord coast nearest Tarania), Kaldung (the march town, the nearest city to the Maw) |
-| **Yurtan** | Yurtan | Frontier forests and a Mediterranean shore along the Middle Sea; then open steppe; cold forest in the north under the Spine; a second warm coast in the south | Merv (largest city, on the steppe river at the crossroads) |
-| **Dornhald's Spine** | Khazan, Frioden | A north to south range about 36 km long, to about 2,700 m. Khazan country is the temperate centre and south; Frioden is the snowy north, on a cape across the Frioden Bight from Skaldan | the dwarf places are not yet named |
-| **Mashi** | Mashi; Iwami deep below | A steep wet coast under the Spine, opening to a broader plain in the south | Mashi (the old city against the mountains), Guojing (capital) and Gohyang (its fishing sister town, close by on open land) |
-| **The Wasteland** | Titanids; the Spartoi enclave; Mawkin at the doors | Dry living wasteland, beige to dark grey, a scarp along its western shore, three volcanoes at the centre | not named |
-| **Nubia** | Nubian | The northern savannah on the Middle Sea's south shore and up the Kandake river | Kerma (near the river's mouth), Nepata (capital, mid-river), Meroe (upriver, at the desert's edge) |
-| **The desert** | none settled | Sand and stone between Nubia and Wuri, reaching the Wasteland's south-west door | |
-| **Wuri** | Wuri | Warm wet jungle under southern highlands, with savannah and desert reaches. The world's southern end | Wouri (capital) |
-| **The Elven Land** | Keldren, Saelren, Verathi | Old forest and jungle. Keldren hold the north-east coasts that face Tarania and Nubia; Saelren the interior with its mushroom groves; Verathi the south-west uplands and their shallow cave cities | the elven places are not yet named |
+== atlas
+Tarania | 38,34 | tarania | This western peninsula is where you begin. Its peak, [[world/hochtaran\|Hochtaran]], stands 2,300 m tall. Head south from the cooler north and you’ll find Mediterranean country and open savannah. | [[peoples/taranian\|Taranian]] | [[world/taranis\|Taranis]] is the capital.
+Skaldan | 54,15 | skaldan | Fjords wrap around the north of Tarania. Conifers and birches grow below the open fells. The southern march reaches the Maw. | [[peoples/skaldan\|Skaldan]] | Hemland is the capital. Fjordsted lies on the fjord coast nearest Tarania. Kaldung is the march town closest to the Maw.
+Yurtan | 74,29 | yurtan | From the Mediterranean shore of the Middle Sea, frontier forest gives way to open steppe. Cold forest grows beneath the Spine in the north. A second warm coast lies to the south. | [[peoples/yurtan\|Yurtan]] | Merv, the largest city, stands at a crossroads on the steppe river.
+Dornhald's Spine | 85,17 | the-spine | The mountains run north to south for about 36 km and reach about 2,700 m. The Khazan live in the temperate centre and south. Snowy Frioden sits across the Frioden Bight from Skaldan. | [[peoples/dwarves\|Khazan and Frioden]] | The dwarf settlements have yet to be named.
+Mashi | 91,46 | mashi | A steep, wet coast runs beneath the Spine and opens into a broad plain in the south. | [[peoples/mashi\|Mashi]] on the surface, [[peoples/dwarves\|Iwami]] deep below | The old city of Mashi stands against the mountains. Guojing, the capital, and Gohyang, its fishing sister town, stand close together on open land.
+The Wasteland | 72,57 | the-wasteland | Three volcanoes rise from a dry expanse of beige and dark grey. A steep bank runs along the western shore. | [[peoples/titanids\|Titanids]], a [[peoples/spartoi\|Spartoi]] enclave and [[peoples/mawkin\|Mawkin]] at the doors | Its settlements have yet to be named.
+Nubia | 50,66 | nubia-and-the-desert | The Kandake runs through savannah to the southern shore of the Middle Sea. Follow it inland and the grass gives way to desert. | [[peoples/nubian\|Nubian]] | Kerma stands near the river mouth. Nepata, the capital, is midway upriver. Meroe sits at the desert’s edge.
+The desert | 53,79 | nubia-and-the-desert | Sand and stone stretch between Nubia and Wuri, reaching the south-west door of the Wasteland. | No settled people |
+Wuri | 58,90 | wuri | Warm, wet jungle grows below the highlands at the southern end of the world. Savannah and desert reach into Wuri as well. | [[peoples/wuri\|Wuri]] | Wouri is the capital.
+The Elven Land | 22,65 | the-elven-land | Old forest and jungle cover the land. The Keldren coast faces Tarania and Nubia to the north-east. The Saelren live among mushroom groves inland, and the Verathi build shallow cave cities in the south-west uplands. | [[peoples/elves\|Keldren, Saelren and Verathi]] | The elven settlements have yet to be named.
 
+== detail
 **The states.** Yurtan has no named state, on purpose. The dwarf land is simply "the Khazan", and its state may be called an empire. Frioden is a kingdom. The Iwami are a guild state. The Taranian state is called the Dominion, sometimes also the Taranis or the Taranian Dominion.
 
 **Judgement calls**, where the written lore was silent or pulled two ways:

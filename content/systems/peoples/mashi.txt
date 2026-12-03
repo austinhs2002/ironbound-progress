@@ -5,6 +5,7 @@ note: partly in the game: can be created; their land is not built
 order: 70
 updated: 2026-10-13
 authority: spec-peoples
+attached: planner | Open the character planner
 
 == summary
 The Mashi are a sea-going human people of the Mashan Empire, whose capital Guojing stands by the ocean near the lively fishing town of Gohyang. Their older city, also called Mashi, is built tight against the mountains facing the sea. They have since spread toward the steppes. You can play one today, though their land is not built yet.

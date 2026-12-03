@@ -6,6 +6,7 @@ order: 50
 updated: 2026-11-22
 authority: spec-peoples
 authority: dommer-decisions > 2026-11-22: the other peoples' names
+attached: planner | Open the character planner
 
 == summary
 The Wuri are a human people of warm, wet jungle, whose Wouri Empire is ruled from the capital Wouri. Their country reaches into savannah and desert, and a land road across the desert links them to Nubia. Once conquered, they are free again. You can play one today, though their land is not built yet.

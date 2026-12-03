@@ -47,6 +47,14 @@ How the design site holds a system and a concept. `build.py` enforces everything
 | `== facts` | Optional. Up to five tiles shown at the top of the open line, so the key facts can be read at a glance. One line each: `value \| what it is`, for example `6 \| attributes` or `about 100 \| a strong score`. Keep the value to a few characters, and take every fact from the concept's own text |
 | `== board` | Optional. Shown at the top of the chapter as one row per thing, with a picture and a four-part bar. One line each: `picture \| name \| in the game (yes/no) \| shape \| texture \| movement \| passed as a whole (yes/no) \| note`. Shape, texture and movement are each `yes` (the developer passed it), `look` (a fix waits for the developer's look) or `work` (being worked on). Leave the note off rather than ending a line with a bar |
 
+Chapters with grouped browsing use `== routes` in the chapter file. Each line holds a group title, a short description and space-separated concept IDs, separated by pipes. A borrowed entry uses its chapter prefix, such as `combat-frontier-camps`. Ungrouped entries appear under “More to explore”.
+
+An optional `== opening` in a chapter file uses Markdown. Each level-two heading starts one entry point. Links can go to a concept, its detailed rules (`#concept-id--numbers`), or a route (`#route-` followed by the slug of its title). Armour and Interface also use `== demo` with three ordered rows of `label | description` for their illustrated states.
+
+The Peoples overview keeps its directory in `== roster`, one playability label and its concept links per row. The World atlas supplies the associated lands. Inventory keeps the full pack table in the packs concept’s `== comparison` section. The opening compares only empty weight and the two slot totals from that same table.
+
+The World concept that introduces the map uses `== atlas` for its lands. Each line holds six pipe-separated fields in this order: land name, map position (`x,y` as percentages from the top left), animal-map view ID without `land-`, landscape, people and named places. Leave the last field empty for an uninhabited land. Escape a pipe inside a people link as `\|`. The coordinates refer to the public base map in `theme/assets/world-atlas.jpg`. The concept’s summary, facts, authority and design history appear under “World size and design notes”.
+
 Chapter illustrations come from `theme/assets/chapters/<system-id>.jpg`. The contents and chapter opening share the same plate. Board portraits come from `theme/assets/animals/<name>.jpg`, using the lower-case animal name with punctuation and spaces collapsed to hyphens. The three original PNG portraits keep their existing filenames. A new row can still use its picture symbol until its illustration is ready.
 
 Links between concepts: `[[system/concept]]` or `[[system/concept|other words]]`. **checked**: the target must exist.

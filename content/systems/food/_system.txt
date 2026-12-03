@@ -1,7 +1,7 @@
 title: Food and drink
 icon: 🍲
 order: 90
-line: No hunger clock: better food refills more, and everything spoils.
+line: There’s no hunger clock. Food earns its place in your pack after a fight or a hard journey.
 home: food
 home: food-decisions
 
@@ -14,3 +14,24 @@ There is no hunger clock, so food is never a chore: you eat to win back what har
 **What it rests on** (intended): cooking follows plausible plants, grain, ingredients and tools, and a tool such as a spit improves the result. There is no magical superfood from absurd mixtures.
 
 **The animals' side** belongs to the creatures chapter: [[creatures/keeping-mounts|feeding a horse or donkey]], [[creatures/companions|feeding a companion]] and [[creatures/butchery|how much meat a body gives]]. Carried food is in [[inventory/food-in-the-pack]].
+
+== opening
+## By the fire
+Flint and wood are enough for a campfire. Cook a simple meal there. Bread, pies and layered stews need a kitchen.
+
+[Cooking at camp](#campfires)
+
+## On the road
+Raw meat keeps about a day in your pack. A roast lasts about two days, and smoked or salted meat can last three weeks.
+
+[What keeps](#keeping-times)
+
+## At the tavern
+The Common Room has beds upstairs and a bard in the evening. You can stop there for a long rest.
+
+[An evening at the tavern](#tavern)
+
+== routes
+Eating and recovery | See what a meal restores, how long it keeps and what happens if it spoils. | no-hunger eating rest keeping-times raw-and-spoiled food-and-medicine poisoned-food
+Cooking and brewing | Gather ingredients, light a fire and make food or drink. | ingredients campfires cooking land-dishes brewing drink
+At the Common Room | Hear the bard, rest upstairs, sell a dish or find out where brawling is allowed. | tavern bard tavern-menu combat-brawls

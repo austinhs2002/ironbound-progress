@@ -1,7 +1,7 @@
 title: Interface
 icon: 🖥️
 order: 120
-line: What a player sees and hears around the game: the screen, the windows, the keys, the settings, emotes and sound.
+line: Most of the screen belongs to the world. The game brings information forward when you have a reason to use it.
 home: ui-design
 home: ui-decisions
 
@@ -10,3 +10,13 @@ Interface covers what is on screen, how it looks, the keys and settings, and als
 
 == detail
 The interface design is a research and design paper from Nov 9. Newer decisions from play-tests stand over it. Its own proposals count as proposals here unless a decision in the developer's words covers them.
+
+== demo
+At rest | With both bars full, the sword away and no one in your sights, health and stamina shrink to two thin lines.
+Near a door | A prompt appears when there’s something you can do. F is the default use key.
+Sword drawn | The aim circle becomes a crosshair. The direction mark and charge bar show the next swing.
+
+== routes
+While you play | Read the HUD, aim at someone, use an emote or listen. | hud aim-and-target emotes sound chat-and-voice
+Controls and settings | Look up default keys, settings and the menu. | keys settings windows-and-menu
+Screens and windows | See how the pack, skills, trade and crafting windows are designed. | look title-screen skills-and-attributes pack-and-storage-windows trade-window crafting-windows

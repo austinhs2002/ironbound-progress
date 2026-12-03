@@ -7,6 +7,7 @@ updated: 2026-11-22
 authority: spec-orcs > Names and homeland
 authority: spec-orcs > Jurisdiction
 authority: dommer-decisions > 2026-11-22: the other peoples' names
+attached: planner | Open the character planner
 
 == summary
 Titanids are the playable orcs: green, strong and a little taller than humans, from a dry but living wasteland. Their wide lands are still under the decisive power of the much larger Spartoi. They are meant as a strong but narrow choice of character.

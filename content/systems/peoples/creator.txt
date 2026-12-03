@@ -8,6 +8,7 @@ authority: character-decisions > Characters: bodies and looks
 authority: progression-decisions > Progression
 authority: spec-attributes > Purchased and effective scores
 authority: ui-decisions
+attached: planner | Open the character planner
 
 == summary
 You make a character by choosing a people, then a body and face, spending a pool of points on six attributes, and picking four things you are good at. Sliders start spread to suit your people, with small arrows for single points, and a live preview shows what your choices give you. You can come back and change the character later.

@@ -5,6 +5,7 @@ note: partly in the game: can be created; their land is not built
 order: 40
 updated: 2026-11-07
 authority: spec-peoples
+attached: planner | Open the character planner
 
 == summary
 The Nubians are the human people of the Kingdom of Kush, ruled from Nepata on the northern savannah at the desert's edge. They were once the leading human power. You can play one today, though their land is not built yet.

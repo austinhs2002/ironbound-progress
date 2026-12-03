@@ -6,6 +6,7 @@ order: 20
 updated: 2026-11-22
 authority: spec-peoples
 authority: dommer-decisions > 2026-11-22: the people and land renamed
+attached: planner | Open the character planner
 
 == summary
 The Taranians are the human people of Tarania, ruled from the capital Taranis, and their state is the Dominion. Their country is forested and its climate varies widely, from dry savannah and sunny coasts to wet, cold woodland. Proud folk, they refused the elves' pact. You can play one today.

@@ -1,7 +1,7 @@
 title: Magic
 icon: ✨
 order: 60
-line: Book magic for everyone, and a costly commitment for those who want to be a real mage.
+line: In the magic design, a spell takes time. You’re slower while casting, and a hit can break your concentration.
 home: magic-outline
 
 == summary
@@ -13,3 +13,21 @@ Everyone's magic is book magic: a spellbook, a stone held as a focus, a few read
 **Half open.** What is still undecided sits under each concept below and on the [open questions](open.html) page. On Nov 23 a second round of decisions set how a lone mage fares in a fight and how the biggest spells work; the outline has not been rewritten to match them yet. The spell list itself does not exist.
 
 **What it replaces.** The older list of schools as skills in the game's specification, and the provisional spell formulas, which have to meet the new casting abilities (kept with the stats).
+
+== opening
+## Casting from a book
+- **Ready a spell.** Choose a few to keep ready. The others stay in the book.
+- **Hold a focus.** The stone sits in your off hand as you aim.
+- **Let the cast finish.** Bigger spells take longer to wind up.
+
+[How book magic works](#book-magic)
+
+## Choose a path
+A Wizard prepares a wide range of spells. A Sorcerer carries a few within them. The Divine keeps a book and takes vows.
+
+[Compare the three paths](#paths) · [The planned spell list](#spell-list)
+
+== routes
+Learning magic | Find out what the book, stones, points and abilities do. | book-magic stones abilities points materials-whole-stones
+Paths and spells | Look up the three paths, the dark practice and the work still open on spells. | paths dark-practice spell-list big-magic
+Casting under pressure | See how armour, close combat and attributes affect casting. | armour-casting mage-in-a-fight stats-magic-attributes stats-spell-numbers

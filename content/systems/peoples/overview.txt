@@ -21,14 +21,7 @@ Mawkin | half-orcs, human and Titanid, planned
 Spartoi | huge orcs, never playable
 
 == detail
-| Kind | Peoples | Can a player be one? |
-|---|---|---|
-| Humans | [[peoples/taranian\|Taranian]], [[peoples/skaldan\|Skaldan]], [[peoples/nubian\|Nubian]], [[peoples/wuri\|Wuri]], [[peoples/yurtan\|Yurtan]], [[peoples/mashi\|Mashi]] | Yes, and in the installed game |
-| [[peoples/elves\|Elves]] | Keldren, Saelren, Verathi | Planned; not in the game yet |
-| [[peoples/dwarves\|Dwarves]] | Khazan, Frioden, Iwami | Planned; not in the game yet |
-| Orcs | [[peoples/titanids\|Titanids]] | Planned; not in the game yet |
-| Half-orcs | [[peoples/mawkin\|Mawkin]] (human and Titanid) | Planned; not in the game yet |
-| Orcs | [[peoples/spartoi\|Spartoi]] | Never |
+[Meet the peoples](#meet-the-peoples) to see who you can play today. The three elf peoples are Keldren, Saelren and Verathi. The three dwarf peoples are Khazan, Frioden and Iwami.
 
 - The three elf peoples differ from one another about as much as the human peoples do, and so do the three dwarf peoples.
 - Humans mix among themselves, elves among themselves, and dwarves among themselves, in quarters, from at most four peoples. The Mawkin are always exactly half Titanid and half human. See [[peoples/mixed-ancestry]].
@@ -37,3 +30,8 @@ Spartoi | huge orcs, never playable
 
 == words
 Nov 22, 2026 | "My change is now Spartoi is the blue-grey Orcs. Titanids retain their name, and Mawkin become the half orcs." | on naming the peoples of the orc lands
+
+== roster
+Playable today | [[peoples/taranian|Taranian]] [[peoples/skaldan|Skaldan]] [[peoples/nubian|Nubian]] [[peoples/wuri|Wuri]] [[peoples/yurtan|Yurtan]] [[peoples/mashi|Mashi]]
+Planned for play | [[peoples/elves|Elves]] [[peoples/dwarves|Dwarves]] [[peoples/titanids|Titanids]] [[peoples/mawkin|Mawkin]]
+Never playable | [[peoples/spartoi|Spartoi]]

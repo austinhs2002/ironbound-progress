@@ -6,6 +6,7 @@ order: 80
 updated: 2026-11-22
 authority: spec-elves
 authority: dommer-decisions
+attached: planner | Open the character planner
 
 == summary
 There are three elf peoples: the tall, orderly Keldren, the shorter and nimble Saelren, and the cave-city Verathi. Their land is forested and mythical, with jungles and extraordinary mushroom country. They are about as different from one another as the human peoples, and they can have children together.

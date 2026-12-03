@@ -6,6 +6,7 @@ order: 30
 updated: 2026-11-22
 authority: spec-peoples
 authority: dommer-decisions > 2026-11-22: the other peoples' names
+attached: planner | Open the character planner
 
 == summary
 The Skaldan are a hardy northern human people whose capital is Hemland, in a cold and cold-wet country of fjords. In build they are closest to the Taranians, and they can be taller than any other human people. You can play one today, though their land is not built yet.
