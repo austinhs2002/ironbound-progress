@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Ironbound design site builder.
+# Middlerealm design site builder.
 #
 # Why: the site's pages are built from small text files, so nobody edits HTML
 # and nothing large has to be read to change one. This script reads content/
@@ -384,7 +384,7 @@ def load_never():
 
 def load_site():
     head, sec = read_entry(CONTENT / "site.txt")
-    return {"name": one(head, "name", "Ironbound"),
+    return {"name": one(head, "name", "Middlerealm"),
             "tagline": one(head, "tagline"),
             "never": load_never(),
             "intro": sec.get("intro", ""), "detail": sec.get("detail", "")}
@@ -540,24 +540,6 @@ def sha(b):
 # The page is a ledger: a contents page, a chapter per system, and one entry per
 # concept with a status seal. Seals differ by shape as well as colour.
 
-# Opens whatever the address points at. It waits for the page to be read in,
-# because it sits above the content.
-SCRIPT = ("<script>(function(){var c=document.getElementById('full');if(!c)return;"
-          "try{if(localStorage.getItem('ib-full')==='1')c.checked=true;"
-          "c.addEventListener('change',function(){localStorage.setItem('ib-full',c.checked?'1':'0')})}"
-          "catch(e){}"
-          "function go(){var h=location.hash.slice(1);if(!h)return;"
-          "if(h==='full'){c.checked=true;return}"
-          "var t=document.getElementById(h);if(!t)return;var e=t.closest('.entry');"
-          "if(e){var m=e.querySelector('.morecb');if(m)m.checked=true;"
-          "if(t.closest('.numbers')){var n=e.querySelector('.numcb');if(n)n.checked=true;"
-          "var d=t.closest('details');if(d)d.open=true}"
-          "(t.classList.contains('numbers')?e:t).scrollIntoView()}"
-          "else if(t.closest('.dense')){c.checked=true;t.scrollIntoView()}}"
-          # again after loading: the browser's own jump to the address comes late
-          "document.addEventListener('DOMContentLoaded',go);addEventListener('hashchange',go);"
-          "addEventListener('load',function(){setTimeout(go,0)})})();</script>")
-
 # (mark, short label, what it means in the key)
 MARKS = []
 for _k, _label, _what in STATUSES:
@@ -661,6 +643,12 @@ def roman(n):
     return out
 
 
+THEME_CONTROL = ('<label class="theme-choice" hidden>Theme '
+                 '<select aria-label="Colour theme"><option value="light">Light</option>'
+                 '<option value="dark">Dark</option><option value="system">System</option>'
+                 '</select></label>')
+
+
 def page(site, systems, title, body, here="", up="", switch=True, desc=""):
     nav = []
     for s in systems:
@@ -674,18 +662,26 @@ def page(site, systems, title, body, here="", up="", switch=True, desc=""):
             ' title="Not yet filled in"' if not s["filled"] else "", esc(s["title"])))
     sw = ('<label for="full" class="switch" title="Switch between the overview and the full detail">'
           '<span class="sw-a">Overview</span><span class="sw-b">Full detail</span></label>') if switch else ""
+    favicon = '<link rel="icon" href="%sassets/middlerealm.ico">' % up
+    brand = ('<img class="logo-light" width="772" height="202" src="%sassets/middlerealm-logo-cobalt-on-light.svg" alt="%s">'
+             '<img class="logo-dark" width="772" height="202" src="%sassets/middlerealm-logo-one-colour-on-dark.svg" alt="%s">'
+             % (up, esc(site["name"]), up, esc(site["name"])))
     return "\n".join([
         "<!doctype html>", '<html lang="en">', "<head>", '<meta charset="utf-8">',
         '<meta name="viewport" content="width=device-width,initial-scale=1">',
         "<title>%s</title>" % esc(title if title == site["name"] else "%s - %s" % (title, site["name"])),
         '<meta name="description" content="%s">' % esc(desc or site["tagline"]),
-        '<link rel="stylesheet" href="%ssite.css">' % up, "</head>", "<body>",
-        ('<input type="checkbox" id="full" class="viewsw" aria-label="Show full detail">' + SCRIPT) if switch else "",
-        '<div class="wrap">', '<header class="top">',
-        '<a class="brand" href="%sindex.html">%s<span>design notes</span></a>' % (up, esc(site["name"])),
-        sw, "</header>",
-        '<nav class="systems" aria-label="Systems">%s</nav>' % "".join(nav),
-        "<main>", body, "</main>",
+        favicon, '<script src="%stheme.js"></script>' % up,
+        '<link rel="stylesheet" href="%ssite.css">' % up, '<script defer src="%ssite.js"></script>' % up,
+        "</head>", "<body>", '<a class="skip" href="#main">Skip to content</a>',
+        '<input type="checkbox" id="full" class="viewsw" aria-label="Show full detail">' if switch else "",
+        '<div class="wrap"><header class="top">',
+        '<a class="brand" href="%sindex.html">%s</a>' % (up, brand),
+        '<div class="mast-tools"><span class="mast-label">Design notes</span>' + THEME_CONTROL + '</div></header>',
+        '<div class="toolbar"><details class="chapters"><summary>Chapters</summary>'
+        '<nav class="systems" aria-label="Chapters"><a href="%sindex.html">Contents</a>%s'
+        '<a href="%sopen.html">Open questions</a></nav></details>%s</div>' % (up, "".join(nav), up, sw),
+        '<main id="main">', body, "</main>",
         '<footer><p>A view of the design, not the design itself: each system\'s own design file is the authority. '
         'Numbers are working numbers until they are in the game. What is marked as in the game comes from the installed game\'s code, not from a play-test.</p></footer>',
         "</div>", "</body>", "</html>", ""])
@@ -693,13 +689,40 @@ def page(site, systems, title, body, here="", up="", switch=True, desc=""):
 
 # -------------------------------------------------------------------- build
 
-def build(check_only=False):
+def build(check_only=False, review=False):
     site = load_site()
     sources = load_sources()
     systems = load_systems()
     sysmap = {s["id"]: s for s in systems}
     cmap = {(s["id"], c["id"]): c for s in systems for c in s["concepts"]}
     files = {}  # relative output path -> bytes
+
+    # Only these reviewed theme assets are packaged for the public site.
+    theme = ROOT / "theme"
+    assets = ["aurochs.png", "giant-beetle.png", "barghest.png"]
+    assets.extend(["middlerealm-logo-cobalt-on-light.svg", "middlerealm-logo-one-colour-on-dark.svg",
+                   "middlerealm.ico"])
+    for name in ["site.css", "site.js", "theme.js", "map-theme.css"] + ["assets/" + name for name in assets]:
+        path = theme / name
+        if not path.is_file():
+            err("Missing theme asset: " + name)
+            continue
+        files[name] = path.read_text(encoding="utf-8") if path.suffix in (".svg", ".css", ".js") else path.read_bytes()
+
+    def illustration(collection, subject):
+        # The renderer requests only art named by a public chapter or board row.
+        name = "assets/%s/%s.jpg" % (collection, slug(subject))
+        if name not in files:
+            path = theme / name
+            if not path.is_file():
+                return ""
+            files[name] = path.read_bytes()
+        return name
+
+    def chapter_plate(system):
+        if system["id"] == "creatures":
+            return "assets/giant-beetle.png"
+        return illustration("chapters", system["id"])
 
     # --- mirrors and attachments
     old_state = {}
@@ -753,6 +776,10 @@ def build(check_only=False):
                 text = ATTACH_SOURCE_LINE.sub("", raw.decode("utf-8", errors="replace").replace("\r\n", "\n"))
                 for old, new in load_rewrites():
                     text = re.sub(re.escape(old), lambda m, new=new: new, text, flags=re.I)
+                if sid == "animal-map" and name.endswith(".html"):
+                    text = text.replace("</head>", '<link rel="stylesheet" href="../map-theme.css">'
+                                        '<script src="../theme.js"></script></head>', 1)
+                    text = text.replace("<header>", "<header>" + THEME_CONTROL, 1)
                 found = PROJECT_PATH.search(text)
                 if found:
                     err("attached page '%s' names a project file or path (%s): it can't be published like that"
@@ -883,56 +910,57 @@ def build(check_only=False):
         d.append('<p class="meta">%s.</p>' % " &middot; ".join(meta))
         return "\n".join(d)
 
+
     def board_html(c):
-        """A '== board' section: one row per thing, a picture and a four-part bar.
-        Row: picture | name | in the game (yes/no) | shape | texture | movement | passed (yes/no) | note.
-        Shape, texture and movement are each 'yes' (passed), 'look' (a fix waits
-        for the developer's look) or 'work' (still being worked on)."""
-        said = {"yes": "passed", "look": "waiting for a look", "work": "being worked on"}
-        rows, tot = [], {"all": 0, "ok": 0, "looks": 0, "look": 0, "game": 0}
+        stages = ("Shape", "Texture", "Movement", "Passed")
+        words = {"yes": "Passed", "look": "In review", "work": "In progress", "pending": "Awaiting pass"}
+        rows = []
+        finished = coats = reviews = in_game = 0
         for r in split_rows(c["board"]):
-            if len(r) < 7 or any(x not in said for x in r[3:6]) or r[2] not in ("yes", "no") \
-                    or r[6] not in ("yes", "no"):
-                err("%s: a '== board' line is 'picture | name | yes/no | shape | texture | movement | yes/no | note' "
-                    "with yes, look or work for the three parts: %s" % (rel(c["file"]), " | ".join(r)))
+            if len(r) < 7 or any(x not in ("yes", "look", "work") for x in r[3:6]) \
+                    or r[2] not in ("yes", "no") or r[6] not in ("yes", "no"):
+                err("%s: invalid animal board row: %s" % (rel(c["file"]), " | ".join(r)))
                 continue
-            icon, name, game, parts, ok = r[0], r[1], r[2] == "yes", r[3:6], r[6] == "yes"
-            note = r[7] if len(r) > 7 else ""
-            tot["all"] += 1
-            tot["ok"] += ok
-            tot["looks"] += parts[0] == "yes" and parts[1] == "yes"
-            tot["look"] += "look" in parts
-            tot["game"] += game
-            label = "; ".join("%s %s" % (n, said[p]) for n, p in zip(("Shape", "Texture", "Movement"), parts))
-            label += "; passed by the developer" if ok else "; not yet passed as a whole"
-            segs = "".join('<i class="seg p%d s-%s" title="%s: %s"></i>' % (i, p, n, said[p])
-                           for i, (n, p) in enumerate(zip(("Shape", "Texture", "Movement"), parts)))
-            segs += '<i class="seg p3 s-%s" title="%s"></i>' % (
-                "yes" if ok else "work", "Passed by the developer" if ok else "Not yet passed as a whole")
-            rows.append('<li class="brow%s"><span class="bicon" aria-hidden="true">%s</span>'
-                        '<span class="bname">%s%s</span>'
-                        '<span class="bbar" role="img" aria-label="%s">%s</span>'
-                        '<span class="bnote">%s</span></li>'
-                        % (" done" if ok else "", esc(icon), esc(name),
-                           ' <small class="bin">in the game</small>' if game else "",
-                           esc(label), segs, Md(wikilink=wikilink).inline(note)))
+            icon, name = r[:2]
+            game = r[2] == "yes"
+            states = r[3:6] + ["yes" if r[6] == "yes" else "pending"]
+            finished += r[6] == "yes"
+            coats += r[3:5] == ["yes", "yes"]
+            reviews += "look" in states
+            in_game += game
+            cells = []
+            for stage, state in zip(stages, states):
+                cells.append('<span class="cell" role="img" aria-label="%s: %s" title="%s: %s">'
+                             '<small>%s</small><i class="seg s-%s"></i><span class="state">%s</span></span>'
+                             % (stage, words[state], stage, words[state], stage, state, words[state]))
+            portrait = illustration("animals", name) or "assets/" + slug(name) + ".png"
+            picture = ('<img class="portrait" src="%s" alt="" loading="lazy" width="144" height="94">' % portrait
+                       if portrait in files else '<span class="bicon" aria-hidden="true">%s</span>' % esc(icon))
+            note = Md(wikilink=wikilink).inline(r[7]) if len(r) > 7 else ""
+            rows.append('<li class="brow" data-game="%d" data-review="%d"><div class="animal">%s<div><h3>%s</h3>'
+                        '<small class="bin%s">%s</small></div></div><div class="stages">%s</div>'
+                        '<p class="bnote">%s</p></li>'
+                        % (game, "look" in states, picture, esc(name), " available" if game else "",
+                           "In the game" if game else "In development", "".join(cells), note))
         if not rows:
             return ""
-        key = ('<div class="bkey" aria-hidden="true">'
-               '<span><i class="seg p0 s-yes"></i>Shape</span>'
-               '<span><i class="seg p1 s-yes"></i>Texture</span>'
-               '<span><i class="seg p2 s-yes"></i>Movement</span>'
-               '<span><i class="seg p3 s-yes"></i>Passed by the developer</span>'
-               '<span class="bsep"></span>'
-               '<span><i class="seg pk s-yes"></i>passed</span>'
-               '<span><i class="seg pk s-look"></i>a fix is waiting for a look</span>'
-               '<span><i class="seg pk s-work"></i>being worked on</span></div>')
-        count = ("%d animals: %d finished and passed, %d with shape and texture passed, "
-                 "%d with a fix waiting for a look, %d in the game today."
-                 % (tot["all"], tot["ok"], tot["looks"], tot["look"], tot["game"]))
-        return ('<section class="board" id="%s-board"><h2>%s</h2><p class="bcount">%s</p>%s'
-                '<ol class="brows">%s</ol></section>'
-                % (c["id"], esc(c["title"]), count, key, "".join(rows)))
+        key = "".join('<span><i class="seg s-%s"></i>%s</span>' % (state, label)
+                      for state, label in words.items())
+        summary = "%d finished and passed, %d with shape and texture passed." % (finished, coats)
+        filters = ('<div class="board-filters" role="group" aria-label="Filter animals" hidden>'
+                   '<label><input type="checkbox" value="game"> In the game <b>%d</b></label>'
+                   '<label><input type="checkbox" value="review"> Awaiting review <b>%d</b></label>'
+                   '<span class="filter-count" role="status"></span></div>' % (in_game, reviews))
+        control = "words-" + c["id"]
+        return ('<section class="board" id="%s-board"><input class="board-switch" type="checkbox" '
+                'id="%s" aria-label="Show animal progress in words"><header class="boardtop"><div>'
+                '<h2>Animal progress</h2><span class="bcount">%d entries</span></div>'
+                '<label class="switch" for="%s"><span class="sw-a">Marks</span><span class="sw-b">Words</span></label>'
+                '</header><p class="board-summary">%s</p>%s<div class="bkey">%s</div>'
+                '<div class="boardhead" aria-hidden="true"><span>Animal</span><div class="stages">%s</div>'
+                '<span>Observation</span></div><ol class="brows">%s</ol></section>'
+                % (c["id"], control, len(rows), control, summary, filters, key,
+                   "".join("<span>%s</span>" % stage for stage in stages), "".join(rows)))
 
     def facts_html(c):
         """A '== facts' section: up to five tiles, 'value | what it is'."""
@@ -971,10 +999,10 @@ def build(check_only=False):
                 '<span class="opencount">%d still open</span>' % len(o) if o and not borrowed else "",
                 inline(lead), ' <span class="rest">%s</span>' % inline(tail) if tail else ""),
              '<div class="body">']
-        if c["facts"] and not borrowed:
-            h.append(facts_html(c))
         if len(paras) > 1:
             h.append('<div class="summary">%s</div>' % md("\n\n".join(paras[1:])))
+        if c["facts"] and not borrowed:
+            h.append(facts_html(c))
         if c["note"]:
             h.append('<p class="marginal">%s</p>' % esc(c["note"]))
         if borrowed:
@@ -1009,40 +1037,47 @@ def build(check_only=False):
     for number, s in enumerate(systems, 1):
         borrowed = [c for t in systems for c in t["concepts"] if s["id"] in c["also_in"]]
         s["borrowed"] = borrowed
-        b = ['<article class="book">']
-        if s["concepts"] or borrowed:
-            b.append(keyline())
-        b.append('<header class="chaphead"><p class="chapno">Chapter %s</p><h1>%s%s</h1><p class="chapline">%s</p>'
-                 % (roman(number), '<span class="hicon" aria-hidden="true">%s</span> ' % esc(s["icon"]) if s["icon"] else "",
-                    esc(s["title"]), Md().inline(s["line"])))
-        if s["concepts"]:
-            b.append('<p class="chaptally">%s<span>%s</span></p>' % (sbar(s["concepts"]), tally(s["concepts"])))
-        b.append("</header>")
-        if s["summary"]:
-            b.append('<div class="lede">%s</div>' % md(s["summary"]))
+        plate = chapter_plate(s)
+        art = '<img class="chapter-plate" src="%s" width="260" height="160" alt="">' % plate if plate else ""
+        b = ['<article class="book"><header class="chaphead%s"><div><p class="chapno">Chapter %s</p>'
+             '<h1>%s</h1></div><p class="chapline">%s</p>%s</header>'
+             % (" illustrated" if plate else "", roman(number), esc(s["title"]), Md().inline(s["line"]), art)]
+        if s["concepts"] or s["summary"] or s["detail"] or s["home"]:
+            b.append('<details class="chapter-notes"><summary>Chapter notes and progress</summary>')
+            if s["summary"]:
+                b.append('<div class="lede">%s</div>' % md(s["summary"]))
+            if s["concepts"]:
+                b.append('<p class="chaptally">%s<span>%s</span></p>' % (sbar(s["concepts"]), tally(s["concepts"])))
+                b.append(keyline())
+            if s["detail"]:
+                b.append('<div class="sysdetail">%s</div>' % md(s["detail"], idprefix="sys-"))
+            if s["home"]:
+                b.append('<p class="meta">Design file: %s.</p>' % home_html(s))
+            b.append('</details>')
         if s["attached"]:
             b.append('<p class="attach">%s</p>' % attached_html(s))
         if not s["filled"]:
             b.append('<p class="stub">Not yet written. The design exists; this chapter has not been written from it yet.</p>')
-        dd = []
-        if s["detail"]:
-            dd.append(md(s["detail"], idprefix="sys-"))
-        if s["home"]:
-            dd.append('<p class="meta">Design file: %s.</p>' % home_html(s))
-        if dd:
-            b.append('<div class="dense sysdetail">%s</div>' % "\n".join(dd))
-        for c in s["concepts"]:
-            if c["board"]:
-                b.append(board_html(c))
+        boards = [c for c in s["concepts"] if c["board"]]
+        if boards:
+            b.append('<a class="skip-board" href="#chapter-concepts">Jump to concepts</a>')
+        for c in boards:
+            b.append(board_html(c))
+        if s["concepts"] or borrowed:
+            b.append('<div class="reading" id="chapter-concepts">')
+            links = [(c["id"], c["title"]) for c in s["concepts"]]
+            links.extend((c["system"]["id"] + "-" + c["id"], c["title"]) for c in borrowed)
+            b.append('<details class="onpage"><summary>In this chapter</summary>'
+                     '<nav aria-label="In this chapter"><ol>%s</ol></nav></details>'
+                     % "".join('<li><a href="#%s">%s</a></li>' % (key, esc(title)) for key, title in links))
+            b.append('<div class="concepts">')
         if s["concepts"]:
-            b.append('<nav class="dense onpage" aria-label="In this chapter"><p>In this chapter</p><ol>%s</ol></nav>'
-                     % "".join('<li><a href="#%s">%s%s</a></li>'
-                               % (c["id"], seal(mark_of(c), 13, KEY_LABEL[mark_of(c)]), esc(c["title"]))
-                               for c in s["concepts"]))
             b.append('<div class="entries">%s</div>' % "\n".join(entry_html(c, c["id"]) for c in s["concepts"]))
         if borrowed:
             b.append('<h2 class="divider">Kept under other chapters</h2><div class="entries">%s</div>'
                      % "\n".join(entry_html(c, c["system"]["id"] + "-" + c["id"], borrowed=True) for c in borrowed))
+        if s["concepts"] or borrowed:
+            b.append('</div></div>')
         b.append('<p class="turn"><a href="index.html">Back to the contents</a></p></article>')
         for c in s["concepts"]:
             for r in open_rows(c):
@@ -1051,21 +1086,49 @@ def build(check_only=False):
 
     # --- front page: the contents
     allc = [c for s in systems for c in s["concepts"]]
-    b = ['<div class="hero"><h1>%s</h1><p class="tagline">%s</p><div class="lede">%s</div></div>'
-         % (esc(site["name"]), esc(site["tagline"]), md(site["intro"]))]
-    b.append('<div class="book">%s' % keyline())
-    newest = max((c["updated"] for c in allc if c["updated"]), default="")
-    if newest:
-        b.append('<p class="stamp">Newest decision recorded: %s. Nothing here promises a date.</p>' % nice_date(newest))
+    b = ['<header class="hero"><div><h1>Design notes</h1><p class="tagline">%s</p>'
+         '<div class="lede">%s</div></div><img class="cover-art" src="assets/aurochs.png" '
+         'alt="Ink illustration of an aurochs" width="480" height="320"></header>'
+         % (esc(site["tagline"]), md(site["intro"]))]
+    b.append('<div class="book">')
+    # Index only text from the public overview. Resolve concept links just as the entry renderer does.
+    search_items = []
+    def visible(text):
+        return html.unescape(re.sub("<[^>]+>", "", Md(wikilink=wikilink).inline(text)))
+
+    for c in allc:
+        chapter = c["system"]
+        first = " ".join(re.split(r"\n\s*\n", c["summary"].strip())[0].splitlines())
+        lead, _ = split_sentence(first)
+        search_items.append([c["title"], chapter["title"], chapter["id"] + ".html#" + c["id"],
+                             visible(lead), visible(c["summary"])])
+    payload = json.dumps(search_items, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+    b.append('<section class="finder" aria-labelledby="finder-title" hidden><h2 id="finder-title">'
+             '<label for="concept-query">Find a concept</label></h2><input type="search" id="concept-query" '
+             'placeholder="Search concepts and chapters" autocomplete="off" aria-controls="concept-results">'
+             '<p class="search-count" role="status"></p><ul id="concept-results" hidden></ul></section>'
+             '<script type="application/json" id="concept-index">%s</script>' % payload)
+    recent = sorted((c for c in allc if c["updated"]), key=lambda c: c["updated"], reverse=True)[:12]
+    if recent:
+        b.append('<section class="latest"><h2>Latest decisions</h2><ul>')
+        for c in recent[:3]:
+            chapter = c["system"]
+            b.append('<li><a href="%s.html#%s"><strong>%s</strong><span>%s</span>'
+                     '<time datetime="%s">%s</time></a></li>'
+                     % (chapter["id"], c["id"], esc(c["title"]), esc(chapter["title"]),
+                        esc(c["updated"]), nice_date(c["updated"])))
+        b.append('</ul></section>')
     b.append('<h2 class="contents">Contents</h2><ol class="toc">')
     for number, s in enumerate(systems, 1):
-        right = sbar(s["concepts"]) if s["concepts"] else '<span class="unwritten">not yet written</span>'
-        b.append('<li%s><a href="%s.html" title="%s"><span class="num">%s</span><span class="ticon" aria-hidden="true">%s</span>'
-                 '<span class="ttl">%s</span><span class="leader"></span>%s</a></li>'
-                 % ("" if s["concepts"] else ' class="blank"', s["id"], esc(plain(s["line"])),
-                    roman(number), esc(s["icon"]), esc(s["title"]), right))
+        unwritten = ' <small class="unwritten">Not yet written</small>' if not s["filled"] else ""
+        plate = chapter_plate(s)
+        thumb = ('<img class="toc-plate" src="%s" alt="" width="72" height="48" loading="lazy">' % plate
+                 if plate else "")
+        b.append('<li><a href="%s.html"><span class="num">%s</span><span class="toc-art">%s</span>'
+                 '<span class="toc-copy"><span class="ttl">%s</span>%s<span class="toc-line">%s</span></span></a></li>'
+                 % (s["id"], roman(number), thumb, esc(s["title"]), unwritten, esc(plain(s["line"]))))
     b.append("</ol>")
-    b.append('<details class="fold key"><summary>What the marks mean</summary><dl class="legend">')
+    b.append('<details class="fold key dense"><summary>What the marks mean</summary><dl class="legend">')
     for k, _, what in MARKS:
         b.append('<div><dt>%s%s</dt><dd>%s</dd></div>' % (seal(k, 18), KEY_LABEL[k], esc(what)))
     b.append("</dl></details></div>")
@@ -1079,10 +1142,9 @@ def build(check_only=False):
             sum(len(open_rows(c)) for c in s["concepts"])))
     d.append("</tbody></table></div>")
     d.append('<p><a href="open.html">All %d open questions</a></p>' % len(all_open))
-    recent = sorted([c for c in allc if c["updated"]], key=lambda c: c["updated"], reverse=True)[:12]
-    if recent:
-        d.append('<h2 class="sec">Latest decisions</h2><ul class="recent">')
-        for c in recent:
+    if recent[3:]:
+        d.append('<h2 class="sec">More recent decisions</h2><ul class="recent">')
+        for c in recent[3:]:
             d.append('<li><span class="when">%s</span> %s <a href="%s.html#%s">%s</a> <span class="in">%s</span></li>' % (
                 nice_date(c["updated"]), seal(mark_of(c), 14, KEY_LABEL[mark_of(c)]), c["system"]["id"], c["id"],
                 esc(c["title"]), esc(c["system"]["title"])))
@@ -1148,11 +1210,9 @@ def build(check_only=False):
         print("\nNothing was written. Fix the %d error%s above and run again." % (len(errors), "" if len(errors) == 1 else "s"))
         return 1
     if check_only:
-        print("Check passed: %d pages, %d warnings. Nothing written (--check)." % (len(files), len(warnings)))
+        print("Check passed: %d output files, %d warnings. Nothing written (--check)." % (len(files), len(warnings)))
         return 0
 
-    css = (ROOT / "theme" / "site.css").read_bytes()
-    files["site.css"] = css
     files[".nojekyll"] = b""
     wrote = 0
     for path, data in files.items():
@@ -1168,10 +1228,12 @@ def build(check_only=False):
                          for x in sources)]
     for sname in stale:
         print("warning: docs/%s is no longer produced by the build (left in place; move it out by hand)" % sname)
-    STATE.write_bytes((json.dumps(new_state, indent=1, sort_keys=True) + "\n").encode("utf-8"))
+    if not review:
+        STATE.write_bytes((json.dumps(new_state, indent=1, sort_keys=True) + "\n").encode("utf-8"))
     print("Built %d files (%d changed), %d concepts in %d systems, %d open questions, %d warnings."
           % (len(files), wrote, len(allc), sum(1 for s in systems if s["filled"]), len(all_open), len(warnings)))
-    keep_copy()
+    if not review:
+        keep_copy()
     return 0
 
 
@@ -1236,7 +1298,7 @@ def main():
     if "--backup" in args:  # after a commit made by hand
         keep_copy()
         return 0 if keep_bundle() else 1
-    rc = build()
+    rc = build(review="--review" in args)
     if rc == 0 and "--commit" in args:
         i = args.index("--commit")
         msg = args[i + 1] if i + 1 < len(args) else "Update the design site"

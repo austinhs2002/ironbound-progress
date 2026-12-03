@@ -1,0 +1,9 @@
+/* Keep the illustrated chart on its original paper in either reading theme. */
+.theme-choice{display:flex;align-items:center;justify-content:flex-end;gap:6px;font:600 13px system-ui,sans-serif}
+.theme-choice[hidden]{display:none}
+.theme-choice select{min-height:36px;padding:4px 8px;font:inherit;color:inherit;background:var(--paper);border:1px solid var(--line);border-radius:3px}
+:root[data-theme="dark"]{color-scheme:dark;--paper:#20221f;--ink:#eee9db;--pen:#ded7c6;--soft:#c0c2b4;--line:#55594f}
+:root[data-theme="dark"] body{background:var(--paper)}
+:root[data-theme="dark"] .chip:not([aria-pressed=true]){background:#2e312b}
+:root[data-theme="dark"] :is(.view,.tray){color-scheme:light;--paper:#e9dfc6;--ink:#2f241a;--pen:#3b2d21;--soft:#6a5946;--line:#b5a481}
+@media print{.theme-choice{display:none}}

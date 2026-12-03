@@ -1,11 +1,11 @@
 # The site's own words.
-name: Ironbound
+name: Middlerealm
 tagline: A first-person fantasy world, built by one developer. These are its ideas, system by system.
 
 == intro
-Ironbound is the working name of an online fantasy game in the making. It is meant to be a persistent medieval world seen through your character's own eyes, with moderate, meaningful magic, varied lands, distinct kingdoms, exploration, crafting, trade and full-loot conflict between players. Duels come first: fights are aimed and readable, and everything else has to keep them that way.
+Middlerealm is an online fantasy game in development. It is meant to be a persistent medieval world seen through your character's own eyes, with moderate, meaningful magic, varied lands, distinct kingdoms, exploration, crafting, trade and full-loot conflict between players. Duels come first: fights are aimed and readable, and everything else has to keep them that way.
 
-Each chapter below shows how far along it is, with one seal for each concept. Open a chapter and tap a line to read more, or switch to **Full detail** at the top for the numbers and the decisions behind them.
+Choose a chapter, then tap a concept to read its design and see how far along it is. **Full detail** opens every concept in the chapter.
 
 == detail
 **How to read the full detail.** Every concept names its authority: the design file where it is really kept. This site is a view of those files and never replaces them. A concept with no design file yet says so. Quoted words are the developer's own, with the date they were given. Numbers are working numbers until they are in the game.

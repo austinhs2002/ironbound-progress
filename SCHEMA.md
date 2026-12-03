@@ -7,7 +7,7 @@ How the design site holds a system and a concept. `build.py` enforces everything
 - A **system** is a folder in `content/systems/`. A **concept** is one small text file in it.
 - The site is laid out as a **ledger**: a contents page, a chapter per system, and one line per concept.
 - Every page has two layers. In the **friend's view** (Overview) a line is a status seal, the title, the **first sentence** of the summary and the status. It shows the concept's picture, the title, the status beside the title and the **first sentence** of the summary. One tap opens the rest: the summary, the note and the detail. The **full detail** switch opens everything, with the quotes and the history folded until tapped. The same file feeds both.
-- **The seals are the progress bars.** The contents page and each chapter show one seal per concept, counted from the `status:` lines. Seals differ by shape as well as colour.
+- **The seals are the progress bars.** The contents page shows each chapter’s one-line description. Inside a chapter the tally groups concepts by status, counted from the `status:` lines. Seals differ by shape as well as colour.
 - **The half seal** means "decided, and partly in the game". It is not a sixth status: the build shows it when `status:` is `decided` and `note:` **starts** with `partly in the game:`.
 - So the first sentence of a summary **must make sense on its own** and say what the concept is.
 - Do not point a reader at section numbers or places inside a design file ("the plan, section 2.2"): they cannot open it. Do say whose a line is when it matters to its standing ("the plan's proposal", "not asked separately").
@@ -46,6 +46,8 @@ How the design site holds a system and a concept. `build.py` enforces everything
 | `== history` | What it replaced and what was turned down |
 | `== facts` | Optional. Up to five tiles shown at the top of the open line, so the key facts can be read at a glance. One line each: `value \| what it is`, for example `6 \| attributes` or `about 100 \| a strong score`. Keep the value to a few characters, and take every fact from the concept's own text |
 | `== board` | Optional. Shown at the top of the chapter as one row per thing, with a picture and a four-part bar. One line each: `picture \| name \| in the game (yes/no) \| shape \| texture \| movement \| passed as a whole (yes/no) \| note`. Shape, texture and movement are each `yes` (the developer passed it), `look` (a fix waits for the developer's look) or `work` (being worked on). Leave the note off rather than ending a line with a bar |
+
+Chapter illustrations come from `theme/assets/chapters/<system-id>.jpg`. The contents and chapter opening share the same plate. Board portraits come from `theme/assets/animals/<name>.jpg`, using the lower-case animal name with punctuation and spaces collapsed to hyphens. The three original PNG portraits keep their existing filenames. A new row can still use its picture symbol until its illustration is ready.
 
 Links between concepts: `[[system/concept]]` or `[[system/concept|other words]]`. **checked**: the target must exist.
 

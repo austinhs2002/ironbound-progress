@@ -10,6 +10,8 @@ authority: animal-index
 Each animal's model and movements are being finished one at a time, and the developer passes each one by eye. One is finished, many have their looks approved with movement still being worked on, and some have a fix in review or are being redone. Only ten kinds can be met in the game today; the rest are in development for a later build.
 
 == detail
+The board lists the doe and stag separately. Both count as deer among the kinds in the game. The lion and lioness also have separate entries for their movement reviews.
+
 The board at the top of this chapter shows each animal as a four-part bar: shape, texture and movement, then the developer's pass of the whole animal.
 
 - A part is **filled** when the developer has passed it by eye. Fur and coat count as texture.
