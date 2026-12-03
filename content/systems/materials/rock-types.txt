@@ -1,0 +1,50 @@
+title: The eight rock types
+icon: 🗿
+status: decided
+note: partly in the game: all eight exist as items, but only Granite can be gathered
+order: 10
+updated: 2026-11-08
+authority: materials > The eight rock types
+authority: materials > Agreed
+authority: dommer-decisions > Rocks and stone
+
+== summary
+There are eight rock types, each a real stone under its plain name: Granite, Limestone, Sandstone, Basalt, Slate, Soapstone, Pumice and Obsidian. Similar stones count as one of these eight, so marble and chalk are simply Limestone. A rock type is what you mine in bulk, and some of them hold ores or other finds.
+
+== facts
+Granite | the only rock you can gather so far
+only 1 | place in Tarania with pumice and obsidian
+no | volcanic ranges on this continent
+
+== detail
+**The list, the folds and where they occur are decided** (Nov 8). The real-world notes explain them and are not rules.
+
+| Rock | Folded in | Real-world basis, in short | Where it occurs (guidance) |
+|---|---|---|---|
+| Granite | gneiss, schist, diorite | Coarse, hard, speckled stone cooled deep underground; the roots of old mountains. Real tin and tungsten veins form around it | common in most regions |
+| Limestone | marble, chalk, travertine, Calx | Stone made from shells and lime mud on old sea floors. Burned, it gives lime for mortar. Flint grows in chalk | common; along rivers |
+| Sandstone | quartzite | Sand grains cemented into stone; good building stone and grindstones | common in most regions |
+| Basalt | scoria, andesite | Dark, dense lava rock, often in columns on coasts. Heavy paving and building stone | coasts |
+| Slate | shale | Mud pressed into stone that splits into thin flat sheets | mountains |
+| Soapstone | (none) | Soft talc stone, smooth and heat-holding, carvable with a knife | uncommon mountain pockets; densest deep in the peaks |
+| Pumice | tuff | Lava froth so full of bubbles it floats | in Tarania, only [[materials/rare-places\|the hidden cauldron]] |
+| Obsidian | (none) | Volcanic glass: the sharpest edge there is, but brittle | in Tarania, only [[materials/rare-places\|the hidden cauldron]] |
+
+The map design adds that limestone is also found in the south, and that slate and soapstone are mountain stones. A later volcanic region could have obsidian of its own. There are no volcanic ranges on this continent.
+
+**Placing them in the world.** Where rocks occur is guidance. Where a node is wanted and no suitable rock model exists, it is made specially.
+
+**The look.** Granite's art is approved: a grey, larger-grained granite surface on a scanned rock shape. Every rock type is to get the same item illustration and icon treatment as Granite. Pictures and icons for pumice, obsidian and limestone were approved on Nov 8, and four limestone world rocks were approved the same day, in two colourings each.
+
+**In the installed game** (going by its code): all eight exist as items. Only Granite can be gathered. The provisioner sells Limestone and timber. Basalt, Sandstone, Slate, Soapstone, Pumice and Obsidian have no source yet.
+
+What each rock gives is in [[materials/ores|where metal comes from]] and [[materials/finds|finds inside the rock]].
+
+== words
+Nov 8, 2026 | "not granum. That's mortal online 2. Granite. Like real life." | on naming the first rock
+Nov 8, 2026 | "go with larger grain actually. it looks better." | on how Granite looks
+Nov 8, 2026 | "We have no volcanoes nearby, so we can skip obsidion" | on which rocks to look for around the starting land
+
+== history
+- Nov 8: before this list the game had one material, called simply rock.
+- Nov 8: the name Granum, which is another game's material, was set aside for Granite.

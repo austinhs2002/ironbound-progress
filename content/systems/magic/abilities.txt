@@ -1,0 +1,45 @@
+title: Points buy abilities, not schools
+icon: 🌟
+status: decided
+note: the list of ten and its sizes are still open
+order: 20
+updated: 2026-11-10
+authority: magic-outline > 2. Schools describe spells
+authority: spell-formulas
+
+== summary
+Schools of magic, like evocation or necromancy, are only labels on spells. A character's points go into a handful of casting abilities that serve every school: how strong a spell they can ready, how much mana they hold, how fast they cast, how hard they hit. Any spell of any school is open to whoever has the abilities for it.
+
+== facts
+10 | casting abilities
+0 to 100 | the size of each ability
+1,000 | points in the pool they come from
+first to fifth | the circles of spell Magery lets you ready
+
+== detail
+**The ten casting abilities.** Each is a book-taught skill of 0 to 100 in the 1,000-point pool, so a mage at 800 holds eight and chooses which two to go without.
+
+| Ability | What a player gets from it | Leans toward |
+|---|---|---|
+| **Magery** | The circle of spell they can ready, first to fifth. Everyone who casts needs it. | all |
+| **Wellspring** | A bigger mana bar | all |
+| **Meditation** | Mana comes back faster | Sorcerer |
+| **Concentration** | A cast survives a light hit and tolerates more movement | all |
+| **Gesture** | Shorter wind-ups | Sorcerer |
+| **Potency** | Stronger effects | Sorcerer |
+| **Projection** | Longer range, faster missiles, wider areas | either |
+| **Memory** | More spells readied at once | Wizard |
+| **Stonecraft** | Draws more from a stone's charge and wastes less | Wizard |
+| **Ritual** | Group casting and long workings; qualifies them to join or lead a circle | Wizard, Divine |
+
+- **School names, as labels only:** Abjuration (wards), Conjuration (summoning), Divination (sight and finding), Enchantment (minds), Evocation (fire and force), Illusion, Necromancy, Transmutation (changing things), Restoration (healing).
+- **The numbers** live with the stats, in the spell formulas (a proposal): attributes give the base and the abilities scale it. Meditation there returns 0.5% to 1.5% of the bar a second and does not enlarge the bar, which is Wellspring's job.
+- Control of summons and undead is not in this list. It stays with the pet abilities, so a summoner pays for both.
+- A fighter with 150 points takes Magery and half of Wellspring: a few first-circle spells and nothing more.
+
+== words
+Nov 10, 2026 | Schools are not skills and consume no points. … Points go into the capabilities that support casting across all schools. | the outline's line, marked as the developer's own choice
+Nov 10, 2026 | This lets a Wizard be a universalist without buying each school, and it should also reward a Sorcerer's sustained focus on a few spells. | the outline's line, marked as the developer's own choice
+
+== open
+Are these the right ten abilities, and is ten at 100 points each the right size?

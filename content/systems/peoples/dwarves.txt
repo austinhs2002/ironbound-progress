@@ -1,0 +1,38 @@
+title: The dwarves
+icon: ⛏️
+status: decided
+note: not playable in the game yet
+order: 90
+updated: 2026-11-22
+authority: spec-dwarves
+authority: dommer-decisions > The whole world
+
+== summary
+There are three dwarf peoples: the stocky Khazan of the mountains, the shaggy Frioden of the cold north, and the Iwami, who live far underground and rarely come up. They are about as different from one another as the human peoples, and all three can have children together.
+
+== facts
+3 | dwarf peoples
+Khazan | stocky mountain dwarves who live most on the surface
+Frioden | white, hairy dwarves of the cold north
+Iwami | live far underground and rarely come up
+2 | tunnels from the Iwami to the surface
+
+== detail
+| People | Look | Home | State |
+|---|---|---|---|
+| **Khazan** | Brown-haired, hairy, shorter, the familiar stocky dwarves | Temperate mountains along the Yurtan lands, with cold seasons but not endless snow | The Khazan Empire |
+| **Frioden** | White and exceptionally hairy, somewhat yeti-like, made for northern cold | Mountains near the Skaldan, placed on the cold northern end of the mountain spine that runs by the Yurtan lands | A kingdom |
+| **Iwami** | Dark teal-gray, made for almost never going above ground | Extremely deep below the Mashi, who barely know they are there | A guild state |
+
+- The Khazan are the dwarves who live most on the surface.
+- Long tunnels lead from the Iwami toward the other dwarf peoples. They rarely come up, and do so through Khazan or Frioden surface exits, never through entrances in Mashi lands. The world design gives them two tunnels to the surface, one into Khazan country and one to Frioden.
+- Their attribute limits are in [[peoples/potential]]. Dwarves may also be thicker-set as a people; see [[peoples/hit-body]].
+
+**When the Spartoi expanded:**
+
+- The **Khazan** suffered the worst of any dwarves: nearly all who were exposed, whole family lines included, were wiped out. The elves suffered even worse overall.
+- The **Frioden** suffered moderate destruction overall, but those who were subjugated were relentlessly devastated while the [[peoples/spartoi|Spartoi]] expansion went on.
+- The deep **Iwami** suffered little directly; some know the Spartoi only from tales.
+
+== open
+The remaining capital and settlement names, the exact terrain and the tunnels. | To be written to fit.

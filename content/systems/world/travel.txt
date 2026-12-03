@@ -1,0 +1,32 @@
+title: Getting about, with no fast travel
+icon: 🥾
+status: decided
+note: partly in the game: travel on foot, horse and donkey with no fast travel; boats and caves are not
+order: 160
+updated: 2026-11-12
+authority: gameplay-decisions > Gameplay rules
+authority: world-plan > 6. Rivers, brooks and routes
+authority: world-outline > 8. Rules for building the lands beyond Tarania
+
+== summary
+You travel the world by going there: there is no fast travel. You go on foot or on a mount, and journeys across lands take real time. Boats and caves may come later.
+
+== facts
+3 m/s | walking
+5 m/s | running
+about 7 m/s | sprinting on foot
+10 m/s | a horse travelling
+16 m/s | a horse galloping, for 40 seconds
+
+== detail
+**In the installed game, going by its code:** you run at 5 m/s, sprint at about 7 and walk at 3. A horse travels at 10 m/s and gallops at 16 m/s for 40 seconds. There is a donkey too. Riding is on [[creatures/riding]].
+
+**The design:**
+- No fast travel and no hidden routes. Backdrops you cannot reach are used sparingly, as Mortal Online 2 uses them.
+- Map journey times are given on foot. The planning speeds for mounts are 10 m/s travelling and 16 m/s at a sprint.
+- A ridden mount cannot jump, catch a ledge or climb.
+- There are no boats yet.
+
+== words
+Nov 10, 2026 | "10 travel, 16 sprint" | mount speeds for planning the map
+Nov 10, 2026 | "it would eventually be boats and caves at some point." | reaching the elves and the underground

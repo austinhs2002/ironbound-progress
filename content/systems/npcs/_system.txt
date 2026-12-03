@@ -1,0 +1,11 @@
+title: NPCs
+icon: 🧑‍🌾
+order: 130
+line: The characters you don't play: who is in the world now, and how they may one day talk.
+home: npc-report
+
+== summary
+These are the people of the world that no player controls. Today they stand at their shops, walk their fields and fill the tavern, and you deal with the shopkeepers through windows. Talking characters have been researched and are on hold.
+
+== detail
+The research paper on talking characters is a proposal. Rules about food and the tavern, banks and animals live with their own subjects.

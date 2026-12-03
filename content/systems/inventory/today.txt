@@ -1,0 +1,34 @@
+title: The pack today
+icon: 📦
+status: ingame
+note: going by the installed code
+order: 10
+updated: 2026-11-08
+authority: gameplay-decisions
+authority: armour-decisions
+
+== summary
+Today you have four slots with no pack, and one rock fills one slot. The storekeeper gives you a small sack, once, and a vendor sells a much larger frame pack.
+
+== facts
+4 | slots with no pack
+8 | slots in all with the small sack
+77 | slots in all with the frame pack
+20 silver | a vendor's price for a frame pack
+100 | coins to a slot
+
+== detail
+- **One rock per slot,** for every player.
+- **With no pack:** 4 slots.
+- **Small sack:** given once by the storekeeper; 8 slots in all.
+- **Frame pack:** bought from a vendor for 20 silver; 77 slots in all (decided Nov 30 to become 73, not built).
+- **Satchel, backpack and great frame pack:** in the game's code, but there is no way to get one yet.
+- **Coins** are carried in the pack, 100 to a slot.
+
+A pack's slots add to the 4 bare ones. See [[inventory/packs]] for all five; it also has the newer sizes, which are not in the game yet.
+
+== words
+Nov 8, 2026 | "we can keep the player as is, but when we get our first backpack asset mechanic, we change to 4 slots bare, and scale up by having packs"
+
+== history
+- **The first inventory (Nov 3), no longer how it works:** rock in stacks of 100 in a 24-slot pack. The developer's words then: "Purpose is to take the existing numeric rock accumulation mechanic, and implement it in system".

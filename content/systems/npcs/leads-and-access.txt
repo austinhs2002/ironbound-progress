@@ -1,0 +1,21 @@
+title: What people may one day offer you
+icon: 🗝️
+status: idea
+note: a direction for the long game, with nothing designed
+order: 50
+updated: 2026-11-23
+authority: gameplay-decisions > 2026-11-23
+
+== summary
+Later in a character's life, the people of the world are meant to be part of what you work toward. The hope is that more of them open up to you, and that some may tell you where fortunes, dragons and adventure lie. In time their choices may be driven by decision-making software.
+
+== facts
+idea | only a thought so far
+about 3 months | into play, when access matters more than coin
+none | characters or rules designed for it
+
+== detail
+This is part of the picture for a player some three months in: progress as setting up house and work, unlocking access to institutions and people, and learning where things are, more than a growing purse. The developer gave it as a hope and a direction, not as numbers. No character or rule has been designed for it.
+
+== words
+Nov 23, 2026 | "It should be far less coin growth accelerated for a player, and more about unlocking access, institution, NPC (eventually decision AI driven) things, gaining player friends who may tell them, or NPC who may tell them where fortunes, dragons, and adventure lay."

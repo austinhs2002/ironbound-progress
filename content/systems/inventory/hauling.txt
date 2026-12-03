@@ -1,0 +1,78 @@
+title: Bodies, carts and pack animals
+icon: 🛒
+status: decided
+note: partly in the game: dragging, cutting, pack animals and carts
+order: 60
+also-in: creatures
+updated: 2026-11-12
+authority: creatures
+authority: stat-formulas > Rough density tiers
+authority: stat-formulas > Dragging a body
+
+== summary
+A hunted animal is one large thing, sized by how big it really is. A rabbit goes in any pack and a small doe just fits a frame pack, but a boar, a stag or a bear fits no pack at all. Those are dragged, cut into loads, slung over a horse or donkey, or put in a cart.
+
+== facts
+100 kg | what a hand cart carries
+300 kg | what a horse cart carries
+2 | slots per kg of a body
+120 kg | the most one cut section weighs
+about 20 sec | to cut one section with a knife
+
+== detail
+**In the installed game** (going by its code): skinning, cutting a body into sections, lifting and dragging as below, horses and donkeys with their loads, and hand carts (100 kg) and horse carts (300 kg). A body is one item at 2 slots per kg, matching the table below. The stable broker sells a hand cart for 30 silver and a horse cart for 200, the game's current default prices. **Not built:** dragons. **Not checked:** what happens to a carried body while you are logged out.
+
+**Bodies are one large item** covering a block of slots, at 2 slots per kg. The sizes are arithmetic from typical real weights, not numbers given by the developer:
+
+| Body | Slots | Fits |
+|---|---:|---|
+| Rabbit | 4 | any pack |
+| Small doe (35 kg) | 70 | a frame pack (73), just |
+| Wolf (40 kg) | 80 | a great frame pack (146) |
+| Grown doe (50 kg) | 100 | a great frame pack |
+| Boar (80 kg) | 160 | no pack: hand cart, mount or dragging |
+| Stag (110 kg) | 220 | no pack: horse cart or cut into loads |
+| Bear (200 kg or more) | 400 or more | no pack: horse cart or cut into loads |
+
+Cut meat and hides use the same tier.
+
+**Carts** (decided Nov 12):
+
+| Cart | Load | Slots | How it moves |
+|---|---:|---:|---|
+| Hand cart, pulled by the player | about 100 kg | about 200 | slow |
+| Small two-wheeled cart, pulled by one horse or donkey | about 300 kg | about 600 | led or driven at a walk |
+
+**Pack animals** (decided Nov 12): a horse is ridden or loaded, not both: about 90 kg slung over it while you lead on foot, or about 20 kg behind the saddle with you riding. A donkey carries about 50 kg led on foot, or is ridden slowly with nothing loaded.
+
+**Dragging** (decided Nov 10):
+
+- Your **drag ratio** = (half the body's weight + everything you carry and wear) ÷ your carry capacity. That is mostly Strength.
+- You can start dragging only if the ratio is 1 or less. That is the Strength threshold.
+- While dragging you move at walking pace at most: `3 m/s × (1 − 0.5 × ratio)`. No running, sprinting, jumping or climbing.
+
+With 10 kg of gear (these examples use their own typical body weights, not the slot table's):
+
+| Dragger (carry capacity) | Deer, 80 kg | Stag, 150 kg | Bear, 200 kg |
+|---|---:|---:|---:|
+| Saelren mage (36 kg) | can't | can't | can't |
+| Ordinary Taranian (72 kg) | 2.0 m/s | can't | can't |
+| Verathi warrior (83 kg) | 2.1 m/s | can't | can't |
+| Khazan warrior (92 kg) | 2.2 m/s | 1.6 m/s | can't |
+| Titanid warrior (105 kg) | 2.3 m/s | 1.8 m/s | can't |
+
+**Cutting a body into sections** (decided Nov 11):
+
+- Any body too heavy to drag can be cut up where it fell. Each section is a load for a mount, a wagon or a strong player's drag.
+- A section weighs at most 120 kg; a body is cut into equal sections, as many as its weight divided by 120, rounded up. A stag or a bear makes 2.
+- About 20 seconds a section with a knife. Dragons need a saw or an axe, about 60 seconds a section.
+- Each section carries its share of the meat, hide and parts. A butcher's table still gives its full yield when the sections arrive.
+- A dragon is never moved whole: it is cut up in the lair and hauled in several trips or by caravan.
+
+**At logout,** a body in a pack or on a mount leaves the world with the player; a body on the ground keeps spoiling.
+
+== words
+Nov 10, 2026 | "on a mount, a wagon, or drag if your strength is high enough. It'll count against carry weight as far as how fast you can drag it. maybe with a modifier becasue it's not in your inventory, so maybe 50% more. you make a decision based on research and physics." | on carrying a kill
+
+== open
+Cart prices, and a big four-wheeled wagon.

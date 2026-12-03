@@ -1,0 +1,39 @@
+title: Settings
+icon: ⚙️
+status: decided
+note: partly in the game: graphics with its own shadows choice, sound, controls and accessibility. The view movement slider was not confirmed in the game
+order: 70
+updated: 2026-11-19
+authority: ui-decisions > Play-tests, UI and bundles
+authority: gameplay-decisions > 2026-11-16
+authority: gameplay-decisions > Gameplay rules
+
+== summary
+Settings have four tabs: graphics, audio, controls and accessibility. Graphics quality and shadows are two separate choices, so a player can run everything at the top level with lighter shadows. You can change keys, choose how attacking and blocking read the mouse, change the interface's size and look, and keep the screen calm or full.
+
+== facts
+Low to Epic | the range for graphics and for shadows
+Medium | the shadows Epic starts with
+same | draw distance for everyone, at any graphics level
+about 30% | where the view movement slider starts
+
+== detail
+**In the installed game** (going by its code):
+
+| Tab | Choices |
+|---|---|
+| Graphics | Window mode, resolution, Graphics (Low to Epic), Shadows (Low to Epic), V-sync, frame-rate limit, resolution scale, detect recommended settings. A change to the picture asks you to keep it, or it reverts |
+| Audio | Master, effects, ambience and voices volume; mute when in the background |
+| Controls | Look speed; attack control and block control, each "move, then click" or "click, then move"; key bindings |
+| Accessibility | Interface scale, interface look (Hearth or Plain), Calm HUD, solid panels, colour-safe bars, show frame rate and ping, connection quality mark |
+
+- **Graphics and shadows** (Nov 11): choosing a Graphics level also sets its shadows, and Epic starts with Medium shadows. Raising the shadows afterwards changes only the shadows. Both are chosen with left and right arrows.
+- **Draw distance** does not change with the graphics choice, so everyone sees the same distance, and graphics settings never decide who is visible.
+- **Explanations** (Nov 15): an option's explanation sits behind a question mark in a full circle beside its name, and opens a small movable help window, with no brackets in the name. It is built; how it feels was left for a walk in the game.
+- **View movement** (Nov 19): a slider from 0% (a level view) to 100% (the full bob that follows the head while the weapon is away), starting at about 30%, to be tuned by feel after today's bob has been measured.
+
+== words
+Nov 11, 2026 | "I think maybe humans can discern something of shadows AI isn't, and the option to select higher shadow is useful, but overall letting humans just quickly set medium shadow with epic overall is useful."
+Nov 11, 2026 | "don't make it a single dropdown, that's a lot of multiplied options. We want I guess 'graphics' dropdown and 'shadow' dropdown"
+Nov 11, 2026 | "keep the arrows and we'll change if we get some feedback from humans on it"
+Nov 19, 2026 | "I accept both recommendations" | including the view movement slider

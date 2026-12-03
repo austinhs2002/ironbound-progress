@@ -1,0 +1,36 @@
+title: Coins are things you carry
+icon: 🪙
+status: decided
+note: partly in the game: coins ride in the pack; copper is not built
+order: 85
+updated: 2026-11-23
+authority: gameplay-decisions
+authority: creatures
+
+== summary
+Money is real coin in your pack, not a number that follows you around. Ten copper make a silver and ten silver make a gold. Coins weigh something, a hundred share a slot, and they drop when you die like everything else you carry. Where you keep your money is a choice you have to make. Today coins already ride in the pack, as silver and gold; copper and the steps of ten are not in the game yet.
+
+== facts
+10 | copper make 1 silver
+10 | silver make 1 gold
+100 | coins share one slot
+about 100 | coins to the kilo
+
+== detail
+**In the installed game:** silver and gold as items in the pack, 100 to a slot, with 100 silver to the gold. **Not built:** the Nov 23 coinage below.
+
+- **Coinage:** 10 copper = 1 silver, 10 silver = 1 gold, so 1 gold = 100 copper. Gold stays the anchor, and every price said in silver before Nov 23 becomes the same number in copper.
+- **Coins are items in the pack with weight,** about 100 to the kilo (a tuning figure). They stack, drop on death with everything else, and can be banked, traded or stashed.
+- **100 coins per slot,** for each metal as separate stacks (decided Nov 10, on the reasoning that a real coin weighs about 8 to 12 g, so a kilogram of coins is about 100).
+- **Paying makes change automatically.**
+- Working notes from the same talk, not decisions: amounts are stored as one whole number of copper; nothing costs less than 1 copper.
+
+See [[inventory/slots]] for how everything else takes up room, and [[inventory/losing-it]] for what death does to what you carry.
+
+== words
+Nov 23, 2026 | "I prefer uncomplex simplicity here, and for money to be physicalized in inventory so there's no some bug "die and keep the money you had on you!" and people really have to play around where they place their money."
+Nov 23, 2026 | "If I go copper to gold 100 to 1, I might as well do the silver division as well, for immersion, but just make it jump 10s? 10 copper -> silver, 10 silver -> gold."
+Nov 23, 2026 | "yes, agreed." | to the three points: the 10-to-1 steps, coins as weighted items in the pack, and automatic change
+
+== history
+- **Considered and set aside (Nov 23):** 100 copper to the silver and 100 silver to the gold, where "copper being annoying for everyone" is the usual trap.

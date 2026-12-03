@@ -1,0 +1,25 @@
+title: Poisoned food and drink
+icon: ☠️
+status: decided
+note: build state not checked
+order: 130
+updated: 2026-11-12
+authority: food > Settled (continued)
+authority: food-decisions > Food and drink
+
+== summary
+An alchemist can poison food or drink, but doing it to someone is a crime, treated like an attack. A sharp-nosed eater may notice before taking a bite. Taverns never sell poisoned goods, because what players sell to a tavern is checked.
+
+== facts
+senses roll | lets the eater notice before a bite
+no | poisoned goods in taverns
+
+== detail
+- An alchemist can poison food or drink.
+- Poisoning someone counts like an attack, with the usual criminal marks that follow.
+- The eater may notice first, on a roll of their senses.
+- Player goods are checked when sold to a tavern, so taverns never serve poison.
+- Food in your hand never names who made it; see [[food/tavern-menu]].
+
+== words
+Nov 12, 2026 | "Yes, but it's a crime (Recommended)"

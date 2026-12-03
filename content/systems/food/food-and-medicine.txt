@@ -1,0 +1,23 @@
+title: Food, medicine and things in between
+icon: 🌿
+status: decided
+note: build state not checked
+order: 120
+updated: 2026-11-12
+authority: food > Settled (continued)
+authority: food-decisions > Food and drink
+
+== summary
+What you eat or drink to refill yourself is food, what treats an ailment is medicine, and some things do a little of both. A mint tea, for example, gives a small refill and a small treatment.
+
+== facts
+broths, teas | count as food
+hangover | a condition that medicine treats
+
+== detail
+- **Food** is what you eat or drink for its refill, made with Cooking or Brewing. Broths and herbal teas count.
+- **Medicine** treats a condition (sickness, poison, bleeding, a hangover), and belongs to alchemy or healing.
+- **In between:** things like a mint tea do a bit of both.
+
+== words
+Nov 12, 2026 | "I like the division, as well as things that sit between. They would do a bit of both."

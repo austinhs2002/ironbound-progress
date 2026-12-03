@@ -1,0 +1,35 @@
+title: Giant insects and friendly spiders
+icon: 🕷️
+status: decided
+note: partly in the game: giant beetles and jumping spiders; no crickets or mantises yet
+order: 40
+updated: 2026-11-10
+authority: creatures > 3. Fantasy layer
+
+== summary
+Giant crickets, beetles and mantises are their real selves scaled up, and the giant spiders are friendly jumping spiders that like people. Crickets herd on the warm grassland and leap away when startled, so you hear a field of them at dusk before you see it. A jumping spider is a wolf-sized companion that watches you, creeps closer and takes food from your hand.
+
+== facts
+dog to pony | the size of a giant cricket
+boar-sized | the giant beetle
+taller than you | the giant mantis, a lone ambush hunter
+no | riding a jumping spider
+not yet | giant crickets or mantises in the game
+
+== detail
+**In the installed game** (going by its code): giant beetles and giant jumping spiders live in the world. Beetles stand and fight; spiders follow you at a distance and can be kept as companions. **Not placed yet:** the giant cricket and the giant mantis.
+
+| Creature | On top of the real animal |
+|---|---|
+| **Giant cricket** (Tarania's first giant insect) | Dog to pony size, herds on the warm southern grassland, hunted like deer. Leaps away when startled and chirps at dusk |
+| **Giant beetle** | Slow, armoured, boar-sized. Stands and fights, and is prized for its shell |
+| **Giant mantis** | A lone ambush hunter taller than a person, still as a bush until you are close |
+| **Giant jumping spider** | Wolf-sized and friendly. A big-eyed daytime hunter that stalks and leaps and builds no trapping web |
+
+**The spider as a companion** (decided Nov 10): it is easy to tame, leaps on prey and can pounce onto ledges. Wild ones near a village are a familiar sight, like large cats that hunt pests. The spider is not ridden.
+
+== words
+Nov 10, 2026 | "Recommended, but I really want the giant spiders to be like friendly jumping spiders rather than the constant \"hostile spiders\" we see everywhere. That's the direction I want. friendly cool jumping spiders that like people." | on giant insects and spiders
+
+== open
+Exact sizes, danger and what each gives | Not yet decided

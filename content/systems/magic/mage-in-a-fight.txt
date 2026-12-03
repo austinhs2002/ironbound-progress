@@ -1,0 +1,33 @@
+title: A mage alone at sword range falls
+icon: 🗡️
+status: decided
+note: the details were proposed and not answered
+order: 100
+updated: 2026-11-23
+authority: magic-decisions > 2026-11-23
+
+== summary
+A mage is not a duellist. Caught alone by a swordsman, a mage goes down quickly, more so than in other games of this kind. In return the far end of magic is allowed to be truly fantastical: catastrophes cast by many hands, portals, and more.
+
+== facts
+no | designed block or step back for a mage at sword range
+no | build is immune to big spells or makes them reliable
+
+== detail
+- **Decided:** a mage falls rapidly when caught; the mage is not a duellist; the far end of magery is fantastical (shared-casting catastrophe, portals).
+- **Not taken:** giving the mage a block and a step back as a designed answer at sword range.
+- **Big spells on players hold only with bounded scaling.** Spells of that kind, a death spell included, may exist and may be cast on players. An established character is expected to withstand them; a first-week character may not. Neither magic offence nor magic defence scales far: no build makes such a spell reliable against established players, and none makes a player immune.
+
+== words
+Nov 23, 2026 | "My preference is that we need to be more extreme than mortal here. Mortal has very durable mages that are fairly combat capable in duels, and I disagree. I think mages should go down fairly quickly, which is why we do the "full commit to be useful" rule for mage builds." | asked whether a lone mage caught by a swordsman is supposed to lose, escape or have a fighting chance
+Nov 23, 2026 | "The mage should fall rapidly, and the mage should be far more fantastical"
+Nov 23, 2026 | "I think capabilies like DDO can hold if there's not an absurd scaling of magic defensive, or magic offense. That is a mage could cast "wail of the banshee" but not really expect to kill too many people with it, unless they brought the noob along"
+
+== open
+What protects an established character from such spells and not a first-week one? | Proposed, not answered: trained points, with a carried stone adding a little.
+Does a committed weapon hit always break a cast? | Proposed, not answered: yes.
+Instant escapes and shields, and casting while outrunning a fighter. | Proposed, not answered: none of them. A mage alone gets the first move from range and falls if caught.
+Do spell slates get a wind-up? | Proposed, not answered: yes.
+
+== history
+- **Put forward and not taken as stated (Nov 23):** splitting magic by target, fantastical on the world but always slow, visible and breakable on a player, with no instant kill or hold.

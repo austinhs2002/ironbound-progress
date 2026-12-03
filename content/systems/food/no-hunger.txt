@@ -1,0 +1,28 @@
+title: No hunger clock
+icon: 🚫
+status: ingame
+note: going by the installed code
+order: 10
+updated: 2026-11-12
+authority: food > 2. Settled
+authority: food-decisions > Food and drink
+
+== summary
+A player who never eats suffers nothing. Food matters because fights and hard travel wear down how high your health and stamina can go, and eating helps you win that back. Eating pays off, and it is never a chore.
+
+== facts
+30% | of a hit's damage comes off your health maximum
+60% | the most your health maximum can be worn down
+50% | the most your stamina maximum can be worn down
+
+== detail
+- **Decided** (Nov 12): there is no hunger clock for players.
+- **Worn maximums:** fights and hard travel wear your maximums down, and food and rest bring them back.
+- **Which bars come back how:** health from food and drink, stamina from food and rest together, and mana from rest alone; see [[food/rest]].
+
+**In the installed game** (going by its code): never eating harms nothing. Hits wear down your health maximum and hard work wears down your stamina maximum, and food brings them back. A hit takes 30% of its damage off your health maximum, and health can be worn by at most 60%. Stamina can be worn by at most 50%.
+
+Animals are different: they do have to be fed. See [[creatures/keeping-mounts]].
+
+== words
+Nov 12, 2026 | "Nothing (Recommended)" | to whether a player who never eats suffers anything

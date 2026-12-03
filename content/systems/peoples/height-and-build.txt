@@ -1,0 +1,55 @@
+title: Height and build
+icon: 📏
+status: decided
+note: partly in the game: height and eleven builds, which change attributes and health
+order: 170
+updated: 2026-11-07
+authority: spec-attributes > Height
+authority: spec-attributes > Body weight and effective attributes
+authority: stat-formulas > Agreed
+
+== summary
+Height and body weight both change what a character can do. Taller characters have more health, hit harder and carry much more, but are bigger targets and pay points for it. Your build, from emaciated to obese, raises some attributes, lowers others and changes your health, with no build costing any points.
+
+== facts
+11 | builds, from emaciated to obese
+2 cm | height steps
+1 point | cost of each height step above 150 cm
+0 | points any build costs
++35 | most health a build gives (obese)
+
+== detail
+**Height**
+
+- Chosen in 2 cm steps. Each step above 150 cm costs one point from the pool.
+- Each step also adds, against one attribute point: two thirds of a point of Constitution for health; half a point of Strength for melee damage; twice a point of Strength for carrying; half for armour capacity. The last two figures for damage and armour were settled Nov 7 and replace earlier ones (two thirds, and about equal to Strength).
+- It changes your look and your [[peoples/hit-body|hit body]].
+
+**Build:** a weight slider from emaciated to obese, in eleven steps. It is not body fat or kilograms. Moving inside one step changes nothing.
+
+| Build | STR | DEX | CON | INT | WIS | PSY | Health |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Emaciated | -25 | +20 | -20 | -5 | 0 | -10 | -15 |
+| Skinny | -20 | +16 | -15 | 0 | 0 | -5 | -10 |
+| Thin | -15 | +12 | -10 | 0 | 0 | 0 | -5 |
+| Slender | -10 | +8 | -5 | 0 | 0 | 0 | 0 |
+| Lean | -5 | +4 | 0 | 0 | 0 | 0 | +5 |
+| Fit | 0 | 0 | 0 | 0 | 0 | 0 | +10 |
+| Muscular | +5 | 0 | +5 | 0 | 0 | 0 | +15 |
+| Stout | +2 | -5 | 0 | -5 | 0 | 0 | +20 |
+| Plump | -5 | -10 | -5 | -5 | 0 | 0 | +25 |
+| Chubby | -10 | -15 | -10 | -5 | 0 | 0 | +30 |
+| Obese | -20 | -20 | -20 | -10 | 0 | -5 | +35 |
+
+- The steps and their attribute changes are decided. The health amounts above the emaciated end are filled-in starting values, to be re-tuned if health from Constitution changes. The obese end is meant to give back a little more than twice the health its lower Constitution takes.
+- The slider's eleven points sit at every tenth, taking the nearest and the heavier on a tie (filled-in default).
+- The aim is that no caster feels forced to be obese or emaciated.
+
+**Points paid and score felt are kept apart.** The pool pays only for the points you buy, up to your age limit. Build is then added or taken away once, and a score never shows below 10. Changing build keeps every point you bought. For example, with a build that takes 20, the first 20 points bought still show as 10.
+
+Health, mana, damage, movement and skill bonuses all use the score after build.
+
+**In the installed game** (going by its code): height in 2 cm steps and all eleven builds can be chosen, and build changes attributes and health.
+
+== open
+How a body's weight in kilograms should load a mount. | Exact kilograms by people, height and build are not written yet.

@@ -1,0 +1,34 @@
+title: Stones
+icon: 💠
+status: decided
+note: how charge and mana share the work is open
+order: 60
+updated: 2026-11-10
+authority: magic-outline > 6. Stones
+
+== summary
+Every caster holds a stone as a focus, and a better stone helps. A stone holds a charge of its own that runs down with use and has to be refilled. Different kinds of stone favour different kinds of spell.
+
+== facts
+empty stone | still works as a plain focus
+strong site | refills a stone quickly
+attuner | refills a stone for coin
+dormant | what a stone is when dropped on death
+
+== detail
+- **The developer's own choice:** stones are for everyone, better stones help, and they hold a charge that needs refilling.
+- *Filled in and accepted with the outline:*
+  - The mana bar is the caster's own and comes back with rest. The stone's charge is a second reserve: spells of the stone's favoured kind draw on it first and cost less. An empty stone still works as a plain focus.
+  - A stone refills slowly near its own kind of place, quickly at a strong site, or for coin at an attuner. On death it drops dormant.
+
+| Stone | Favours |
+|---|---|
+| Obsidian | sight and illusion |
+| Pumice | movement |
+| Slate | wards |
+| Soapstone | shaping and summoning |
+| Jade | healing |
+| Lodestone | finding |
+
+== open
+How stone charge and mana share the work.

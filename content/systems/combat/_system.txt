@@ -1,0 +1,13 @@
+title: Combat and weapons
+icon: ⚔️
+order: 40
+line: Aimed, readable melee, how your body moves, the weapon families, and the law around a fight.
+home: none | combat has no single design file; each concept names where its own rules are kept
+
+== summary
+Fights are aimed and readable: you pick one of four directions to strike or guard, and duels come first. This chapter also covers how your character moves, the weapon families, what happens at death, and the laws of who may fight whom. The installed game has the core of the melee and the movement, with one weapon in players' hands. Most of the weapons and all of the law are not in it yet.
+
+== detail
+- **Where things stand.** Directional melee, guarding, feinting, dodging, turn limits, stamina and the movement moves are in the installed game. Every player carries one longsword. There are no PvP rules and no death costs yet.
+- **Linked rules kept in other chapters:** armour layers and protection ([[armour/protection]], [[armour/layers]]), weight against turning and swimming ([[armour/turning-swimming]]), what you can carry ([[inventory/carry]]), losing goods at death ([[inventory/losing-it]]), fighting from the saddle ([[creatures/riding]]) and a mage caught at sword range ([[magic/mage-in-a-fight]]).
+- **Numbers.** "In the installed game" means going by its code as of Nov 30, 2026; nothing was run to confirm it. Other numbers are design numbers.

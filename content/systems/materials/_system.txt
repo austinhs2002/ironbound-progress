@@ -1,0 +1,27 @@
+title: Materials and crafting
+icon: ⛏️
+order: 80
+line: Rock types, the ores and metals they give, and the chain from mining to crafting and trade.
+home: materials
+home: dragons-proposal
+
+== summary
+What the world is made of and what can be made from it: rocks, ores, metals and alloys, and the steps from mining to a finished item. Eight real stones are the rock types, and metal comes out of the common ones. Crafted goods then change hands between players and through brokers.
+
+== detail
+**Where it stands.** The rock types and the dragon materials are settled. Where each metal comes from and the pace of making gear were decided on Nov 23. Much of the rest of the ores and metals plan is still a proposal. Worked numbers are the design's arithmetic and are tuned after play.
+
+**In the installed game** (going by its code): all eight rock types exist as items, but only Granite can be gathered. An extractor, a charcoal furnace and a work table turn rock into some metals, tools and building parts. There is no crafted weapon or armour yet, and no jade or dragon parts.
+
+**Rules the materials follow.** These are the design's intended shape rules:
+
+- **Real stones, plain names.** Each rock is a real stone under its common name. Close relatives fold into one type.
+- **Rock types and finds are different things.** A rock type is what a node is made of and what you mine in bulk. A find comes with it.
+- **No needless complexity.** Every resource needs a job no other resource does. Without one it is scenery, not an item.
+- **Follow nature first, then simplify.** Where the game simplifies real geology, the design says so.
+- **Mortal Online 2 is a map, not a template.**
+- **Where rocks occur is guidance,** not a constraint on building the world.
+
+**The resource chain it rests on** (intended): mining collects rock from a limited source, extraction happens only at structures and makes ores and intermediates, refining makes metals and alloys, and crafting makes goods.
+
+Related pages elsewhere: [[armour/materials-forms|armour materials]], [[armour/crafted-pieces|crafted armour pieces]], [[creatures/butchery|animal materials]], [[creatures/dragon-rewards|what dragons give]] and [[inventory/money|coins]].

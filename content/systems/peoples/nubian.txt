@@ -1,0 +1,24 @@
+title: Nubians
+icon: ☀️
+status: decided
+note: partly in the game: can be created; their land is not built
+order: 40
+updated: 2026-11-07
+authority: spec-peoples
+
+== summary
+The Nubians are the human people of the Kingdom of Kush, ruled from Nepata on the northern savannah at the desert's edge. They were once the leading human power. You can play one today, though their land is not built yet.
+
+== facts
+Kingdom of Kush | their state
+Nepata | the capital, on the northern savannah
+2 | other cities: Kerma and Meroe
+eight hundred | years, nearly, that their order stood
+Intelligence | higher potential than the Wuri
+
+== detail
+- **State:** the Kingdom of Kush. **Capital:** Nepata. **Other cities:** Kerma and Meroe.
+- **Terrain:** northern savannah near the desert, close to the Skaldan and the Wuri.
+- **History:** a leading human contender and a partner in the pact between the Keldren elves and the Nubians. Later rebellion restored a more even order. The creation card in the installed game says the two set out to bring nearly every human people under their rule, and that their order stood for nearly eight hundred years.
+- **Build (decided):** higher Intelligence potential than the Wuri. See [[peoples/potential]].
+- **In the installed game** (going by its code): Nubians can be created. Their homeland is not in the game.

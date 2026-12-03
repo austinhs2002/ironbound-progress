@@ -1,0 +1,44 @@
+title: World borders, far lands and the Elven castle
+icon: 🏰
+status: decided
+note: not in the game yet; the castle itself is kept for later
+order: 130
+updated: 2026-11-21
+authority: world-plan > 7. Settlements
+authority: world-plan > 8. How the land is held
+authority: dommer-decisions > The map critique's cards
+authority: dommer-decisions > Map plan revision 6
+
+== summary
+Where Tarania ends, you can still see the lands beyond: the hills of Yurtan and Skaldan past the eastern border, Skaldan's shore across the northern sound, and the forested Keldren shore a short swim's width off in the south-west. Behind that shore stands the Nebelkrone, a far Elven castle of needle spires rising above the sea fog, seen but not reached. That soaring, many-spired look belongs to the Elves alone.
+
+== facts
+6.9 km | length of the eastern closing line
+at least 8 km | how far the lands beyond it are drawn
+about 700 m | from Elfenblick to the Keldren shore
+150 m | height of the Nebelkrone's crag above the sea
+120 m | its highest spire above the rock
+
+== detail
+**The east edge.** A straight closing line 6.9 km long, from the Middle Sea to the North Sound. You meet a plain invisible wall there. Beyond it Yurtan's wooded frontier hills and Skaldan's bare hills are drawn for at least 8 km, with the two roads carrying on as far lines and no step or drop at the line.
+
+**The Keldren shore** is about 700 m from the headland of Elfenblick. About 2 km of it is drawn as real-looking land, forest to the water and rock points, with no building on the shore itself, and the plain wall stands mid-channel.
+
+**The Nebelkrone** ("fog crown", Tarania's name for it):
+- on a crag 150 m above the sea, about 1.8 km back from the tip of the Keldren fork, with low ground before it so it stands alone;
+- about 220 m by 110 m, its highest spire 120 m above the rock;
+- 2.5 km from Elfenblick, 4.9 km from the top of the Sturmhaupt and 2.8 km from the southern neck, by arithmetic on the plan rather than on finished land;
+- sea fog lies thick over the water and thin above, hiding the crag while the spires stand clear.
+
+Its crag is shaped now with its top left clear; the castle comes later. The place, size and name are placings made inside the developer's yes.
+
+**The Elves' look** is a dense crown of needle spires and pinnacles on a height above the fog. A few pointed details are fine on buildings and houses elsewhere, and single spired buildings stand in [[world/taranis|Taranis]] as remains of the Keldren occupation. What stays the Elves' alone is the whole: a massed crown of spires on a height above the fog. Outside the capital, nothing in Tarania takes the style for now.
+
+== words
+Nov 20, 2026 | "Yes, plan it" | whether an Elven castle should be seen across the water
+Nov 20, 2026 | "It's mostly about the style. ... Some pointed things here and there are fine in dom, and on houses aswell, But we really want to preserve the high above the fog, multi pointed castle gothic look for Elves." | how far the reserved style goes (said before the renames)
+Nov 21, 2026 | "I accept all defaults." | keeping the castle's name, with the castle itself left for later
+Nov 22, 2026 | "Not at first, and it would eventually be boats and caves at some point." | elves and the underground
+
+== open
+The Elves' own name for the castle | Waits on the elven names

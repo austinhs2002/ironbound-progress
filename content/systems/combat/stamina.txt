@@ -1,0 +1,51 @@
+title: Stamina in fights and on the move
+icon: 🫁
+status: ingame
+note: going by the installed code; costs are tuning numbers
+order: 50
+updated: 2026-11-09
+authority: stat-formulas > Agreed
+authority: spec-mobility > Jumps
+authority: none | stamina rules are kept in the game design specification and the stamina decision, which the site does not list yet
+
+== summary
+Attacks, feints, guards, sprinting, jumping, climbing moves and the dodge all draw on one stamina bar. It comes back when you stop exerting yourself for a moment. Running hard only costs stamina while you are actually moving, and turning is free.
+
+== facts
+110 | an ordinary character's maximum
+12 a second | stamina a sprint costs
+9 a second | how fast it comes back
+0.75 s | without exertion before it comes back
+0 | stamina a turn costs
+
+== detail
+**Rules (decided):**
+
+- Sprinting spends stamina only while you are asking to move. Holding the key while standing still or only turning costs nothing.
+- Holding a guard drains stamina over time; a successful parry gives a little back.
+- Turning has no stamina cost.
+- Your maximum is `50 + 0.3 × (CON + STR/2 + DEX/2)`; an ordinary character has 110. It comes back at a flat rate.
+- You see your own stamina; nobody else's is shown to you.
+
+**In the installed game** (going by its code), stamina is on for everyone:
+
+| Action | Stamina |
+|---|---:|
+| Start charging an attack | 4 |
+| Release the strike | 6 |
+| Feint | 2 |
+| Guard held | 5 a second |
+| Successful parry | 2 back |
+| Dodge | 12 |
+| Jump | 4 |
+| Sprint | 12 a second |
+| Coming back | 9 a second, after 0.75 s without exertion |
+
+**Design numbers for climbing:** starting a vault, mantle or pull-up costs 6; moving on a ladder, rope or vine costs 2 a second, and holding still on it costs nothing.
+
+**A default filled in by AI:** once you are exhausted, the sprint stops, and you let go of the key before you can sprint again. Exhaustion does not slow your turning.
+
+Using a weapon too heavy for your Strength makes all its costs much higher; see [[combat/crafted-weapons]].
+
+== history
+- **Nov 2 to 3:** stamina was switched off for everyone until it was fleshed out, with the bar showing full. **Nov 9:** it was brought back on. The game design specification still carries the older "off" wording.

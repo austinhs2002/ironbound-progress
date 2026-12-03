@@ -1,0 +1,71 @@
+title: Three layers, with only the outer one drawn
+icon: 🧥
+status: decided
+note: not in the game: no armour can be worn yet
+order: 10
+updated: 2026-11-30
+authority: armour-plan > Newest direction
+authority: armour-decisions > 2026-11-23
+authority: armour-plan > 4. What it costs to build
+
+== summary
+Armour goes on in layers, as it really did: a padded gambeson, mail, then plate on top, and you see only the outermost one. Light armour is a gambeson or another light piece such as leather. Medium is mail, or scale, lamellar or brigandine; none needs anything under it, though a gambeson makes them noticeably better. Heavy is plate, worn only over a gambeson, with mail between if you choose. Each step up costs more weight, coin and stamina. What lies beneath counts in the rules without being drawn, and shows if the outer piece breaks.
+
+== facts
+plate only | needs a gambeson beneath
+1 | piece per layer on each body part
+3 pieces | in a full soft layer: head, body, legs
+instant | changing armour in a fight, for now
+a fourth | cosmetic layer for surcoats, tabards and cloaks
+
+== detail
+| Tier | Needs beneath | What is worn there | Layer |
+|---|---|---|---|
+| **Light** | nothing | A gambeson, or another light piece that looks different (leather, bone) | 1 |
+| **Medium** | nothing (a gambeson helps) | Mail, or another medium piece that looks different (scale, lamellar, brigandine) | 2 |
+| **Heavy** | a gambeson; mail optional | Plate | 3 |
+
+**Only plate needs a gambeson.** Mail, scale, lamellar and brigandine need nothing beneath, and each gains from a gambeson under it.
+
+**The ladder** (confirmed Nov 30): a gambeson; mail, with or without a gambeson; plate with a gambeson; all three. The wearer's plain clothes count as nothing. The armour plan is still to be rewritten to match.
+
+**The rules of dressing** that still stand:
+
+- Layers go on from the inside out and come off from the outside in. The game refuses to take a gambeson off from under a cuirass.
+- One piece per layer per body part. No two shells, no two mail shirts.
+- Padding and mail are **whole garments**: one padded coat covers the torso and both arms, and one mail shirt does the same (decided Nov 10). A full soft layer is three pieces: head, body, legs.
+- Dressing should not be a chore: double-clicking plate with the right layers in the pack puts them on first, and a saved kit goes on in order with one action (the plan's proposal).
+- Changing armour during a fight is allowed and instant for now (decided Nov 10, "for now").
+
+**Per body part:** head (padded cap, mail hood, helmet), torso (padded coat, mail shirt, cuirass or another shell), each arm, and legs. Hands and feet are not hit regions.
+
+**What is drawn**
+
+- **Why it is cheap to build:** each piece is fitted to the body only, never to the layer beneath. True visible layering would need every shell to clear every under-layer on every body type, in every pose.
+- **Almost no extra art:** a padded set, a mail set and the shells were needed anyway, because each is also worn on its own. Layering only decides which one is drawn.
+- **Garments that span parts** (a padded coat, a mail shirt) are one mesh cut into body, left sleeve and right sleeve, so a cuirass can hide the body section and leave the sleeves showing.
+- **What stays invisible, and is accepted:** plate over mail looks the same as plate over padding; a mail shirt's skirt disappears under plate legs.
+- **A fourth, cosmetic layer** (surcoats, tabards, cloaks) is the one exception to "only the top layer is drawn", and is built last (the plan's default, not asked separately).
+
+| What changes on the host | Cost |
+|---|---|
+| Three slots per body part where there was one; an item may cover several parts; putting on and taking off check the order | A save and protocol change |
+| The character screen shows three rows per part, or a column per layer | A small design pass with the interface |
+
+== words
+Nov 30, 2026 | "Plate needs a gambison, mail needs nothing, but it's really nice to pair with gambison (in statwise)" | confirming the layers
+Nov 30, 2026 | "I agree with your default." | to scale, lamellar and brigandine needing nothing beneath, like mail, with a gambeson giving a benefit
+Nov 12, 2026 | "We go with the layering. it provides a framework for light, medium and heavy armor, and a final light armor can look different than a gambison, but a gambison is required to go into a medium armor. A medium final piece can look different than mail, but a gambison -> mail is required to go into putting on a plate." | the layers; what it requires was changed later, see the history
+Nov 23, 2026 | "we shouldn't require mail for gambison. mail can often be worn over simple cloth, and for this purpose, the simle cloth of the wearer is not anything here. So it's really only a hard rule for plate, or plate+mail" | asked whether a gambeson should be required under any metal piece
+Nov 10, 2026 | "yes" | to padding and mail as whole garments
+Nov 10, 2026 | "Yes" | to changing armour mid-fight being allowed and instant for now
+Nov 9, 2026 | "rather than just "putting on plate", should they put on what they would before it, and we only ever end up with the graphics of the outter layer"
+
+== open
+Does anything other than a gambeson count as the padding under plate? | The plan's reading, to confirm in play: only a gambeson counts. A leather jerkin does not stand in for it.
+
+== history
+- **Nov 9 (the plan's first form):** padding, then mail, then a shell, with mail under a shell *optional*, as it mostly was after about 1450. Replaced Nov 12: the layers became the three tiers.
+- **Nov 10:** metal without padding is refused outright ("correct, such a combatant would likely be useless. I agree"). Narrowed Nov 23 to plate only.
+- **Nov 12, changed since:** a gambeson was required under any medium armour (changed for mail Nov 23, and for the other medium pieces Nov 30), and both a gambeson and mail under plate (mail made optional, confirmed Nov 30).
+- **Optional, left out for now (the plan):** a strip of mail showing at a shell's armpit or hem when mail is beneath. It would give away what is underneath.

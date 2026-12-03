@@ -1,0 +1,103 @@
+title: Tarania, the western peninsula
+icon: 🧭
+status: decided
+note: partly in the game: only River Yard and some of the land around it; the rest of the peninsula is not in the installed game
+order: 40
+updated: 2026-11-27
+authority: world-plan > 2. Scope
+authority: world-plan > 3. The land
+authority: world-plan > 4. Regions
+authority: world-plan > 10. The landscape standard
+authority: world-plan > 16. Names
+authority: dommer-decisions > Peninsula
+authority: dommer-decisions > River Yard's plain becomes river country
+
+== summary
+Tarania is the land where play begins: a peninsula of about 298 km² with seven regions, a great mountain, rivers, roads, towns and a coast that changes its character as you follow it. It is about 77 minutes of running from coast to coast. The whole of it, out to its coast, its eastern border and its southern neck, is meant to be made, and the village's level of detail is the least any place in it should reach.
+
+== facts
+46 | named anchor places
+22 | stretches of coast
+about 300 m | the longest straight run of any coast stretch
+about 330 m | width of the southern neck, the Hals
+6.9 km | length of the open land border
+
+== detail
+**Size.** About 22.9 km east to west and 23.1 km north to south. Skaldan lies to the north-east and Yurtan to the east, across an open land border 6.9 km long. The southern headland narrows to a neck about 330 m wide, the Hals, and opens toward Nubia. Keldren land faces the south-west shore across water about 700 m wide at the nearest, with no walkable link. No other ground is above 1,250 m apart from [[world/hochtaran|Hochtaran]], and nothing outside the mountain range is above 650 m. The other uplands are the Hardt (430 m), the Kahlenberg (650 m), the Weissenstein (240 m) and the Sturmhaupt (145 m).
+
+**The Kahlenberg** is an open grass ridge with a bald granite dome for its summit, standing over the northern high road, with about 340 m of bare rock face at 63 to 70 degrees on the road side. It should read as real bare rock, with slab joints, water streaks, a few grassed ledges, boulders at its foot and a ring of real standing stones on the bare top. The way up is by the open west and north sides.
+
+**The regions**
+
+| Region | Character | Signature places |
+|---|---|---|
+| The river country | floodplains and working terraces, wooded scarps, old channels, stepped settled land | Slate Fold, Zweistrom, the Altwasser, Taranis, the Kohlerwald, the Riedau |
+| The Western Woods | oak and hazel woods in folds, cut valleys, coastal rock ribs | the Zwillinge, the Haselklamm, Hagenau, the Westerhorn, the Orgel, the Brandung |
+| The northern uplands | grazing backs, steep wooded seams, wet folds, exposed saddles, a mountain coast | the Buchleite, the Kahlsattel, the Erlenstiege, the Erlenmoor, the Nordbucht, the Kaltenbucht, the Nordblick, the Nordmark |
+| The Taranian mountains | a lower crest with two lesser summits, and Hochtaran east of it | Hochtaran, Three Ribs and the Scree Fold, the Hochkar, the Arnjoch, the Taranians Grat |
+| The eastern grasslands | open slopes, broken scarps, wooded cuts | the Kalkstufen, the Schotterau, Weissgrund, the Rote Wand, the Ostkar, the Ostwatt |
+| The southern lowlands | dry pale shoulders and groves against streams that run all year | the Weissenstein, the Sonnberg terraces, the Lauterklamm, the Torsteine, the Salzgarten, the Kalkgrotten |
+| The southern headland | wind-open headlands, sheltered coves, views of two seas, the neck | the Sturmhaupt, Elfenblick, the Hals, the Goldau |
+
+The plan has 46 named anchor places. They are examples of each region's character, not all it holds.
+
+**The coast, in 22 stretches.** No stretch is a straight run of more than about 300 m, and every beach, cove, cave and ledge a player can reach has a walkable way out.
+
+| Stretch | What it is |
+|---|---|
+| the Skaldan Strand | shingle storm beaches under low turf cliffs, facing Skaldan |
+| the Nordwand | the range falling into the North Sound: slopes and cliffs of 200 to 430 m, one landing |
+| the Kahlen coast | the Kahlenberg's grass sea slope, pocket beaches, a seabird cliff |
+| the Nordbucht | the north's one broad sand bay, with dunes |
+| the Scharen coast | low rock platforms and skerries, a haven behind the largest |
+| the Westerhorn | moor-topped cliffs of 60 to 95 m, a sea arch, the farthest shore from any road |
+| the Zwillinge coves | oak woods to the water round drowned valleys and gravel coves |
+| the Langnase | the long western cape, ending in the Orgel's basalt columns |
+| the Lindhaven roads | the cape's sheltered side: calm water, wooded bluffs, the town's inlet |
+| the Brandung | the great surf beach, 2.5 km of sand and dunes |
+| the Westhaupt | red-brown sandstone cliffs round the south-west corner |
+| Hagenau Bay | farmed earth cliffs and a working cove |
+| Taranis Bay's west shore | low woods, creeks and saltmarsh |
+| the Riedau | the capital's river delta |
+| Taranis Bay's east shore | pale bluffs and fish weirs |
+| the Weisse Kuste | five kilometres of white limestone cliff, coves and sea caves |
+| the Narrows shore | the Lauter's estuary, Elfenblick, the neck's west side |
+| the Sturmhaupt shore | warm low cliffs, wave-cut benches and tide pools |
+| the Sonnberg shore | terraces to the sea, and the Salzgarten's salt pans |
+| the Haff | a shingle bar with a lagoon behind it |
+| the Ostwatt | the Weissach's estuary and its flats |
+| the Steppe shore | grass to the cliff edge over the Middle Sea |
+
+**What the land has to be like**
+- The village is the minimum level of material, fitting and detail, not the ceiling.
+- It is composed at three sizes: ridges, valleys and coasts (0.5 to 5 km); shoulders, cuts, shelves, saddles, hollows and bare rock (20 to 300 m); roots, stone, worn edges, damp ground and working objects (0.1 to 5 m).
+- From 50 to 250 m a place still reads by its ground, tree masses, rock and field edges, never as a green sheet.
+- Water makes sense: a ravine belongs to a catchment, a basin has an outlet, a waterfall has a real fall.
+- Land comes first, then roads. The land is not flattened to meet a road.
+- Grounded and worn; no regular triangle patterns; big rocks used generously and with intent, seated and closed underneath; no landform drawn out along a ruler.
+- The Western Woods are oak with hazel under it. No northern tree stands in for a southern one: until the southern trees are ready, the south's ground, grass, rock and groves are made and its trees wait.
+
+**River Yard's surroundings.** Outside the village the installed world still has flat stand-in ground. It is to become real river country, with the village's own buildings, fields, burial ground, meadow and routes kept as they are. The true-scale far mountains are to replace the village's older backdrop ridges.
+
+**Already made apart:** a mountain area, Three Ribs and the Scree Fold, is not in the installed game. It is to join the land after more work, when that region is reached; its heights stay as made.
+
+**Order of making:** the river country outward from what exists; north to Altenbruck; one sample of each land type; Taranis and its delta; the west, the north coast and the east; then the south, and the mountains with Hochtaran last.
+
+**First public release** is all of Tarania, with perhaps hints of the neighbouring lands. Elves and the underground do not come at first.
+
+== words
+Nov 19, 2026 | "I'm going for a long deep dive scope to just build the rest." | the scope
+Nov 10, 2026 | "All of Dommer with perhaps hints of Nubia, Yurtan, Hladan lands, a speckle of Keldren islands." | the public release (said before the renames)
+Nov 6, 2026 | "The work was good of the plan, but it sort of follows the mundane level of detail the existing village does. That was not what I wanted." | on the first new place
+Nov 21, 2026 | "yes thats acceptable. We have a good plan." | turning the flat ground round River Yard into river country
+Nov 21, 2026 | "Yes the skylines are acceptable." | the true-scale far land
+Nov 22, 2026 | "okay yes" | keeping the Kahlenberg's summit where it ended up, as a bare rock dome
+Nov 19, 2026 | "yes, give them names. Not like "wingless dragon kin" issue we encountered once before that had to be purposefull renamed by me as Wyvern" | real names for places
+Nov 14, 2026 | "it's work is useful and will integrate, but behind in improvement. It will get passes as we work to that region (the meshing of terrain)" | the mountain area made apart from the village land
+
+== open
+The walkable hints of the neighbouring lands (1 to 2 km past the border and the neck) | Meant for the public release; not part of the present land work
+
+== history
+- Nov 10: the plan for early testing was to be what already existed plus the mountain at its true far shape and a path up to it. Replaced Nov 19 by making all of Tarania.
+- The plan's text still lists River Yard's surroundings as a question not yet answered. The developer approved it on Nov 21 and again on Nov 27.

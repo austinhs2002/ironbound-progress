@@ -1,0 +1,38 @@
+title: Wading and swimming
+icon: 🏊
+status: ingame
+note: going by the installed code
+order: 340
+updated: 2026-11-06
+authority: spec-mobility > Water
+authority: gameplay-decisions > Gameplay rules
+
+== summary
+In shallow water you wade, and once it is deep you swim on the surface. Deep water puts your weapon away, and you cannot fight while swimming. You can drown, and a heavy load can pull you under.
+
+== facts
+3.5 m/s | wading speed
+2 m/s | swimming speed
+from 1.15 m | how deep the water must be to swim
+no | sprinting or diving in water
+
+== detail
+**In the installed game** (going by its code):
+
+| In the water | Value |
+|---|---:|
+| Wading | 3.5 m/s (faster than a walk, slower than a run) |
+| Swimming | 2 m/s |
+| Deep enough to swim | from 1.15 m |
+
+- No sprinting while wading or swimming, and no diving.
+- Deep water overrides crouching and crawling. Leaving the water brings you back to ordinary movement.
+- How weight slows you, sinks you and runs out your breath is in [[armour/turning-swimming]].
+- Swimming horses and other animals are in [[creatures/water]].
+
+== words
+Nov 6, 2026 | "wading in water should be a bit faster"
+Nov 6, 2026 | "3.5" | choosing the wading speed
+
+== history
+- Wading was 2.5 m/s before Nov 6.

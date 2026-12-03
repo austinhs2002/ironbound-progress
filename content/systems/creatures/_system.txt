@@ -1,0 +1,11 @@
+title: Animals and creatures
+icon: 🐾
+order: 100
+line: Wild animals, hunting, taming, mounts and dragons, on a real-life baseline.
+home: creatures
+attached: animal-map | See the animal map
+== summary
+Real animal behaviour first, with fantasy and game rules on top: wild animals, hunting and butchery, taming, mounts and dragons.
+
+== detail
+Animals live by real habits unless a rule here changes them. The bodies you hunt, and the carts and pack animals that carry them, are shared with [[inventory/hauling|the inventory chapter]].

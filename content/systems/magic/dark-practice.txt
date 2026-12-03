@@ -1,0 +1,28 @@
+title: The dark practice
+icon: 🌑
+status: decided
+note: what it costs per cast and what it buys are not designed
+order: 80
+updated: 2026-11-10
+authority: magic-outline > 8. The dark practice
+
+== summary
+Necromancy is a step a mage may take on top of their path, not a path of its own. Every necromantic cast has a cost to the caster and marks them as a criminal that guards will attack. It can sit inside any path; a Divine caster only if their church is evil.
+
+== facts
+global grey | what necromantic casting makes you
+no | murder counts or reputation loss from it
+not designed | what each cast costs and what it buys
+
+== detail
+- It is the way of something like an undead necromancer specialist, not the Sorcerer's way, and it can sit inside Wizardry, Sorcery or the Divine path (if the church is evil).
+- Casting necromancy always has a cost to the caster. It makes the user a criminal, global grey, so guards attack them. It does not add murder counts or reputation loss.
+- *Filled in and accepted with the outline:* a further step taken on top of a path, not a fourth path.
+- Summons and undead pay like pets and share the same control capacity.
+
+== open
+How much each cast costs.
+What the practice buys.
+
+== history
+- **First draft, corrected the same day (Nov 10):** the dark practice paid with the caster's life. It does not.

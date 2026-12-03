@@ -1,0 +1,37 @@
+title: Where ingredients come from
+icon: 🧺
+status: decided
+note: partly in the game: wild foraging, a well and NPC sellers; player farming is not in
+order: 60
+updated: 2026-11-12
+authority: food > Settled (continued)
+authority: food > From other keepers
+authority: food-decisions > Food and drink
+
+== summary
+You gather herbs, berries, mushrooms and honey in the wild, and buy grain, vegetables and grapes from village farmers whose fields you see being worked. Meat comes from hunting. Growing your own comes later, on a plot by your house.
+
+== facts
+1 to 4 silver | what food prices run to
+2 | farmers who sell grain, vegetables and more
+later | player farming, on a plot by your house
+
+== detail
+- **Gathered in the wild:** herbs, berries, mushrooms and honey.
+- **Bought from NPC farmers in villages:** grain, vegetables and grapes. Their fields are visibly worked.
+- **Player farming** on a house plot comes later with housing. Cooking works from the start without it.
+- **Meat** follows real proportions: how much you get from an animal is in [[creatures/butchery]]. Meat takes room at the flesh rate; see [[inventory/slots]].
+
+**Food for animals** (decided Nov 12): animals eat their real diets. Horses and donkeys eat hay, oats or grass; wolves, bears and jumping spiders eat raw meat from the kill. Oats and hay are sold at stables and farms. The rules for feeding are in [[creatures/keeping-mounts]] and [[creatures/companions]]. Since horses can graze, feed is mostly a convenience and travelling supply.
+
+**In the installed game** (going by its code):
+
+- **Wild:** berries, mushrooms, herbs, mint and a wild hive by the village, which grow back; and a well for water.
+- **Two farmers** sell grain, flour, vegetables, grapes, milk, mutton, salt, honey and cheese.
+- **The tavern menu** sells food and drink, and **the watchtower provisioner** sells bread and water.
+- Prices run from 1 to 4 silver.
+- Player farming is not in.
+
+== words
+Nov 12, 2026 | "Gather wild + buy from farm NPCs (Recommended)"
+Nov 12, 2026 | "Their real diets (Recommended)" | on what animals eat

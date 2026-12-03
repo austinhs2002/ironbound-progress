@@ -1,0 +1,22 @@
+title: No attributes for characters you don't play
+icon: 📌
+status: decided
+note: decided so far, and left open to change; build state not checked
+order: 40
+updated: 2026-11-24
+authority: creatures-decisions > Creatures and animals
+
+== summary
+So far, characters you don't play have no Strength, Dexterity or other attributes. If that stays, their stats, resistances, turning and fighting are set values and do not come from scores the way a player's do. Animals never have attributes.
+
+== facts
+no | attributes for the people of the world, so far
+never | attributes for animals
+fixed | stats and fighting, for each kind and level
+
+== detail
+- Whether the people of the world ever get attributes is left open; so far the answer is no.
+- The record reads this as values fixed for each kind and level.
+
+== words
+Nov 24, 2026 | "It's up in the air if NPCs ever will (so far decided not), and their stats and resist rates and turn rates and combat will be rather baked, rather than dynamic with "dexterity"."

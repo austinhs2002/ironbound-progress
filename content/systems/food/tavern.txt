@@ -1,0 +1,36 @@
+title: The tavern and its evening
+icon: 🍻
+status: decided
+note: partly in the game: the Common Room, beds, a long rest and an evening bard
+order: 140
+updated: 2026-11-12
+authority: food > Settled (continued)
+authority: food-decisions > Food and drink
+
+== summary
+Each town has a tavern that is a real place to gather, with seats, a hearth, chatter and a bard in the evening. Sitting there counts as rest, and you can rent a bed upstairs for a long rest. Games of dice or cards may come later.
+
+== facts
+5 silver | a bed upstairs
+3.5 hours | an in-game day, in real time
+The Common Room | the tavern's name
+
+== detail
+- **Run by the town** (an NPC tavern in each town), which always sells plain food and ale. Players sell their own meals and brews there; see [[food/tavern-menu]].
+- **Seats and tables:** sitting counts as rest.
+- **Rented beds upstairs** give the long rest; see [[food/rest]].
+- **A hearth, NPC chatter and a bard in the evening;** see [[food/bard]]. Dice or card games later.
+- **Brawls** can happen, and guards answer in proportion; see [[combat/brawls]].
+- **Player-built taverns** in houses come later.
+
+**An evening every time you play** (decided Nov 12): an in-game day lasts only a few real hours, so every time you play you see a dusk and a tavern evening. Travel and timers stay on real time, and there is still no fast travel. The exact length was not chosen; 3 to 4 hours was the example.
+
+**In the installed game** (going by its code): the tavern is The Common Room. Beds cost 5 silver, there is an evening bard, and an in-game day lasts 3.5 real hours. NPC chatter and sitting as rest were not checked.
+
+== words
+Nov 12, 2026 | "NPC taverns, player-stocked (Recommended)"
+Nov 12, 2026 | "As recommended, but hopefully we can design this so guards don't go full murder on a brawling event. Like real life." | on the tavern as a gathering place
+Nov 12, 2026 | "Shorter in-game day (Recommended)"
+
+== history
+- Nov 12: an earlier rule of no sped-up clock (Oct 30) gave way to the shorter in-game day.

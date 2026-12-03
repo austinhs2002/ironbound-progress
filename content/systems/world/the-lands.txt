@@ -1,0 +1,68 @@
+title: The lands of the world
+icon: 🌍
+status: decided
+note: not in the game; an accepted layout, with exact coasts and hills fitted when a land is built
+order: 10
+updated: 2026-11-22
+authority: world-outline > 2. The world in one view
+authority: world-outline > 3. The lands
+authority: world-outline > 6. Judgement calls
+authority: spec-geography > Relative geography
+
+== summary
+The world is a ring of lands around an enclosed Middle Sea and, beside it, the dry Wasteland of the Orcs. Tarania, the western peninsula, is where play begins; Skaldan lies north, Yurtan runs east to a long dwarf mountain range with Mashi beyond it, Nubia, a desert and Wuri lie to the south, and the forested Elven Land sits in the south-west. It is about 101 km from west to east and 88 km from north to south, with about 4,300 km² of land.
+
+== facts
+about 298 km² | Tarania alone
+about 36 km | length of Dornhald's Spine
+about 2,700 m | the height the Spine rises to
+about 100 | players at once in the first smaller region
+more than 1,000 | players the long-term design aims at
+
+== detail
+| Land | People | Where and what | Named places |
+|---|---|---|---|
+| **Tarania** | Taranian | The western peninsula: temperate north, Mediterranean and savannah south; Hochtaran, 2,300 m | Taranis (capital) |
+| **Skaldan** | Skaldan | The cold north: a fjord coast that wraps round the north of Tarania, conifer and birch, upland fells. Its southern march reaches down to the Maw | Hemland (capital), Fjordsted (on the fjord coast nearest Tarania), Kaldung (the march town, the nearest city to the Maw) |
+| **Yurtan** | Yurtan | Frontier forests and a Mediterranean shore along the Middle Sea; then open steppe; cold forest in the north under the Spine; a second warm coast in the south | Merv (largest city, on the steppe river at the crossroads) |
+| **Dornhald's Spine** | Khazan, Frioden | A north to south range about 36 km long, to about 2,700 m. Khazan country is the temperate centre and south; Frioden is the snowy north, on a cape across the Frioden Bight from Skaldan | the dwarf places are not yet named |
+| **Mashi** | Mashi; Iwami deep below | A steep wet coast under the Spine, opening to a broader plain in the south | Mashi (the old city against the mountains), Guojing (capital) and Gohyang (its fishing sister town, close by on open land) |
+| **The Wasteland** | Titanids; the Spartoi enclave; Mawkin at the doors | Dry living wasteland, beige to dark grey, a scarp along its western shore, three volcanoes at the centre | not named |
+| **Nubia** | Nubian | The northern savannah on the Middle Sea's south shore and up the Kandake river | Kerma (near the river's mouth), Nepata (capital, mid-river), Meroe (upriver, at the desert's edge) |
+| **The desert** | none settled | Sand and stone between Nubia and Wuri, reaching the Wasteland's south-west door | |
+| **Wuri** | Wuri | Warm wet jungle under southern highlands, with savannah and desert reaches. The world's southern end | Wouri (capital) |
+| **The Elven Land** | Keldren, Saelren, Verathi | Old forest and jungle. Keldren hold the north-east coasts that face Tarania and Nubia; Saelren the interior with its mushroom groves; Verathi the south-west uplands and their shallow cave cities | the elven places are not yet named |
+
+**The states.** Yurtan has no named state, on purpose. The dwarf land is simply "the Khazan", and its state may be called an empire. Frioden is a kingdom. The Iwami are a guild state. The Taranian state is called the Dominion, sometimes also the Taranis or the Taranian Dominion.
+
+**Judgement calls**, where the written lore was silent or pulled two ways:
+
+| Call | Standing |
+|---|---|
+| The Wasteland's northern door, the Maw, sits where Skaldan's march and the Yurtan frontier meet | accepted |
+| The enclosed Middle Sea east of Tarania, and Nubia's three towns on one long river, the Kandake | accepted |
+| The whole world's size, about 4,300 km² of land | settled. Tarania alone is about 298 km², at about Mortal Online 2's size |
+| Hochtaran is not the world's highest mountain: Dornhald's Spine rises to about 2,700 m | accepted |
+| The Mashi came round the south end of the Spine to the steppe; two ways link Mashi and the steppe, a high pass and a longer low road; the Iwami have two tunnels to the surface, to Khazan country and to Frioden | accepted |
+| Two Mawkin settlements, one at each of the Wasteland's doors | accepted |
+| About 88 km carries the world from snow to jungle, as Tarania's 23 km already carries temperate to savannah | a default, not asked about on its own |
+
+**Geography rules from the specification:** a believable spread of broad plains, rolling hills, basins, forests, rivers and mountains. Mountains may hold passes and valleys without cutting most habitable land into forced corridors. Broad foothills and open land are kept where they fit, and not every border between peoples is a wall of mountain. Roads, bridges and passes can be the quick routes while going cross-country stays useful. A smaller connected region for about 100 players at once comes before the eventual large world, and the long-term design aims at more than 1,000. Growing the world must not quietly move deposits, settlements, property or legal borders.
+
+== words
+Nov 10, 2026 | "go ahead and try to construct the whole world as you see it exists from the lore." | asking for the outline
+Nov 10, 2026 | "The old spec didn't want the whole world to be about normal size, it wanted dommer to be about mortal size." | on the world's size (said before the renames)
+Nov 10, 2026 | "Size is right" | shown about 4,300 km² of land
+Nov 10, 2026 | "No, 2300 vs 2700 is fine." | on a higher peak outside Tarania
+Nov 10, 2026 | "I like it. you're very creative." | on the Middle Sea and the long river
+Nov 10, 2026 | "They are more a nation than a nationstate, a nomadic people. Intentional." | Yurtan has no named state
+Nov 22, 2026 | "I would like to switch Dom to Taranis. It sounds cool as hell." | naming the capital (said before the renames)
+Nov 22, 2026 | "Yes make the change to conform to Wouri" | the Wouri Empire
+
+== open
+Names for the places the lore leaves unnamed (dwarf, elven and Orc places, and settlements beyond the named ones) | In each people's own flavour
+
+== history
+- Nov 10: a first draft of the outline was reshaped on the developer's notes: Skaldan moved toward Tarania, the sea pushed in round the mountain range, and the coasts of the Elven Land, Nubia and Wuri were given more character. The Wasteland stayed as it was.
+- Nov 10: the dwarf range's working label gave way to Dornhald's Spine, after Dornhald, the Sleeper Under Stone, whose back the mountains are.
+- Nov 22: several lands, peoples and places were renamed.

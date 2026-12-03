@@ -1,0 +1,34 @@
+title: The first animals to hunt
+icon: 🐗
+status: decided
+note: partly in the game: ten kinds are placed; boar and giant crickets are not among them yet
+order: 20
+updated: 2026-11-10
+authority: creatures > 2. Real-life baseline
+authority: creatures > 4. Rules for players
+
+== summary
+Tarania's first animals are deer, boar, rabbits, wolves, bears and wild horses, with giant crickets on the southern grass. Hunted animals come back on mostly fixed timers, around five minutes, so the country near a town can't be hunted empty for long. Every pack or herd is mixed: a few weak young ones, many in their prime, and a strong leader.
+
+== facts
+10 | kinds of animal placed in the game so far
+1 to 100 | the levels wild animals come in
+not yet | boar and giant crickets in the game
+
+== detail
+**In the installed game** (going by its code): ten kinds live around River Yard and the land south of it: rabbits, deer, wild horses, wild donkeys, bison, red foxes, wolves, brown bears, giant beetles and giant jumping spiders. Herds are mixed by age, animals are stronger far from town, and their level shows in size and scars (the scars were not checked). **Not placed yet:** boar and giant crickets.
+
+**The first set** (decided Nov 10): deer, boar and rabbits; wolves and bears; wild horses, the ones players tame; and one giant insect for fun, the **giant cricket**. Southern savannah animals were not picked for the first set.
+
+**Coming back** (decided Nov 10): animals return on fixed timers everywhere, and heavy hunting only makes the timer a little longer. This is a game rule on top of the real-life baseline, since real herds would not recover this way. The developer set the centre of those times at about 5 minutes.
+
+**Levels** (decided Nov 10): wild animals have levels from 1 to 100, mixed by age in every pack or herd as in real life. Deeper wilderness skews higher and land near towns lower. Level shows on the animal: bigger and more scarred means higher. A higher level is considerably tougher, and harder to tame.
+
+== words
+Nov 10, 2026 | "Something between recommended to fixed so noobs or people reliant on the towns aren't getting griefed by others just hunting exhaustively" | on how hunted animals return
+Nov 10, 2026 | "Like 1, but normalize around 5 minutes." | on the return times
+Nov 10, 2026 | "It depends on what level it was in the wild." | what level a tamed grown animal has
+
+== open
+Exact return times for each animal | Centred on about five minutes
+Which real animals besides deer are the ones to farm | Not yet proposed

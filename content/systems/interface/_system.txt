@@ -1,0 +1,12 @@
+title: Interface
+icon: 🖥️
+order: 120
+line: What a player sees and hears around the game: the screen, the windows, the keys, the settings, emotes and sound.
+home: ui-design
+home: ui-decisions
+
+== summary
+Interface covers what is on screen, how it looks, the keys and settings, and also emotes and sound. The aim is a dark, warm, worn fantasy look with very little on screen while nothing is happening. Much of this is already in the installed game. Text chat, voice chat and a hotbar are not.
+
+== detail
+The interface design is a research and design paper from Nov 9. Newer decisions from play-tests stand over it. Its own proposals count as proposals here unless a decision in the developer's words covers them.

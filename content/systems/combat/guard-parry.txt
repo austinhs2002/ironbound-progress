@@ -1,0 +1,40 @@
+title: Guarding and parrying
+icon: 🤺
+status: decided
+note: partly in the game: guarding, matching sides, the parry bind and the stamina return. Clearer left and right guards were not checked, and the chip rule practically never applies
+order: 20
+updated: 2026-11-07
+authority: gameplay-decisions > Combat
+authority: stat-formulas > Agreed
+authority: none | the parry rules are also kept in the game design specification, which the site does not list yet
+
+== summary
+You block by holding your guard on the side the blow comes from, and a correct parry stops the attacker's swing where it meets your blade. The two blades hold together for a moment, in which the person you parried cannot start a new attack but can still guard. Your only reward is a little stamina. Holding a guard up drains stamina over time.
+
+== facts
+0.35 s | how long the bind lasts
+5 a second | stamina a held guard drains
+2 back | stamina a successful parry returns
+0 to 100 | percent of a hit that can get through a parry
+
+== detail
+**Rules (decided):**
+
+- Directional parries: guard the matching side. Facing each other, your right guard meets their left attack and your left guard meets their right; overhead and thrust match overhead and thrust.
+- A parried swing stops at contact, holds in a **bind** of about 0.35 s (tunable), then recovers. The parried player cannot attack during the bind but can guard, and is not otherwise punished.
+- If a parry counter is ever added, it is a short timing window, never a bonus you can bank.
+- Left and right guards must be clearly readable, both to the defender in first person and to the attacker watching.
+- A related first-person framing change for held side charges, so more of the blade shows, was placed in a later build.
+- A parry arc that only covers your front is deferred. Today's design lets a parry work whichever way you face.
+
+**Chip damage through a correct parry** (decided Nov 7): `attacker's Strength − defender's Strength − defender's Blocking`, held between 0 and 100, is the percentage of the hit that gets through. It counts as a hit to the torso, so torso armour reduces it. A correct parry normally stops everything. In the installed game Blocking is fixed at 100 until the Blocking skill exists, so chip damage would need the attacker to beat the defender's Strength by more than 100.
+
+**In the installed game** (going by its code): guard on the right mouse button; the 0.35 s bind; a successful parry returns 2 stamina; guarding drains 5 stamina a second.
+
+== words
+Nov 3, 2026 | "yes, a parry should end an attackers swing"
+Nov 3, 2026 | "only reward the defender with stamina, and not punish a player for being parried. However, preventing the parried player from retaining aggressive momentum makes sense. Let's go with A" | on what follows a parry
+Nov 3, 2026 | "it's hard still to tell between right and left block. We should address and fix that"
+
+== open
+The bind is to be judged by playing with others before it is treated as settled in feel.

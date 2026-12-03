@@ -1,0 +1,65 @@
+title: The weapon families and their names
+icon: 🗡️
+status: decided
+note: partly in the game: every player carries one longsword, and no other weapon can be had
+order: 80
+updated: 2026-11-09
+authority: armour-decisions > Armour, weapons and items
+authority: weapons-report > 1. Our weapon list today
+authority: weapons-report > 2. History check
+
+== summary
+The weapons are meant to be the ones people really carried: daggers, swords, spears, axes, hammers and bows, with more families to follow. Players see the names Longsword and Shortsword, and Warhammer for the two-handed hammer and Hammer for the one-handed one. After today's weapons, shields and polearms come first, then maces or clubs and one-handed axes, then the crossbow.
+
+== facts
+6 | families the design numbers cover
+one | longsword each player carries today
+bronze | the material swords start at
+0.35 to 1.65 m | reach from the dagger to the spear
+
+== detail
+**Decided (Nov 9):**
+
+- **Names:** Longsword (two-handed), Shortsword (one-handed), Warhammer (two-handed), Hammer (one-handed). "Two-handed sword" is only a description, not a game name.
+- **Materials:** bone and stone make daggers, spear and arrow points, axe heads and club or mace heads. Swords start at bronze.
+- **New families, in order:** shield and polearm; then mace or club and one-handed axe; then the crossbow, together with the work that makes bows shoot.
+- **Dropped:** the cestus and knuckle tools.
+
+**The six families the design numbers cover** (steel; reach is from the forward hand):
+
+| Family | Reach | Mass | Hands | Where it hurts |
+|---|---:|---:|---|---|
+| Dagger | 0.35 m | 0.4 kg | one | the blade |
+| Shortsword | 0.75 m | 1.2 kg | one | the blade |
+| Spear | 1.65 m | 2.0 kg | two | only the head, its last 0.23 m |
+| Longsword | 1.00 m | 2.5 kg | two | the blade |
+| Two-handed axe | 1.12 m | 2.4 kg | two | the offset edge |
+| Warhammer | 1.10 m | 2.4 kg | two | the head |
+
+A hit with a haft or socket uses up the strike: no damage, and no reward to the other side.
+
+**In the installed game** (going by its code): every player carries one longsword. The six families exist in the code, but a player cannot get another. There is no bow, shield, polearm or mace.
+
+**What the history check found** (research, not decisions): nearly everyone carried a knife; the common soldier's weapon was the spear with a shield, later polearms; bows were everywhere; axes were everyone's tool; swords were for those who could afford them.
+
+**Suggested by that research and not decided:**
+
+| Weapon | The suggestion |
+|---|---|
+| Falchion, seax and messer | cheap single-edged blades, as looks within the Shortsword family |
+| Sling, javelin, quarterstaff | optional additions |
+| Pike | optional, later; it suits large battles |
+| Lance | later, once there is mounted combat with it |
+| Ball-and-chain flail | not recommended: real but very rare |
+
+**Carrying them** (a design sketch, not decided as stated): swords on the left hip, a dagger at the right hip or front belt, one-handed axes, maces and hammers through a belt loop, long weapons and bows on a back strap. The inventory design says long items go only in the hand or on a back strap; see [[inventory/slots]].
+
+== words
+Nov 9, 2026 | "it'll be longsword and shortsword for gamers"
+Nov 9, 2026 | "Let's stick with longsword. Shortsword would be the 1handed"
+Nov 9, 2026 | "Let's go with Warhammer for 2 handed hammer"
+Nov 9, 2026 | "agreed, we will drop cestus and knuckles"
+Nov 9, 2026 | "I like the new families"
+
+== open
+Should the two-handed hammer be reshaped into a pole hammer or poleaxe? Real fighters did not use a big two-handed sledge. | The research's default is to reshape it later inside the polearm family. The developer has named the two-handed hammer Warhammer; the reshape was not answered.

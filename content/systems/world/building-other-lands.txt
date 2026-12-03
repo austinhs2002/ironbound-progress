@@ -1,0 +1,35 @@
+title: How the other lands will be made
+icon: 🧱
+status: decided
+note: not in the game; no land beyond Tarania is planned in detail yet
+order: 30
+updated: 2026-11-10
+authority: world-outline > 8. Rules for building the lands beyond Tarania
+authority: world-outline > 9. Still to do
+authority: dommer-decisions > The whole world
+
+== summary
+The shape of the world is fixed, while each land's exact coast and hills can still change when it is made. Every land beyond Tarania gets one starting town, never its capital. The next land to be planned in detail is the Yurtan frontier, the warm shore road east from Tarania to the Maw.
+
+== facts
+about a fifth | how far a land's size may change
+1 | starting place per land, never its capital
+10 m/s | a mount's speed when planning journeys
+16 m/s | a mount at a sprint
+
+== detail
+- **Fixed:** which land touches which, the seas, the Wasteland's two doors, the named places and the roads between them.
+- **Free to refit:** exact coastlines, sizes within about a fifth, and hills.
+- **Next:** the Yurtan frontier, the least law-bound country near Tarania.
+- **Starting places:** one per land beyond Tarania, never its capital. Tarania keeps its three towns, decided earlier the same day; that Tarania keeps three is a reading, since the question asked about the other lands.
+- **Watch towers follow the law:** lands with wide law (Nubia, Mashi, Keldren country) get road towers like Tarania's. Lands with milder law get them only near towns. Yurtan, the Wasteland and the country between lands get none, apart from Yurtan's own guarded stops.
+- **Carried over from Tarania:** a capital is never a starting place and has a rare resource nearby; no houses may wall off a resource; journey times are given on foot, with mounts at 10 m/s and 16 m/s at a sprint.
+
+== words
+Nov 10, 2026 | "Layout fixed, shapes free" | how firmly the world map binds
+Nov 10, 2026 | "The Yurtan frontier" | the next land to plan in detail
+Nov 10, 2026 | "One start per land" | starting places beyond Tarania
+Nov 10, 2026 | "Follow the law" | watch towers in other lands
+
+== open
+A detailed plan for the Yurtan frontier | Still to be written

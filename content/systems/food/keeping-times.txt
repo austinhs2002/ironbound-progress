@@ -1,0 +1,45 @@
+title: How long food keeps
+icon: ⏳
+status: decided
+note: partly in the game: food spoils on these times and keeps twice as long in storage
+order: 40
+updated: 2026-11-12
+authority: food > From other keepers
+authority: food-decisions > Food and drink
+
+== summary
+Raw cut meat lasts about a real day, and twice as long when it is stored. Cooked food keeps a couple of days, and smoked, salted or dried food keeps for weeks. Cooking and preserving are how food is made to last.
+
+== facts
+24 hours | raw meat keeps
+48 hours | roasts keep
+3 weeks | smoked or salted meat keeps
+8 weeks | grain keeps
+
+== detail
+**Decided** (Nov 12):
+
+- Raw cut meat keeps about a day of real time in a pack, and about two days in a bank, with an NPC, or in a fixed player store such as a chest.
+- Cooking gives a couple of days; smoking, salting or drying gives weeks. Those two times were part of the question's wording and were not changed in the answer.
+- Reading in the design: storage doubles any food's time.
+- A bank, cellar or cold place is where food keeps longer.
+
+**In the installed game** (going by its code): everything spoils on real days, twice as slowly in storage.
+
+| Food | Keeps |
+|---|---|
+| Raw meat | 24 hours |
+| Roasts | 48 hours |
+| Smoked or salted meat | 3 weeks |
+| Grain | 8 weeks |
+
+Dried food and cellars or cold places were not checked.
+
+The rule that everything spoils, what happens when you log out, and the hint your pack gives are in [[inventory/food-in-the-pack]]. A whole body you have hunted has its own, much shorter clock: see [[creatures/butchery]].
+
+== words
+Nov 12, 2026 | "About a real day, twice as long in NPC storage or static player storages (like a chest)" | on how long raw cut meat lasts
+Nov 12, 2026 | "Spoils, but slower in storage" | chosen over a default where preserved food keeps
+
+== history
+- The question first offered a week in a bank for raw meat. The answer made storage twice as long instead.

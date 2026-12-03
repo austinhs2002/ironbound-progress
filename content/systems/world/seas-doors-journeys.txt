@@ -1,0 +1,63 @@
+title: Seas, doors and long journeys
+icon: ⛵
+status: decided
+note: not in the game
+order: 20
+updated: 2026-11-10
+authority: world-outline > 4. Seas, doors and roads
+authority: world-outline > 7. Names
+authority: dommer-decisions > The whole world
+
+== summary
+Lands are joined and divided by named seas and by a few doors you must pass through. The Wasteland has only two land doors: the Maw in the north, which should look like a great mouth, and a narrow neck of land to Nubia in the south-west. Journeys between lands are long: even at a steady run, the nearest foreign town is nearly two hours from the Taranian capital.
+
+== facts
+2 | land doors into the Wasteland
+about 4 km | width of the Maw's land bridge
+about 20 km | width of the enclosed Middle Sea
+5 m/s | the run speed behind the journey times
+4 h 25 min | from Taranis to Guojing, the longest listed
+
+== detail
+**The seas and waters**
+
+| Name | What it is |
+|---|---|
+| The Middle Sea | enclosed, about 20 km across: Tarania to the west, the Yurtan frontier north, the Wasteland east, Nubia south |
+| The Dusk Ocean | the western ocean, where the sun sets |
+| The Dawn Ocean | the eastern ocean, which the Mashi coast faces |
+| The Frost Sea | off Skaldan and Frioden |
+| The Green Sea | the warm sea off Wuri's jungle coast |
+| The North Sound | about 4 km of water between Tarania's north coast and Skaldan's south-west shore |
+| The Frioden Bight | the Frost Sea pushing in between Skaldan and the cold north of the Spine; the two lands meet by land at its head |
+| The Ash Gulf | a narrow arm of the Green Sea up the Wasteland's east side and round its north, which is why the Wasteland has only two doors |
+| The Narrows | 2 to 3 km between the Elven Land and Nubia; the gap to Tarania's southern tip is under 1 km. No crossing exists yet |
+| The Fjords | Skaldan's inlets |
+| The Kandake | Nubia's long river |
+
+**Doors and deep roads**
+- **The Maw:** a land bridge about 4 km wide. Skaldan's march and the Yurtan frontier meet there, so it is the world's great crossroads: north to Kaldung and Hemland, west to Tarania, east to Merv, south into the Wasteland. It reads as a mouth: two curved headlands closing on it like jaws, dark upright rock along both shores like teeth, the road down the middle, and the ground falling away south like a throat. Real rock and landform, grounded and worn, with no carved faces, and with walkable ways through and back out.
+- **The southern neck:** a strip about 3 km wide between Nubia's south-east corner and the Wasteland.
+- **The Iwami deep roads** run underground from beneath Mashi west to the Khazan exits and north-west to the Frioden exits. No Iwami door opens in Mashi lands.
+
+**From Taranis, on foot at a run (5 m/s), by the drawn roads:**
+
+| To | About | Time |
+|---|---|---|
+| Fjordsted | 33 km | 1 h 50 min |
+| The Maw | 39 km | 2 h 10 min |
+| Kerma, round the Middle Sea's south shore | 39 km | 2 h 10 min |
+| Nepata | 44 km | 2 h 25 min |
+| Hemland | 44 km | 2 h 25 min |
+| Merv | 49 km | 2 h 45 min |
+| The volcanoes, through the Maw | 60 km | 3 h 20 min |
+| Wouri | 63 km | 3 h 30 min |
+| Old Mashi, over the Khazan pass | 69 km | 3 h 50 min |
+| Guojing, round the south end of the Spine | 80 km | 4 h 25 min |
+
+In a straight line Taranis is 21 km from Fjordsted and 39 km from Nepata.
+
+== words
+Nov 10, 2026 | "And we can make it look like that" | on the name of the Maw
+Nov 10, 2026 | "Yes, but let's call those inlets in Hladans Fjords, since that is so iconic." | on the sea and river names (said before the renames)
+Nov 10, 2026 | "it would eventually be boats and caves at some point." | on reaching the elves and the underground

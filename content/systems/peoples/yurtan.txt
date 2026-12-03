@@ -1,0 +1,28 @@
+title: Yurtan
+icon: 🐎
+status: decided
+note: partly in the game: can be created; their land is not built
+order: 60
+updated: 2026-11-10
+authority: spec-peoples
+authority: dommer-decisions > The whole world
+
+== summary
+The Yurtan are a widely travelling human people of steppe and forest, more on the move than any other. Their largest city is Merv, and their guarded outposts are better supplied than other empires', with traders, farms and cattle close by. They have no named state, on purpose. You can play one today, though their land is not built yet.
+
+== facts
+Merv | their largest city
+no state | named, on purpose
+1 | people with a broad range of looks, no sub-peoples
+nomadic | more than any other human society
+guarded | outposts with vendors, farms and cattle nearby
+
+== detail
+- **One people** with a broad range of looks; they are not divided into separate sub-peoples.
+- **Largest city:** Merv. An administrative capital is not named.
+- **State:** the specification of Oct 13 left the name for the author to choose. On Nov 10 the world design settled it: the Yurtan have no named state, on purpose.
+- **Society:** more nomadic than other human societies.
+- **Terrain:** steppe with forest, cold forest and Mediterranean regions, reaching toward Tarania, with a frontier toward the Mashi.
+- **Outposts:** more elaborate and guarded than those of other empires, with vendors, nearby farms and cattle.
+- **History** (as the creation card tells it): once among the leading human powers, they spread wider with Mashi help when the old order broke.
+- **In the installed game** (going by its code): Yurtan can be created. Their homeland is not in the game.

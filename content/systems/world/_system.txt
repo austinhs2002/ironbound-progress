@@ -1,0 +1,27 @@
+title: World
+icon: 🌍
+order: 10
+line: A ring of lands around an enclosed sea and a central wasteland. The western peninsula, where play begins, is planned in detail.
+home: world-plan
+home: world-outline
+home: dommer-decisions
+home: world-look
+home: spec-geography
+
+== summary
+The world is a ring of lands around two central things: an enclosed sea, and beside it the wasteland of the Orcs. The western peninsula, Tarania, is where play begins and is planned in detail; the other lands are an accepted layout. Today you can walk only a small piece of it: the village of River Yard and some of the land around it.
+
+== detail
+**What rests on what.**
+
+| Part | Kept in |
+|---|---|
+| Tarania: its land, mountain, rivers, roads, settlements and edges | the world map plan |
+| Every other land, the seas and the doors between lands | the whole world in outline |
+| Dated choices about the region, its rocks and its names | the decisions on the world and its names |
+| How land, water, houses and light look | the decisions on how the world looks |
+| Relative geography and standing | the specification on geography and standing |
+
+The animals and where they live are in [[creatures/where-they-live]], and are not repeated here.
+
+**Standing.** The installed game is a square about 3 km on a side, and only part of it is built: River Yard, the land south of it and a stretch downstream. The continent is a plan. Day and night, travel on foot and mount, a small discovery map, readable lore and one errand that earns standing are in the game. Weather, cold and heat, towns, guards, the law and the mountain are not.

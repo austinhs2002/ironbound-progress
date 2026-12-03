@@ -1,0 +1,32 @@
+title: Emotes
+icon: 👋
+status: decided
+note: partly in the game: the emote list and asking for an emote. Going by the game's files, only drinking has a motion of its own, and other activities show the person standing
+order: 120
+updated: 2026-11-14
+authority: ui-decisions > The combined candidate's final scope
+
+== summary
+The N key opens a list of emotes, and the activities the people of the place do at their jobs are on the same list as a player's. Other players are meant to see what you are doing. Moving, drawing your weapon, fighting or being hit ends an emote.
+
+== facts
+N | opens the emote list
+3 | play once: wave, cheer, bow
+9 | play until you move or stop them
+
+== detail
+**The list in the installed game** (going by its code):
+
+| Emote | Plays |
+|---|---|
+| Wave, Cheer, Bow | once |
+| Talk, Hold out, Wipe down, Play the lute, Work the soil, Shoulder a sack, Sit, Kneel, Lie down | until you move or stop it |
+
+- **Actions show by themselves:** eating, drinking, cooking, lighting a fire, skinning, taking a trophy, cutting up and butchering are meant to show on your body while they run.
+- **One list for everyone:** every motion made for a person of the world is also meant for players, as an emote or as the action itself. None is made for those characters alone.
+- **Motions:** the game's list of motions holds standing, walking and drinking. Any other activity falls back to standing. This was read from the game's files and not seen in a run.
+- **Set aside on Nov 14:** the new character and player animations, including those for cheering, waving, bowing, sitting, eating and farm work, were left out of that build and saved for later.
+- **The lute:** an emote only. Music made by players is not designed.
+
+== words
+Nov 14, 2026 | "character/player animations are vetoed by me, the human, for this implementation. Ensure all that work is saved."

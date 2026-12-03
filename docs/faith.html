@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Faith - Ironbound</title>
+<meta name="description" content="The world&#x27;s faiths. Options are prepared; nothing is decided yet.">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<input type="checkbox" id="full" class="viewsw" aria-label="Show full detail"><script>(function(){var c=document.getElementById('full');if(!c)return;try{if(localStorage.getItem('ib-full')==='1')c.checked=true;c.addEventListener('change',function(){localStorage.setItem('ib-full',c.checked?'1':'0')})}catch(e){}function go(){var h=location.hash.slice(1);if(!h)return;if(h==='full'){c.checked=true;return}var t=document.getElementById(h);if(!t)return;var e=t.closest('.entry');if(e){var m=e.querySelector('.morecb');if(m)m.checked=true;if(t.closest('.numbers')){var n=e.querySelector('.numcb');if(n)n.checked=true;var d=t.closest('details');if(d)d.open=true}(t.classList.contains('numbers')?e:t).scrollIntoView()}else if(t.closest('.dense')){c.checked=true;t.scrollIntoView()}}document.addEventListener('DOMContentLoaded',go);addEventListener('hashchange',go);addEventListener('load',function(){setTimeout(go,0)})})();</script>
+<div class="wrap">
+<header class="top">
+<a class="brand" href="index.html">Ironbound<span>design notes</span></a>
+<label for="full" class="switch" title="Switch between the overview and the full detail"><span class="sw-a">Overview</span><span class="sw-b">Full detail</span></label>
+</header>
+<nav class="systems" aria-label="Systems"><a href="world.html">World</a><a href="peoples.html">Peoples and characters</a><a href="stats.html">Stats and progression</a><a href="combat.html">Combat and weapons</a><a href="armour.html">Armour</a><a href="magic.html">Magic</a><a href="inventory.html">Inventory</a><a href="materials.html">Materials and crafting</a><a href="food.html">Food and drink</a><a href="creatures.html">Animals and creatures</a><a href="faith.html" class="here empty" title="Not yet filled in">Faith</a><a href="interface.html">Interface</a><a href="npcs.html">NPCs</a></nav>
+<main>
+<article class="book">
+<header class="chaphead"><p class="chapno">Chapter XI</p><h1><span class="hicon" aria-hidden="true">🕯️</span> Faith</h1><p class="chapline">The world's faiths. Options are prepared; nothing is decided yet.</p>
+</header>
+<div class="lede"><p>The world's faiths. A set of options has been prepared and is waiting to be gone through; nothing is decided yet.</p></div>
+<p class="stub">Not yet written. The design exists; this chapter has not been written from it yet.</p>
+<div class="dense sysdetail"><p class="meta">Design file: Faiths: preparation.</p></div>
+<p class="turn"><a href="index.html">Back to the contents</a></p></article>
+</main>
+<footer><p>A view of the design, not the design itself: each system's own design file is the authority. Numbers are working numbers until they are in the game. What is marked as in the game comes from the installed game's code, not from a play-test.</p></footer>
+</div>
+</body>
+</html>

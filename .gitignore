@@ -1,0 +1,5 @@
+__pycache__/
+# Private, never in the public repo. Earlier commits still hold some of these
+# files, so the first publish must be one clean commit with no history.
+never.local.txt
+local/

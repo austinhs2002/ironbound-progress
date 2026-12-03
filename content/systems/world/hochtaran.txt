@@ -1,0 +1,53 @@
+title: Hochtaran, the great mountain
+icon: 🏔️
+status: decided
+note: not in the game yet
+order: 50
+updated: 2026-11-19
+authority: world-plan > 5. Hochtaran
+authority: dommer-decisions > Peninsula
+authority: dommer-decisions > The map critique's quick points
+
+== summary
+Hochtaran is a 2,300 m peak that is meant to be an awe-inspiring sight from a long way off. You see its whole west face from the high grassland beside it, about half of it from the high ground south of River Yard, and something of it from the capital if the far view runs well enough. With today's movement there is no walking route to the top, but no invisible wall stops you either.
+
+== facts
+1,400 to 1,500 m | height of the steep rock ring, about
+55 degrees | how steep that ring is aimed to be
+at least 6 m | how tall the ring is all the way round
+about 1,750 m | where the pale or snowy cap begins
+
+== detail
+- **Height:** summit at 2,300 m, about 2,330 m above the sea. One peak, with two lesser summits: North Tarania (1,180 m) and Southern Tarania (980 m).
+- **Shape:** uneven. About 45 degrees from the summit down to 1,350 m, then about 29 degrees to the country at 450 m, as a guide: ridges stand above it and valleys cut below it. A long west face, a broken north-west side holding a hidden jade hollow, and a south-east valley where the Weissach river rises and falls.
+- **Zones:** forest and pasture to about 1,250 to 1,350 m; bare rock, ledges and scree above; a pale or snowy cap from about 1,750 m.
+- **Nothing competes with it** within Tarania.
+
+**Climbing it.** One unbroken band of real, very steep rock rings the peak at about 1,400 to 1,500 m: steeper than a player can walk (aimed at 55 degrees) and at least 6 m tall all the way round. It is real ground, never an invisible wall. A player who gets past it by using the movement well is allowed to. Below it, every ledge keeps a way down, and ledges reachable above follow the same no-traps rule.
+
+**Where it shows**
+
+| From | What shows |
+|---|---|
+| The grass shoulder beside it | the whole west face, 1,100 m at 41 degrees |
+| The Nordblick, on the northern high road | the whole north face: 2.8 km off, 1,900 m up |
+| Heidenau and Weissgrund | the south-east face, with the great waterfall under it |
+| The crest of the Arnjoch pass | the south face |
+| The high ground south of River Yard | about half, above the lower crest |
+| River Yard and Altenbruck | the mountain above about 1,370 m: the cap and the rock under it |
+| Sonnberg, Lindhaven, the southern neck | the upper mountain above nearer hills |
+| Taranis | something, if the far view is acceptable while the game runs |
+
+These come from the plan's points, not from finished land. The far view is the aim, not a promise that the mountain shows from everywhere. A plain true-scale test of the mountain was to come before any land near it was made, along with before-and-after skyline pictures from River Yard.
+
+== words
+Nov 10, 2026 | "2,300 m" | its height
+Nov 10, 2026 | "do your best to make this an iconic view for a great area of the map" | its reach
+Nov 19, 2026 | "maybe half or so would be visible south of River Yard, and you'd see *something* maybe, if we agree it's runtime acceptable, from Dom itself." | where it should show (said before the renames)
+Nov 10, 2026 | "We can commit to no with current known walking mechanics. But I dislike obstructing people arbitrarily that manipulate the mechanics well without cheating" | reaching the summit
+Nov 10, 2026 | "This could be a great resolution yes." | a snow cap
+Nov 19, 2026 | "If it's awe strucking from good distance, but not, say dom itself, that may be okay." | after finding that nearer hills hide much of the peak from the village (said before the renames)
+
+== history
+- The snow cap is the answer for now.
+- A fenced path to the high ground under its west face was planned and then dropped for an ordinary footpath.

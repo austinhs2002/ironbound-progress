@@ -1,0 +1,45 @@
+title: Pieces are baked at the crafting table
+icon: 🔨
+status: decided
+note: not in the game; the shares are starting numbers
+order: 40
+updated: 2026-11-12
+authority: armour-plan > Newest direction
+authority: armour-plan > 2.5 Pieces built from parts
+
+== summary
+A crafter builds each armour piece from parts: a chest piece with its shoulders, an arm with its hand, legs with their boots, a helm with a face piece. The table bakes them into one item with one set of numbers. From then on it is worn, looted, worn down and repaired as a single thing. Wanting a different face piece means making a new helm.
+
+== facts
+5 | worn slots
+80 / 20 | helm to face piece, chest to shoulders
+75 / 25 | arm plates to hand
+85 / 15 | leg plates to boots
+1 | material per crafted item at first
+
+== detail
+| Slot | Baked from | Share of the item's protection and weight |
+|---|---|---|
+| Head | helm + a face piece | helm 80%, face piece 20% |
+| Chest | chest piece + shoulders | chest 80%, shoulders 20% |
+| Each arm | arm plates + hand | arm 75%, hand 25% |
+| Legs | leg plates + boots | legs 85%, boots 15% |
+
+- **Five worn slots:** head, chest, left arm, right arm, legs. Left and right arms stay separate items.
+- **Helm face pieces go by family:** each helm type has two or three face options of its own (for example open, nose bar or full visor; a great helm that only comes closed). No mixing across helm types. A closed face piece hides the face.
+- **Gloves and boots are not slots of their own** (Nov 10). Their benefits belong to the hand or boot part.
+- **A chest piece comes with a skirt or not,** as part of its style. The separate neck part is gone; the mail hood beneath covers the neck.
+- **One material per crafted item** at first; styles mix freely (Nov 10).
+- **The baked number** (the plan's reading): the material's row, times the shares of the parts actually included. A piece made without an optional part is lighter and covers less.
+- A full plate kit is 5 worn items over the layers beneath.
+
+== words
+Nov 9, 2026 | "Keep the items baked during crafting … legs from: pants + boots; arms from: pauldron + arm + gloves; Chest will be: neck + torso for stats alone (skirt optional); Head will be made from: helm + visor … baked items that go into the 5 slots for armor ratings, so we don't divide that up."
+Nov 12, 2026 | "We'll still bake arms with hands and arm plates at crafting. new is we'll bake chest with shoulder and chest piece. Legs will bake with boot and leg plates. We're dropping the "skirt", it'll either come with one or not, generally."
+Nov 12, 2026 | "Yes, per family" | to "Bake helms with a face-piece choice limited to each helm's own family?"
+Nov 12, 2026 | "Yes, use them" | to "Use the suggested part shares (chest 80/20, arm 75/25, legs 85/15, helm 80/20)?"
+Nov 10, 2026 | "yes, we did change that." | to gloves and boots becoming parts of the arm and leg items
+
+== history
+- **Nov 10 shares, replaced Nov 12:** helm 80 / visor 20; torso 85 / neck 15, skirt for looks only; pauldron 25 / arm 55 / glove 20; pants 85 / boots 15. The shoulders moved from the arm to the chest, and the neck part and skirt were dropped.
+- **Later, not now:** mixing materials inside one item (steel legs with leather boots).

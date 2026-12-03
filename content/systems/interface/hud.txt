@@ -1,0 +1,38 @@
+title: What is on screen while you play
+icon: 👁️
+status: ingame
+order: 30
+updated: 2026-11-10
+authority: ui-decisions > Play-tests, UI and bundles
+authority: gameplay-decisions > Gameplay rules
+
+== summary
+While you play, very little is on screen: your health and stamina sit at the bottom left and shrink to two thin bars while nothing is happening. A prompt appears only when you can do something right now. Instructions live in the menu, and there is no hotbar. A small mark can show when the connection to the server is unsteady.
+
+== facts
+no | minimap or waypoints
+no | rock count on the screen
+Calm HUD | on by default, thins the bars at rest
+3 | choices for the connection mark: off, poor only, always
+
+== detail
+**In the installed game** (going by its code):
+
+- Health and stamina bottom left. With **Calm HUD** (on by default) they rest as thin bars when both are full, your sword is away, you are looking at nobody and you are standing. Anything else brings the labels and numbers back, and they stay a few seconds after it ends.
+- A prompt shows a key and what it does. When you first enter, a line points to the menu for controls and help.
+- With the sword drawn, a mark beside the crosshair shows the next strike direction, and a bar shows the charge. See [[interface/aim-and-target]].
+- Breath and "Drowning", "Dodge ready", "Crouched", "Prone" and "Exhausted" show when they apply.
+- The line for your current errand shows for a while when it changes, and while you stand where it applies. Its full home is the menu's help page.
+- Your rock count is not on the screen.
+- The connection mark can be Off, shown only when the connection is poor (the default), or Always.
+
+**Decided about what is not there:** hotbar slots are parked until there are items or abilities to put in them. The design also keeps the rule of no minimap and no waypoints.
+
+== words
+Nov 7, 2026 | "maybe take out all the instruction and developer instruction bloat into a esc menu subsection"
+Nov 8, 2026 | "Most games do this, and good idea" | on a connection-quality mark
+Nov 10, 2026 | "The HUD overall is amazing."
+Nov 10, 2026 | "The combat markers are great."
+
+== open
+A compass strip at the top of the screen. | Not for now; maybe later as an option that is off by default (the design's proposal, with no answer on record).

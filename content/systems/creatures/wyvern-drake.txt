@@ -1,0 +1,43 @@
+title: The Wyvern and the Drake
+icon: 🐲
+status: decided
+note: not in the game yet
+order: 140
+updated: 2026-12-02
+authority: creatures > 6. Where creatures live
+authority: creatures > 3. Fantasy layer
+
+== summary
+The Wyvern and the Drake are the two kinds of dragon that can be tamed: the winged Drake, the one we have, which can one day be flown, and the larger Wyvern, which has no wings. Both are rare, and taming them takes a skill that starts below 100 and ends above 100, so for now it is a low chance. The other two kinds, chromatic and metallic, are the twelve lair dragons: far bigger, basically gods, and never tameable. The names run the other way from most fantasy, where a wyvern is the winged one.
+
+== facts
+4 | kinds of dragon: Wyvern, Drake, chromatic, metallic
+80 to 150 | an example taming skill range, not final
+4 times or more | the Drake's size, for the lair dragons
+
+== detail
+| | Drake | Wyvern |
+|---|---|---|
+| Size | the smallest kind | larger |
+| Wings | yes | no |
+| Home | the borderlands where Skaldan, Yurtan and Frioden meet | the Badlands of the Titanids, in the Wasteland |
+| Taming | tameable; the skill needed starts below 100 and ends above 100 (for example 80 to 150) | tameable, and harder at every level (the same example range) |
+| Use | the one to be flown later | a ground mount or companion (the design's reading) |
+
+- Both are **always rare**.
+- They can be flown or ridden later: very high Taming, most of your 100 pet points, and rare to find (these three come from the proposal's wording).
+- **Four kinds of dragon** (said Dec 2): Wyvern, Drake, chromatic and metallic. The Drake, the winged dragon we have, and the Wyvern can be tamed, but the skill needed starts below 100 and ends above 100, for example 80 to 150, an example and not a final number. That makes taming them a low chance without some future mechanic.
+- **Chromatic and metallic dragons** are basically "gods": at least 4 times bigger than the Drake in every dimension, and never tameable. The twelve lair dragons are the chromatic and metallic dragons (said Dec 2), so none of them can ever be tamed (said Nov 10, and again Dec 2), and the Wyvern and the Drake are never lair dragons. See [[creatures/taming]] and [[creatures/dragons]].
+
+== words
+Nov 10, 2026 | "There can be rare small wyverns (never really uncommon), and specific dragons in  specific lairs." | on dragons and small dragons
+Dec 2, 2026 | "No, the lair dragons can never be tamed" | on whether the lair dragons can be tamed
+Dec 2, 2026 | "Yes, they are" | asked "Are the twelve lair dragons the chromatic and metallic ones?"
+Dec 2, 2026 | "yeah, so there's like 4 types of dragons. Wyvern, Drake, chromatic, metallic. Wyvern and Drake (the one we have), can be tamed. chromatic and metallic should be x4 or more bigger dimensionally, and are basically \"gods\" and cannot be tamed." | on the four kinds of dragon
+Dec 2, 2026 | "the unmade wingless wyvern and the made Winged dragon can all be tamed. But their skill requirement (where you can start successfully to where you are 100% successful) begins below 100, and ends after 100. Say, like 80 to 150. This means taming them is inherently low chance without some future mechanic or something." | on taming dragons
+Nov 10, 2026 | "keep in mind we want to let up to wyvern types and flying variants be tamable i guess if thier level is low enough. But never a regular full dragon with its own lair." | on which flying kinds can be tamed
+Nov 12, 2026 | "borderlands between Hladan, Yurtan, and Friode: the smallest ones tamable, winged. Badlands of the Titans, larger ones tamable, harder to tame per level, wyvern like without wings." | on the two kinds and their homes (said before Hladan became Skaldan and the Titans the Titanids)
+Nov 12, 2026 | "Wingless Dragonkin and Winged Dragon Kin need a new name." | on naming them
+
+== history
+- Until Nov 12 the two were one placeholder, "wyvern", living in a single region.

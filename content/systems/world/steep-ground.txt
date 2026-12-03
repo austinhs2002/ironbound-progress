@@ -1,0 +1,36 @@
+title: Steep ground, cliffs and rocks
+icon: 🧗
+status: decided
+note: build state not checked
+order: 270
+updated: 2026-11-30
+authority: world-look > World look: general
+authority: world-look > Ground, forest and fields
+authority: world-look > 2026-11-16: rocks keep their own colour
+authority: world-plan > 10. The landscape standard
+authority: dommer-decisions > 2026-11-26
+
+== summary
+Steep ground should show rock or earth instead of stretched grass, and rocks should look solid from every side, even when you lie flat and look under them. The land is meant to hold no traps you cannot walk out of. Where a great cliff or steep face stays uncrossed, there is a way round it on foot.
+
+== facts
+no | traps in the land you cannot walk out of
+no | regular sawtooth triangles in the terrain
+
+== detail
+- **Past a certain steepness** the ground shows clay or earth, with rocks that suit it. Terrain never shows the regular sawtooth triangles of a height grid; irregular rocks and smoothing break them up.
+- **Loose rocks** are flattened, never spiky, sunk until no missing edge shows and touching the ground. **Bedrock** shows only its sides, smooth and following the slope; a rock with its top bare is one huge loose rock. No open bottoms or unfinished sides.
+- **A rock keeps its own colour:** a grey speckled rock is never drawn near black.
+- **Sea cliffs stay** where they are meant, with walkable approaches on dry ground from both sides, faces that read as rock, and a way out of the water or from the foot.
+- **Steep inland faces stay** where every natural crossing would leave scars or cuts, make new ponds or cut a road or path. Then there are dry approaches on both sides, a way round proven at walking speed, ways out at normal speed, and rock on the face so it reads as rock or a real earth bank.
+- **If a face ever needs a way across,** man-made crossings are the fallback rather than reshaping the land: rock-cut steps, a switchback path with timber stairs and a rail, ladders or stone stairs.
+- **No extra effort on world edges' looks:** see [[world/world-edges]].
+
+== words
+Nov 7, 2026 | "when a particle slope gets of sufficient steepness ... the texture should have definitely changed to expose clay/dirt underneath mostly" | steep slopes
+Nov 10, 2026 | "I don't think the fix is to suggest it be sharper or smoother, but to make these patterns irregular rather than normally triangular" | triangle patterns
+Nov 10, 2026 | "big rocks are like a more efficient tree in their domain. They make the terrain interesting, and don't require animations and not as many little parts." | big rocks
+Nov 16, 2026 | "a grey speckled rock is never dark black like this" | rocks drawn almost black
+Nov 26, 2026 | "Yes, as a standing rule (Recommended)" | every meant sea cliff stays
+Nov 26, 2026 | "Keep, standing rule" | steep inland faces with no natural crossing
+Nov 26, 2026 | "incorporate in the plan for man made structures to aid if we revert back" | crossings if ever needed

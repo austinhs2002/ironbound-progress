@@ -1,0 +1,45 @@
+title: Overreach, big spells and death spells
+icon: 🌋
+status: decided
+order: 90
+updated: 2026-11-23
+authority: magic-outline > 9. Carried over unchanged
+authority: magic-decisions > 2026-11-23
+
+== summary
+Reaching for a spell beyond your means brings backlash, and the biggest effects need several casters working together. Ordinary spells are dependable; at the very top, overreaching kills the caster outright, and the game lets you try. Group spells need qualified casters, preparation everyone can see, and a way for others to disrupt them. Spells that kill outright are planned, and are meant to be generally unreliable. The one-target death spell spends the caster's whole mana pool, needs a large pool to cast at all, and belongs only to fully committed mages.
+
+== facts
+whole pool | what the one-target death spell spends
+800 | points for the build that can cast it
+self-kill | overreaching at the cataclysm tier
+no | magic in the installed game yet
+
+== detail
+- **Overreach:** ordinary spells are dependable. Trying a spell above your means brings backlash, and for the cataclysm tier it is a confirmed self-kill. The game lets you try. *Filled in:* the spell's book says so plainly.
+- **Group casting:** the largest effects need several qualified casters, visible preparation and a way to disrupt them. *Filled in:* "qualified" means enough Ritual and Magery; an unqualified member suffers the overreach rule.
+- **Summons and undead** pay like pets and share the same control capacity.
+
+**One caster or a circle** (Nov 23; accepted as a direction, to be refined in testing; not yet written into the outline):
+
+| One caster handles | Several casters are needed for |
+|---|---|
+| One target, one spot, or themselves | Anything that hits many players at once or changes the map |
+| Aimed damage on a spot; walls, fog and web | Area death, such as a wail of the banshee; mass damage |
+| Feather fall, water breathing, climbing | Earthquake and weather |
+| Hauling, mending and shelter magic; sight and secrecy | Portals and gates |
+| Counterspell and dispel; a one-target hold or sleep | Mass effects |
+| A one-target death (see below); a buff on one ally | The catastrophe tier |
+
+**Death spells**
+
+- Instant-death spells will be part of the game and are meant to be generally unreliable. No magic is in the installed game yet.
+- **The one-target death spell:** it spends the caster's whole mana pool, as a fixed property of the spell; it needs a set minimum pool to cast at all; and it is a committed-path spell, which means the 800-point build.
+
+== words
+Nov 23, 2026 | "This sounds like good direction. it might need refining in testing, but yes, good direction." | on sorting spells into one caster or a circle
+Nov 23, 2026 | "So instadeath will come in, but will be fairly unreliably, generally. But we can work more interestingly on the balance of other fantastical huge damage spells, maybe even including where we'd rather have multiple casters instead of 1 (death spells could fall here too?) and see what amazing DnD 5e 3.5e type concepts might still hold for a single caster."
+Nov 23, 2026 | "a one target death should basically execute the mage's entire spell pool. That would be fixed by the spell, and presumably you need "this much" to cast it, and presumably it's one of those spells you only access when you "commit" (800 points have to flow into the build now) type stuff"
+
+== open
+Which huge-damage and death spells need several casters, and which ideas from tabletop games a single caster keeps.

@@ -1,0 +1,73 @@
+title: Skinning and butchery
+icon: 🔪
+status: decided
+note: partly in the game: skinning, butchering, cutting, spoiling, scavengers and bone piles
+order: 50
+updated: 2026-11-12
+authority: creatures > 4. Rules for players
+authority: creatures-decisions > Creatures and animals
+
+== summary
+You can skin a kill where it fell for a smaller share and keep going, or haul the whole body to a butcher's table for about twice as much. An animal gives its real parts: hide, meat, bone and the rest, plus one trophy such as antlers or tusks, which you can always cut free on the spot. A body stays good for the table for about half an hour.
+
+== facts
+30 minutes | a body stays good for the table
+about 32 kg | from a 50 kg doe at the table
+about 14 kg | from the same doe skinned in the field
+about a quarter | more yield at the top of Butchery skill
+
+== detail
+**In the installed game** (going by its code): you can skin a kill in the field for the skin and half the meat, take its trophy, or get the full yield at a butcher's table, and cut big bodies into sections. A body is good for the table for about 30 minutes. Scavengers eat a body left lying, and bone piles are left. The materials include light and heavy hide, furs, bone, sinew, fat, teeth, horn, shell, antlers, tusks, claws and fangs. The Butchery skill is on the skills sheet. **Not checked:** each animal's recipe against the figures below, building your own butcher's table, and the clock while you are logged out.
+
+**Skin or carry** (decided Nov 10): both work. Skinning in the field gives the hide and the best cuts, about half the animal's worth. A butcher's table gives about double: all the meat, plus bones, sinew and fat. That skinning needs a knife, takes a few seconds and yields more with skill comes from the proposal's wording and was not confirmed separately.
+
+**Tables** (decided Nov 12): every town and village has a butcher's table anyone may use, and you can build one at your house or camp. Cost and placing are open.
+
+**One fixed recipe for each animal, with no dice** (decided Nov 12). The materials are a short shared list, and the table gives much more than the field. This follows Mortal Online 2, with three changes: plain real names for the materials, the body stays a body you haul, and the trophy is useful to crafters as well as sellable. The recipes themselves are not written yet.
+
+**The shared materials** (decided Nov 12), with no quality grades:
+
+| Material | Notes |
+|---|---|
+| Light hide | rabbit, deer |
+| Heavy hide | boar, bear, and later hippo and rhino |
+| Fur | named by its animal (rabbit fur, wolf fur, bear fur), each with its own warmth and toughness |
+| Bone, sinew, fat, teeth, horn | |
+| Shell | from giant insects |
+
+Each animal also gives its own meat and its trophy part.
+
+**Real proportions** (decided Nov 12). The worked example, with the design's figures, for a 50 kg doe:
+
+| | At the table | Skinned in the field |
+|---|---|---|
+| Venison | 20 kg | 10 kg (the best) |
+| Light hide | 4 kg | the hide |
+| Bone | 6 kg | |
+| Fat | 1.5 kg | |
+| Sinew | 0.5 kg | |
+| Also | teeth and antlers | |
+| **In all** | about 32 kg | about 14 kg |
+
+**Butchery skill** (decided Nov 12): anyone can butcher. The skill raises what a body gives, from a plain yield for a beginner to about a quarter more at the top.
+
+**Spoiling** (decided Nov 12): a body stays good for the table for about **30 minutes**. After that the meat is spoiled, but hide, bone and the trophy are still good. A body in your pack or on your mount keeps its time while you are logged out. One left on the ground keeps spoiling.
+
+**What is left behind** (decided Nov 12): predators that already live nearby come to feed on an untended body, and no extra animals appear because of it. After its half hour it leaves a simple bone pile, which stays until the area has too many and the oldest goes. Bone can't be gathered from old piles.
+
+Carrying, dragging, carts and how much room a body takes are in [[inventory/hauling]].
+
+== words
+Nov 10, 2026 | "let skin or carry happen. Someone who commits to carry with wagon or steed can gain more  on a table. Someone who skins locally can adventure longer maybe" | on harvesting a kill
+Nov 12, 2026 | "You can cut them on the spot" | on trophy parts
+Nov 12, 2026 | "Yes, light and heavy" | one hide split by thickness, with no quality grades
+Nov 12, 2026 | "Named by animal" | on how fur is named
+
+== open
+Each animal's recipe | Written on the real-proportions rule
+Whether the Butchery skill also helps skinning in the field | Not decided
+What a table you build costs, and where you may build one | Not decided
+How long a dragon's body stays good | Not decided
+
+== history
+- Nov 12: a version with graded leathers was put forward and set aside for one hide in two thicknesses.

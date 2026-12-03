@@ -1,0 +1,36 @@
+title: Murder reports and turning Red
+icon: 🔴
+status: decided
+note: not in the game yet; several details are defaults filled in by AI
+order: 190
+updated: 2026-11-10
+authority: world-outline > 7. Names
+authority: none | the murder rules are kept in the game design specification, which the site does not list yet
+
+== summary
+A killing becomes a murder on your record when it is reported, by the victim at a priest or by guards who saw it. A reported murder makes you Red for a time, and enough of them keep you Red until your count comes well down. The counts fade slowly.
+
+== facts
+5 minutes | time in which someone you damaged can die and count
+12 hours | of Red from each reported murder
+12 hours | for one murder count to fade
+10 | counts at which Red sticks until the count falls to 5
+half | a murder for a killed mount
+
+== detail
+- **Where:** murders can only be reported inside marked areas of law. A change of area is shown in text.
+- **Who reports:** players report at priests; guards report on their own what they witness.
+- **Who is counted:** if someone you damaged dies within **5 minutes**, you can be counted, even if you walked away or something else finished them. Healers and helpers of unlawful attackers can be counted too. Without a witnessing guard the victim picks who to report; with one, everyone eligible is reported, even those the victim would spare.
+- **Mounts:** a killed mount counts as **half** a murder. Its owner has an hour to report it.
+- **Decay:** one count comes off every **12 hours**.
+- **Red:** each reported murder starts or restarts 12 hours of Red. At **10** counts Red sticks until the count falls to **5**.
+- **What Red means:** no guard protection against permitted attacks.
+- **Orc land:** someone who is not an Orc cannot report their own killing there. A lawful Orc victim can report, including against other Orcs. An unprotected visitor or a Red does not become a reportable victim just because guards watched.
+- Reporting a murder and the loss of reputation are two separate things, and both work with no guard present.
+- Being in a reporting area does not by itself make it a safe shelter.
+
+**Defaults filled in by AI, to revisit:** the 12 hours run in real time; nobody can be charged twice for one death; the 5 minute window is not a deadline for getting to a priest, which has its own, still unchosen.
+
+
+== open
+How long a victim has to file a report, how long a helper can be counted, and what happens across borders. | Not chosen.

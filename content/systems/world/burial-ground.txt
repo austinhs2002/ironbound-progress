@@ -1,0 +1,30 @@
+title: Burial grounds
+icon: 🪦
+status: decided
+note: partly in the game: a burial ground with graves and the old stone; whether it follows every rule below was not checked
+order: 240
+updated: 2026-11-19
+authority: world-look > Graveyard
+authority: world-plan > 7. Settlements
+
+== summary
+A burial ground is a real place in the village, laid out by rules that the rest of the world will follow. Graves are grouped by age and family with feet toward the river, and carry no crosses or other real-world religious marks.
+
+== facts
+about 42 by 62 m | size of the village graveyard
+7 | old stones kept
+about 6 | new stones added
+no | crosses or real-world religious marks
+
+== detail
+- The village's old graveyard gave way to a much larger one on the field side, in the pasture, about 42 by 62 m, keeping some of its lore. All seven of its stones were kept, with about six new ones.
+- Graves are grouped by age and family, feet toward the river.
+- No crosses or real-world religious marks.
+- The design sets the rule for graveyards in this world; every town and village is to have one, and the capital's lies beyond its gardens.
+- Markers have plain faces for now, with room for the world's own marks to come. From Nov 19 the world's own faiths may mark graves; the village graveyard stays as it is until the faiths are designed. See [[world/sacred-places]].
+
+== words
+Nov 4, 2026 | "Yes, use the defaults" | the graveyard design
+
+== history
+- Nov 4: the first graveyard was replaced by the larger one.

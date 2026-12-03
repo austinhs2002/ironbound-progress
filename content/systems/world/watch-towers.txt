@@ -1,0 +1,41 @@
+title: Watch towers on the main roads
+icon: 🗼
+status: decided
+note: partly in the game: one watchtower rest spot with a provisioner, south of the village; the planned towers and their yards are not
+order: 70
+updated: 2026-11-21
+authority: world-plan > 6. Rivers, brooks and routes
+authority: dommer-decisions > 2026-11-21: the road outpost
+authority: dommer-decisions > The whole world
+
+== summary
+Along Tarania's main roads stand small wooden or stone lookout towers where a couple of guards rest, with food and perhaps a vendor, and where a traveller can rest in relative safety. Each is a waystation, not a fort: one tower inside a small fenced yard with one gate. They stand only near towns, villages and posts, so it is believable that the people there go home to sleep or sleep where they work.
+
+== facts
+50 | towers in all
+400 m | from a settlement to its first tower
+600 m | between towers after the first
+about 1.6 km | the farthest a tower stands from a town or the capital
+10 to 12 m | about how tall a tower is
+
+== detail
+- **Count:** 50 towers: 5 on the Taranis Road, 15 on the West Round, 11 on the Sound Road, 7 on the Joch Road and 12 on the South Road.
+- **Every tower has a home:** within about 1.6 km of a town or the capital, 1 km of River Yard, or 400 m of a smaller place or border post. Between those stretches the road runs open.
+- **Spacing:** the first is 400 m from its settlement, then one every 600 m: 80 seconds, then 2 minutes, at a run. On horseback the spacing works out at 20 to 40 seconds.
+- **Placing:** the capital's chains start at its three great gates. No tower stands within 60 m of a crossing or 35 m of water. A tower may be moved up to about 150 m along its road to a rise or a bend with sight of the next.
+- **The outpost:** one square tower of about 10 to 12 m inside a palisade yard of about 20 by 20 m with one gate. In the yard: a guard hut or lean-to, a vendor's stall spot, a fire pit with benches, and a hitching post with a trough, plus obvious places where the guards and the vendor sleep.
+- **Forms:** three (open-topped, roofed, on a stone base), varied by region, reading as wood near forests and stone near mountains. Kept but weathered.
+- Four of the towers stand in land that already exists.
+
+== words
+Nov 10, 2026 | "aren't meant to really go end to end between villages. Just sort of kind of provide a line of perceived logistics" | what the road towers are for
+Nov 10, 2026 | "a small wooden lookout tower with a base wide enough to have a couple guards to talk to that are resting, ask for some food, maybe a vendor or two inside" | what one is
+Nov 10, 2026 | "I just don't want far away towers where we know this guy has to stay here, and it isn't believable he ever sleeps there. And also not 'hundreds on a single road'." | where they may stand
+Nov 21, 2026 | "sometimes read as wood closer to forests, and sometimes read as stone closer to mountainous areas." | the tower and its yard
+Nov 21, 2026 | "somewhere in the structure/building are obvious areas that the stationed persons sleep (vendors sleep at their station, driven by their merchant endeavors)" | the yard
+Nov 21, 2026 | "Vary by region" | the three tower forms
+Nov 21, 2026 | "Kept but weathered" | their condition
+Nov 21, 2026 | "I approve the results visually" | the look of the outpost pieces
+
+== history
+- The older word for these was forts. Replaced Nov 10 by watch towers.

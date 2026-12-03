@@ -1,0 +1,57 @@
+title: The six attributes
+icon: 💪
+status: decided
+note: partly in the game: health, stamina, carry, running, jumping and melee damage
+order: 10
+updated: 2026-11-09
+authority: spec-attributes > Six ability scores
+authority: spec-attributes > Numeric scale
+authority: stat-formulas > Smaller rules
+
+== summary
+Every character has six attributes: Strength, Dexterity, Constitution, Intelligence, Wisdom and Psyche. They run on a scale where about 100 is strong, never go below 10, and feed your health, stamina, movement, fighting, carrying and magic. You choose them when you make your character.
+
+== facts
+6 | attributes
+about 100 | a strong score
+10 | the lowest a score can go
+141 | the highest score any build can reach
+
+== detail
+| Attribute | What it is for |
+|---|---|
+| Strength | Stamina (half what Constitution gives); carrying and armour weight; melee damage; being too weak for a weapon or bow costs extra stamina. Governs weapon, armour and athletic skills. |
+| Dexterity | Stamina (half what Constitution gives) and speed. |
+| Constitution | Health, stamina, carrying and armour weight; helps several skills. |
+| Intelligence | Book training, mana, casting speed, spell damage and skills. |
+| Wisdom | Book training, mana, half of Intelligence's part in spell damage and half of Psyche's part in resisting. These are shares of the same ranges, not extra ones. |
+| Psyche | Mana, resisting spells and how long some spells last. |
+
+- Intelligence, Wisdom and Psyche are three separate scores.
+- **Scale:** about 100 is the reference, not a hard ceiling for everyone, and not every attribute reaches it. The floor is 10. With age and build, the highest possible score is 141. The skill ceiling is 100.
+- Strength decides swimming and a half share of jumping in the specification's older line. The stat formulas of Nov 7 replaced that: a jump with the sword sheathed uses Strength only, and swimming and climbing get nothing from attributes beyond the skill bonus.
+- The unblocked "gap" hit that Dexterity once gave against armour was dropped on Nov 8.
+
+**Rules every formula follows**
+
+- Pools (health, stamina, mana, carrying, armour capacity) grow in straight lines; the limits and the point pool already make extra points count for less.
+- Speeds and multipliers are held between set bounds.
+- Every formula uses the score after your build.
+- The reference character is a Taranian of 30, 180 cm, Fit, with Strength, Dexterity and Constitution of 100.
+- Not drawn from attributes: turning, the hit body, which way you parry, and how fast stamina comes back.
+- In the formulas, **h** means height points: (height in cm − 150) ÷ 2.
+
+**Skill bonus from attributes:** a skill tied to one attribute gets a tenth of it, rounded down; a skill tied to two gets a twentieth of their sum, rounded down. So 100, or two of 100, gives +10.
+
+**Where each is used:** [[stats/health-stamina]], [[stats/speed-jump]], [[combat/damage]], [[stats/magic-attributes]], [[inventory/carry]], [[armour/capacity-speed]] and [[stats/aptitudes]]. Limits by people are in [[peoples/potential]].
+
+**Animals have no attributes** the way players do; see [[creatures/behaviour]].
+
+**In the installed game** (going by its code): the six attributes are bought in the creator, and they set health, stamina, carry capacity, armour capacity (which has no effect while no armour can be worn), run, sprint, jump and a melee damage bonus. Nothing of magic is in the game.
+
+== open
+Is the skill bonus from attributes settled? | The stat formulas list it among the agreed smaller rules (Nov 7); the body specification, updated Nov 8, still calls it proposed.
+What "book training" gets from Intelligence and Wisdom. | The newer book rules give no effect for either.
+
+== history
+- An earlier aim was that creation would give about 95% of the attributes a character could ever reach, with small gains later. On Nov 23 the developer said full attribute points come at creation. See [[stats/long-game]].

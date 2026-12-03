@@ -1,0 +1,28 @@
+title: Same size, same target
+icon: 🎯
+status: decided
+note: partly in the game: everyone of a height is the same target; builds do not widen it yet
+order: 180
+updated: 2026-11-07
+authority: character-decisions > Characters: bodies and looks
+authority: spec-attributes > Height
+
+== summary
+Two characters of the same height and build are exactly the same target, whatever their sex or people. A 170 cm character is drawn 170 cm tall and can be hit exactly like every other 170 cm character of that build. No choice of looks or people gives an advantage in being hit.
+
+== facts
+2 | things set your target: height and build
+none | difference from sex, people or sub-people
+170 cm | is hit exactly like every other 170 cm of that build
+Armour | does not change it
+
+== detail
+- The part of you that can be hit follows **height and build only**. Thicker builds are meant to be correspondingly thicker targets. The eleven builds are in [[peoples/height-and-build]].
+- Sex, people and sub-people never change it. What you see is the height you chose.
+- **Dwarves** may be thicker as a people. The simpler way chosen: that comes through the build steps, or a dwarf range of them, the same for anyone on that step, and never through a hidden difference.
+- Armour does not change it either; see [[armour/materials-forms]].
+- **In the installed game** (going by its code): everyone of one height has the same hit body, whatever sex or people.
+
+== words
+Nov 7, 2026 | "I want hitboxes to be identical per height … I want 170cm to be 170cm … their hitbox is identical regardless of male/female/race/subrace/ etc"
+Nov 7, 2026 | "okay I like your simpler implementation for dwarfs and everyone" | to thicker dwarves coming through the same build steps everyone uses

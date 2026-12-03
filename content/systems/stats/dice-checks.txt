@@ -1,0 +1,70 @@
+title: Dice checks outside fights
+icon: 🎲
+status: decided
+note: not in the game yet: nothing in the world calls for a check
+order: 170
+updated: 2026-11-10
+authority: dice-checks > 2. The line
+authority: dice-checks > 3. The third tree
+authority: aptitudes > The numbers
+
+== summary
+Dice settle some things outside fighting, such as forcing a stuck door or recalling a piece of history, and never anything in a fight or in how you move. The game rolls out of sight and tells you only what happened. Your aptitude picks and attributes tilt the odds.
+
+== facts
+20-sided | die rolled for a check
++4 | bonus if you picked the aptitude
+15 | a medium difficulty
+30 | nearly impossible
+no | dice in fights or in how you move
+
+== detail
+**The line:** dice never decide contact, parries, damage, armour, wear, magic hits, durations, speed, jumps or climbs.
+
+**A check** rolls a twenty-sided die, adds the attribute ÷ 20, rounded down, and 4 if the aptitude is one you picked, and sets the total against a difficulty.
+
+- The attribute is always a single one, never a pair, after your build. 10 gives +0, 50 gives +2, 80 gives +4, 100 gives +5, 120 gives +6, and the highest possible, 141, gives +7.
+- **Difficulty:** 5 very easy, 10 easy, 15 medium, 20 hard, 25 very hard, 30 nearly impossible.
+- **Advantage or disadvantage:** roll twice and keep the better or the worse. However many reasons there are, they cancel to one or none.
+- **A passive score** of 10 plus your bonuses (5 more or less for advantage or disadvantage) lets things be noticed without a roll each moment.
+- **You see only the outcome,** never the dice.
+- **Trying again:** after a short wait, or carefully, taking about ten times as long, with advantage.
+
+**Chance of success, not picked:**
+
+| Attribute | Bonus | 5 | 10 | 15 | 20 | 25 | 30 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 10 | +0 | 80% | 55% | 30% | 5% | 0% | 0% |
+| 40 | +2 | 90% | 65% | 40% | 15% | 0% | 0% |
+| 60 | +3 | 95% | 70% | 45% | 20% | 0% | 0% |
+| 80 | +4 | 100% | 75% | 50% | 25% | 0% | 0% |
+| 100 | +5 | 100% | 80% | 55% | 30% | 5% | 0% |
+| 120 | +6 | 100% | 85% | 60% | 35% | 10% | 0% |
+| 141 | +7 | 100% | 90% | 65% | 40% | 15% | 0% |
+
+**Picked (+4):**
+
+| Attribute | Total | 5 | 10 | 15 | 20 | 25 | 30 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 10 | +4 | 100% | 75% | 50% | 25% | 0% | 0% |
+| 40 | +6 | 100% | 85% | 60% | 35% | 10% | 0% |
+| 60 | +7 | 100% | 90% | 65% | 40% | 15% | 0% |
+| 80 | +8 | 100% | 95% | 70% | 45% | 20% | 0% |
+| 100 | +9 | 100% | 100% | 75% | 50% | 25% | 0% |
+| 120 | +10 | 100% | 100% | 80% | 55% | 30% | 5% |
+| 141 | +11 | 100% | 100% | 85% | 60% | 35% | 10% |
+
+A pick is worth as much as 80 attribute points, so a weak character who picked an aptitude rolls like a strong one who did not. The study behind these tables suggests that most things in the world should be set between 10 and 20, with 25 for rare feats and 30 for near-legend.
+
+The aptitudes are listed in [[stats/aptitudes]].
+
+== words
+Nov 8, 2026 | "None of these go in combination, but they always /20. So a 100 is a lot like a DND 20 score"
+Nov 8, 2026 | "I agree. Outcome text only." | on showing the result and never the dice
+Nov 8, 2026 | "Non combat, non money making/profession" | on what the dice skills should cover
+
+== open
+Should Search work by itself when something hidden is near, instead of being something you start? | A suggestion: Search works by itself, and the others stay tied to an ordinary act such as examining or forcing something.
+
+== history
+- **Nov 9, removed:** listening on purpose, and helping a nearby player to give them advantage while your own aptitudes were off. "it all just feels like psionic powers without having any psionic powers training".

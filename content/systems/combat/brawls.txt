@@ -1,0 +1,41 @@
+title: Tavern brawls, land by land
+icon: 🍺
+status: decided
+note: not in the game yet: nobody can fight bare-handed
+order: 230
+also-in: food
+updated: 2026-11-16
+authority: food > Settled (continued)
+authority: gameplay-decisions > 2026-11-16
+authority: food-decisions
+authority: food
+
+== summary
+A bare-fisted brawl is not treated as a killing crime, and what the guards do about it depends on the land you are in. In some places they break it up and throw you out, in elf lands you pay a fine and start in the cells, and in rougher lands they let it run. Pulling a weapon is a different matter almost everywhere.
+
+== facts
+1 | standing lost when guards break up a brawl
+up to 60 min | bar from the area where guards break it up
+10 seconds | before you can leave the cells in elf lands
+
+== detail
+- **Fists:** in towns they knock a person out and cannot kill; in the wild they can.
+
+| Land | What happens |
+|---|---|
+| Taranian, Nubian, Mashi | Guards break it up. Standing drops by 1, and a bar keeps you out of the building or area: no time at all with 999 standing, up to 60 minutes at the point where guards would start attacking |
+| Elf lands | A fine, and you start in the cells. You can leave after 10 seconds; the long way out of the building is the real wait |
+| Yurtan, Mawkin and lands not named | Guards let it run unless the punches come close to killing or a weapon is drawn |
+| Skaldan, Wuri, dwarf lands | The same: let it run unless it nears a death or a weapon comes out (decided Nov 12) |
+| Orc lands | Guards do not step in, even for a weapon, but a death still counts |
+
+- A brawl is to be its own state, separate from being marked a criminal. Brawl punches do not count the way unlawful attacks and murder counts do, except for whoever takes it further.
+- **A drawn weapon** brings the ordinary law wherever that law applies (a reading of the Nov 12 card). Orc lands are the exception above.
+- The tavern as a gathering place belongs to the food chapter.
+
+== words
+Nov 12, 2026 | "hopefully we can design this so guards don't go full murder on a brawling event. Like real life."
+Nov 12, 2026 | "Varies by culture of region: Dommer, Nubian or Mashi, break it up, thrown them out. Elven lands, fine and a night in the cells. Yurtan, Hladan, Wuri, or Dwarven lands, Let it run, unless the punches get close to fatal or a weapon gets pulled. Orcish lands, Let it run generally. maybe even let it go further." | on brawls by culture (said before the renames)
+
+== history
+- **Nov 12:** in elf lands the wording was a fine and a night in the cells; Orc lands "let it run generally". **Nov 16** set the cells wait and the Orc rule as above.

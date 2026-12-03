@@ -1,0 +1,50 @@
+title: Skills and the skill sheet
+icon: 📋
+status: decided
+note: partly in the game: the skill sheet, with eight skills
+order: 140
+updated: 2026-11-23
+authority: growth > 3. Skills
+authority: progression-decisions > Progression
+authority: gameplay-decisions > 2026-11-23: mechanics review answers
+authority: spec-attributes > Numeric scale
+
+== summary
+Skills are kept on their own sheet in three parts: fighting and other action skills that share a limited pool of points, trade skills with no limit, and aptitudes. Each skill goes up to 100. You learn skills from books, never just by using them.
+
+== facts
+1,000 | points in the action skill pool
+100 | the highest any skill goes
+3 | parts: action, profession and aptitudes
+no limit | on trade skills
+0 | professions a new character starts with
+
+== detail
+| Tab | What it holds | Pool |
+|---|---|---|
+| Action | Action skills, learned and not yet learned, including the animal-handling ones | **1,000 points** for now, to be felt out when the whole system is in |
+| Profession | Trade skills, learned and not yet learned | No pool: everyone can reach every one |
+| Aptitudes | The knacks tested by dice ([[stats/aptitudes]]) | Picks, not points |
+
+- **New characters** start with no professions and find them by adventuring. Under the Nov 9 design, skills start at 0 apart from a few common ones everyone has; the suggested few are ordinary melee, Blocking, swimming, riding and basic first aid.
+- **What counts as your skill:** what you trained, plus the attribute bonus ([[stats/attributes]]) and any bonus from your people, held to 100. Points you paid for should never be wasted above the cap.
+- **Marks:** + , − or \* beside action skills. While the pool is full, a book can only raise a skill by taking points from one marked −; with none marked, reading waits.
+- **Animal skills:** Taming and Husbandry are professions. Creature Control, Beast Mastery and Herding are action skills that share the pool. What they do is in [[creatures/taming]] and [[creatures/companions]].
+- **Example from the design:** all three action animal skills at 100 take 300 points. A tamer who also fights (Melee Combat, Blocking, Armour Training and Heavy Armour Training, 400 more) still has 300 for archery or athletics. A mage committed with 800 cannot also keep a full pack of animals ([[magic/points]]).
+- **Secondary skills** cost none of the main points, so books raise them freely.
+- Skill points are separate from the pool you spend on attributes.
+
+**In the installed game** (going by its code): the skill sheet (L) has Creature Control, Beast Mastery and Herding as action skills (pool 1,000, cap 100, each set to learn, lower or lock) and Cooking, Brewing, Butchery, Husbandry and Taming as professions. There are no weapon or armour skills yet.
+
+== words
+Nov 9, 2026 | "a clean 1000 sounds good today" | on the size of the action skill pool
+Nov 23, 2026 | "It's still useful for the player to start with 0 professions so they can sort of adventure around and find the ones to fill themselves" | on whether a new character starts with a trade
+
+== open
+Which skills everyone starts with. | Ordinary melee, Blocking, swimming, riding and basic first aid.
+Does the 1,000 count only the main action skills, with the secondary ones such as weapon types, swimming and riding free? | Yes, only the main ones; this was a suggestion and no answer is recorded.
+Should trade skills show the marks at all, with no pool to free up? | Show them only on the Action tab; a suggestion.
+The older specification keeps a separate pool for professions, earned through deeds in the world. | The newer no-pool rule replaces it; changing the specification is still to be done.
+
+== history
+- Nov 9: the pool was named as "say, 1000 or 800" before 1,000 was chosen.

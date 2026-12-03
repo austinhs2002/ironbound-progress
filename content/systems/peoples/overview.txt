@@ -1,0 +1,39 @@
+title: The peoples, and who can be played
+icon: 👥
+status: decided
+note: partly in the game: the six human peoples can be created
+order: 10
+updated: 2026-11-22
+authority: spec-peoples
+authority: spec-elves
+authority: spec-dwarves
+authority: spec-orcs
+authority: dommer-decisions > 2026-11-22: the other peoples' names
+
+== summary
+Players can come from six human peoples, three elf peoples, three dwarf peoples, the orc Titanids, or the half-orc Mawkin. A second orc people, the huge Spartoi, is never playable. In the installed game, only the six human peoples can be chosen.
+
+== facts
+6 | human peoples, the only ones playable in the installed game
+3 and 3 | elf peoples and dwarf peoples, planned
+Titanids | the playable orcs, planned
+Mawkin | half-orcs, human and Titanid, planned
+Spartoi | huge orcs, never playable
+
+== detail
+| Kind | Peoples | Can a player be one? |
+|---|---|---|
+| Humans | [[peoples/taranian\|Taranian]], [[peoples/skaldan\|Skaldan]], [[peoples/nubian\|Nubian]], [[peoples/wuri\|Wuri]], [[peoples/yurtan\|Yurtan]], [[peoples/mashi\|Mashi]] | Yes, and in the installed game |
+| [[peoples/elves\|Elves]] | Keldren, Saelren, Verathi | Planned; not in the game yet |
+| [[peoples/dwarves\|Dwarves]] | Khazan, Frioden, Iwami | Planned; not in the game yet |
+| Orcs | [[peoples/titanids\|Titanids]] | Planned; not in the game yet |
+| Half-orcs | [[peoples/mawkin\|Mawkin]] (human and Titanid) | Planned; not in the game yet |
+| Orcs | [[peoples/spartoi\|Spartoi]] | Never |
+
+- The three elf peoples differ from one another about as much as the human peoples do, and so do the three dwarf peoples.
+- Humans mix among themselves, elves among themselves, and dwarves among themselves, in quarters, from at most four peoples. The Mawkin are always exactly half Titanid and half human. See [[peoples/mixed-ancestry]].
+- Humans are meant to allow broader combinations; the other peoples favour narrower specialties. See [[peoples/potential]].
+- **In the installed game** (going by its code): the creator offers Taranian, Skaldan, Nubian, Wuri, Yurtan and Mashi. Each has a card with a tagline, homeland, capital and three lines of history.
+
+== words
+Nov 22, 2026 | "My change is now Spartoi is the blue-grey Orcs. Titanids retain their name, and Mawkin become the half orcs." | on naming the peoples of the orc lands

@@ -1,0 +1,21 @@
+title: Letters, signs and old stones
+icon: ✉️
+status: ingame
+order: 220
+updated: 2026-11-30
+authority: none | this describes what the installed game does; no design file read for this page covers it
+
+== summary
+Around River Yard you can read pieces of the world: an unsent letter, a notice board, an old carved stone in the burial ground and two road signs. The older ones tell of the world's history, and the notices and signs of the village's own day. You look at one and press a key to read it.
+
+== facts
+5 | texts you can read
+eight hundred | years the Pact lasted before it broke
+2 | road signs
+
+== detail
+**In the installed game, going by its code,** there are five texts:
+- **A letter not yet sent:** high water uncovered an old stone in the river bank. It speaks of the Pact that broke after eight hundred years, of the campaign in which the Taranians marched with the Skaldan, and of an older and greater empire of the Spartoi, whose rise and departure nobody can explain.
+- **The notice board:** a lost tool, where outcrop stone must go, news of an early frost abroad, and word that the old stone now stands in the burial ground.
+- **The old stone:** what can still be read of its worn carving, which tells of a march with the Skaldan through the lands of Nubia, after which the Wuri were their own again. The names below are gone.
+- **The road sign** and **the burial ground sign,** which give directions.

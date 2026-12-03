@@ -1,0 +1,89 @@
+title: What each people can be: attribute limits and point pools
+icon: 📈
+status: decided
+note: partly in the game: for the six human peoples. Many figures are starting defaults
+order: 150
+updated: 2026-11-09
+authority: spec-attributes > Lineage potential and allocation
+authority: spec-attributes > Runtime baseline caps
+authority: spec-attributes > Allocation and height
+authority: progression-decisions > Progression
+
+== summary
+Each people has its own highest score for every attribute, its own height range and its own pool of points to spend. Orcs lead in Strength, dwarves in Constitution and the nimble elves in Dexterity, while humans get broader combinations and mostly larger pools. No build can fill every limit at once.
+
+== facts
+432 | points in the Taranian pool, the largest
+400 | base of every pool, scaled by the people
+10 | where every attribute starts, its lowest
+150 cm | above this, each 2 cm of height costs a point
+120 | highest limit any playable people has
+
+== detail
+**Limits at the reference age of 30 and a Fit build.** Each number is the most a pure-blooded character can buy in that attribute, not a starting score. Of these, the Taranian row of 100s is decided; the other limits and all the height ranges are filled-in starting defaults.
+
+| People | STR | DEX | CON | INT | WIS | PSY | Height, cm | Pool |
+|---|---:|---:|---:|---:|---:|---:|---|---:|
+| Keldren | 112 | 82 | 107 | 75 | 120 | 105 | 172 to 204 | 394 |
+| Saelren | 83 | 115 | 104 | 113 | 103 | 108 | 152 to 174 | 390 |
+| Verathi | 94 | 118 | 105 | 104 | 101 | 104 | 158 to 180 | 396 |
+| Khazan | 116 | 82 | 120 | 101 | 99 | 112 | 158 to 180 | 381 |
+| Frioden | 116 | 82 | 120 | 117 | 99 | 104 | 154 to 174 | 376 |
+| Iwami | 108 | 88 | 116 | 117 | 104 | 111 | 144 to 162 | 380 |
+| Taranian | 100 | 100 | 100 | 100 | 100 | 100 | 168 to 206 | 432 |
+| Skaldan | 109 | 94 | 109 | 93 | 94 | 93 | 178 to 214 | 420 |
+| Nubian | 99 | 105 | 101 | 101 | 99 | 103 | 166 to 198 | 416 |
+| Wuri | 94 | 111 | 99 | 88 | 101 | 113 | 162 to 192 | 404 |
+| Yurtan | 94 | 99 | 105 | 101 | 99 | 104 | 166 to 198 | 416 |
+| Mashi | 95 | 109 | 99 | 109 | 103 | 99 | 158 to 186 | 406 |
+| Titanids | 120 | 94 | 113 | 93 | 94 | 104 | 184 to 222 | 394 |
+| Spartoi (never playable; comparison only) | 120 | 94 | 112 | 75 | 75 | 104 | 204 to 228 | none |
+
+Height ranges are what a player may choose, not averages. Taller peoples have wider ranges. Mawkin have no row of their own.
+
+**Rough ratings, 1 to 10.** These are the guide the limits were written from. They are not scores.
+
+| People | STR | DEX | CON | INT | WIS | PSY | Height | Pool multiplier |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Keldren | 8 | 2 | 7 | 1 | 10 | 6 | 7 | 0.985 |
+| Saelren | 2 | 9 | 6 | 8 | 6 | 7 | 2 | 0.975 |
+| Verathi | 4 | 10 | 6 | 6 | 5 | 6 | 3 | 0.99 |
+| Khazan | 9 | 2 | 10 | 5 | 5 | 8 | 3 | 0.952 |
+| Frioden | 9 | 2 | 10 | 9 | 5 | 6 | 2 | 0.94 |
+| Iwami | 7 | 3 | 9 | 9 | 6 | 8 | 1 | 0.95 |
+| Taranian | 5 | 5 | 5 | 5 | 5 | 5 | 7 | 1.08 |
+| Skaldan | 7 | 4 | 7 | 4 | 4 | 4 | 8 | 1.05 |
+| Nubian | 5 | 6 | 5 | 5 | 5 | 6 | 6 | 1.04 |
+| Wuri | 4 | 8 | 5 | 3 | 5 | 8 | 5 | 1.01 |
+| Yurtan | 4 | 5 | 6 | 5 | 5 | 6 | 6 | 1.04 |
+| Mashi | 4 | 7 | 5 | 7 | 6 | 5 | 4 | 1.015 |
+| Spartoi | 10 | 4 | 8 | 1 | 1 | 6 | 10 | 1 |
+| Titanids | 10 | 4 | 8 | 4 | 4 | 6 | 9 | 0.985 |
+
+The ratings 1 to 10 were first turned into scores of about 75, 82, 88, 94, 100, 104, 108, 112, 116 and 120, then adjusted a little to set peoples apart. The table of limits is what counts.
+
+**The pool**
+
+- Every attribute starts at 10, the lowest it can be. The pool buys points above that, and height above 150 cm.
+- The pool is 400 times the people's multiplier, rounded to the nearest whole point, halves upward. The base of 400 is a filled-in default; the multipliers are decided.
+- Each 2 cm above 150 cm costs one point. Below 150 cm, each 2 cm gives one point back and takes away one step of what height gives (a filled-in default).
+- The rule: the points paid into all six attributes, plus the points for height, can be no more than the pool.
+- Example: a Taranian has 432. At 190 cm, height takes 20, leaving 412, which is a total of 472 across the six scores. Six scores of 100 would need 540 before height, so not everything can be filled.
+- The pool is separate from the points for skills ([[stats/skills]]). Neither the pool nor skill points are multiplied by anything else, and the limits are not multiplied by the pool multiplier.
+- Weight and age do not give or take back points.
+- Extra points are meant to widen the choice of builds, not to let a character do more things at once.
+
+**How the multipliers are set** (Nov 9): from what a people's limits are worth in a build (the best three in full, the fourth at half, the weakest two at a quarter), with the Taranians keeping a tilt toward the all-rounder.
+
+**In the installed game** (going by its code): this table is held for all the playable peoples listed, with these pools, and only the six human peoples can be chosen.
+
+== words
+Nov 9, 2026 | "okay let's do your change" | to new pool multipliers for every people
+
+== open
+The Intelligence of the Spartoi (rating 1) against the Titanids (rating 4), when the Spartoi are described as the more intelligent. | Not yet cleared up. See [[peoples/spartoi]].
+Limits, pool and heights for mixed characters, Mawkin included. | Not yet chosen.
+
+== history
+- A "planning index" (the seven ratings added up and multiplied) once showed the peoples level near 40. It was for reference only, and no longer sits near 40 since the Nov 9 multipliers.
+- **Replaced Nov 9:** the earlier multipliers came from the sum of the ratings. The Titanid pool was then 356; it is now 394.

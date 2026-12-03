@@ -1,0 +1,37 @@
+title: Crafting at stations
+icon: 🔨
+status: decided
+note: partly in the game: extractor, furnace and work table make metals, tools and parts, with no weapons or armour
+order: 95
+updated: 2026-11-15
+authority: ui-decisions > The combined candidate's final scope
+authority: materials > P1. The chain
+
+== summary
+You craft by putting ingredients into a station, and what comes out follows from what you put in, with no list of recipes to pick from first. Your inventory and the station each have their own window, and both can be open together. You drag an ingredient across, or right-click it in your pack, and it goes to a slot that can take it.
+
+== facts
+no | list of recipes to pick from first
+16 + 16 | planks and nails for a camp work table
+2 | camp work tables for each player, at most
+1 of 100 | points of wear a tool loses per use
+
+== detail
+**Decided** (Nov 15, as recorded in the interface decisions):
+
+- No recipe tabs or headings such as "selecting iron".
+- The inventory and station windows are separate and can both be open.
+- Drag and drop, or a right-click in the inventory, sends an ingredient to a slot that fits it.
+- The output comes from what is actually put in.
+
+Whether the installed windows work this way was not checked.
+
+**In the installed game** (going by its code):
+
+- **Stations:** an extractor, a charcoal furnace and a work table in River Yard.
+- **Made things:** planks, iron nails, cart fittings, a skinning knife, a cooking pot, a roasting spit and a fire striker.
+- **A camp work table** you build yourself: 16 planks and 16 nails, up to 2 for each player.
+- **Tools wear:** each use takes 1 point out of 100. The knife, pot and spit can be repaired.
+- **Weapons and armour** from metal cannot be crafted yet.
+
+How armour will be put together at a table is in [[armour/crafted-pieces]]. Cooking and brewing are in [[food/cooking]] and [[food/brewing]]. Rock is processed as in [[materials/extracting]].

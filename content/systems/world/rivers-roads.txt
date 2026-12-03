@@ -1,0 +1,45 @@
+title: Tarania's rivers, brooks, roads and bridges
+icon: 🌉
+status: decided
+note: partly in the game: the river by River Yard and the stretch downstream; the other rivers, the brooks, falls, passes and named roads are not
+order: 60
+updated: 2026-11-22
+authority: world-plan > 6. Rivers, brooks and routes
+authority: world-plan > 11. What's built
+authority: dommer-decisions > The map critique's cards
+
+== summary
+Tarania has seven named rivers, seventeen named brooks, waterfalls, one true mountain pass and a handful of named roads. Brooks are ankle to knee deep in valleys of their own, steep rivers step down in pools and falls, and every pool has a walkable way out. Roads are the quick way, and the bridges are straight and fitted to their crossings, with one great landmark bridge at the capital.
+
+== facts
+1 to 3 m | how wide a brook is
+2 to 6 m | rock drops between pools where a river falls fast
+220 m | how far the Weissfall falls
+492 m | height where the Joch Road crosses the Arnjoch
+about 1.8 km | width of the Taranis delta at the front
+
+== detail
+**Rivers:** the Dommel (the main river, from the mountains through River Yard to Taranis and the sea), the Erle (north, through Altenbruck), the Hasel (west), the Weissach and the Steinach (the separate eastern drainage), the Lauter (south) and the Eschbach (west coast). At the delta the channels are the Fahrt (the ship road), the Westarm and the Ostarm.
+
+**Brooks:** the Trogbach, Kaltbach, Kahlenbach, Grenzbach, Hornbach, Lindbach, Dunenbach, Waldbach, Kohlerbach, Moorbach, Rotbach, Heidbach, Sonnbach, Graubach, Sturmbach, Karbach and Buchbach. A brook is running water 1 to 3 m wide in a valley of its own. Valleys without one stay damp. Each runs downhill all the way to its river or the sea.
+
+**Steep water.** Where a river falls faster than about 5% it runs as level pools linked by rock drops of 2 to 6 m; above about 15% it is a stair of falls, with one or two great falls of 15 to 40 m where the land allows. Three are named: the **Weissfall** (the head of the Weissach falls 220 m in 850 m under Hochtaran), the **Erlenstiege** above Altenbruck, and **the Steps** through Taranis. Falling water needs both a look and a sound.
+
+**Crossing the mountains.** The **Arnjoch** is Tarania's one mountain pass, where the Joch Road crosses at 492 m, with a fortified hospice just west of the crest and a high meadow and broad saddle down to the grasslands. The **Kaltenegg shoulder** is where the northern road rounds a ridge at 585 m.
+
+**Roads:** the Taranis Road, the West Round, the Sound Road (to Skaldan), the Joch Road (over the Arnjoch to Yurtan), the South Road (to the neck), the Shore Road and four lanes. The **Hochsteig** is an ordinary footpath, which you may leave, from the Erlenhof lane up the head of the Dommel to the high ground under Hochtaran's west face. East of Kaltenegg the Sound Road is a high road, on a shelf 400 to 585 m above the water.
+
+**Bridges** are straight and fitted to their crossings; nine are timber. **The Dombrucke** at Taranis is the landmark: stone piers under a timber deck. Brooks are crossed by short plank bridges or paved fords.
+
+**The delta.** Taranis is a seaport on a heavy river delta, about 1.8 km wide at the front, in three wandering channels. There are no boats yet, so the channels are swum; every island has a walkable landing on each side.
+
+Anything you can see keeps a far version at its true place and size: nothing visible may vanish at a distance.
+
+== words
+Nov 10, 2026 | "Let's do it like a hefty river delta where Dommer sits on the inland side, and is a seaport." | the capital's delta (said before the renames)
+Nov 19, 2026 | "yes, let's do that" | the capital's landmark bridge
+Nov 21, 2026 | "I personally approve" | the look of a stone river bridge with a gate tower
+
+== history
+- Nov 19: brooks in the main side valleys, including those running north to the coast, were picked from a card.
+- A fenced path to the high ground under the mountain was replaced by the Hochsteig.

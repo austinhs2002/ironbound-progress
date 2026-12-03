@@ -1,0 +1,28 @@
+title: Dying and waking again
+icon: 💀
+status: decided
+note: partly in the game: after 5 seconds you wake at the common room with full health and your sword sheathed, with no death costs yet. How the fall looks was not checked, and choosing where to wake is not in yet
+order: 170
+updated: 2026-11-23
+authority: character-decisions
+authority: gameplay-decisions > 2026-11-23: mechanics review
+
+== summary
+When you die your body crumples and lies where it fell for a few seconds, then you wake again. Later you will choose between waking at a nearby priest or shrine and waking back at your home hearth. There are no death costs yet.
+
+== facts
+5 seconds | lying where you fell before you wake
+none | death costs yet
+kept | your skills and attributes after you die
+
+== detail
+**The moment** (decided Nov 3): the body crumples and lies where it fell for the 5 s before you wake; your view drops to the ground; the sword goes down with the body, and nothing floats.
+
+**In the installed game** (going by its code): a 5 second wait, then you wake in the River Yard common room at full health with your sword sheathed. There are no death costs yet.
+
+**Where this is going** (decided Nov 23, not in the game): a choice of waking places, and a world where what you carry is at risk. Both are written once, in [[inventory/losing-it]].
+
+**Also in the design:** your skills and attributes stay with you when you die.
+
+== words
+Nov 3, 2026 | "Crumple and lie" | on how a death should look

@@ -1,0 +1,23 @@
+title: Crafting windows
+icon: 🔨
+status: decided
+note: build state not checked
+order: 110
+updated: 2026-11-15
+authority: ui-decisions > The combined candidate's final scope
+
+== summary
+At a crafting station you are meant to make things by putting ingredients in, not by picking a recipe from a list. The pack window and the station window are separate and can be open together. You drag an ingredient across, or right-click it in the pack, and it goes to a slot that takes it.
+
+== facts
+no | recipe tabs or picking from a list
+2 | windows, pack and station, open together
+right-click | sends an ingredient from the pack to a slot
+
+== detail
+- No tabs for choosing a recipe and no headings such as one for picking iron.
+- What comes out follows from what was actually put in.
+- A fix for flicker on the furnace window and a full review of the interface were asked for at the same time. The furnace was accepted as it stands, with better, more fitting materials to come later.
+
+== words
+Nov 14, 2026 | "The Furnace may be accepted as is for future refinement, so long as it's not glaring right now. Cohesive immersive material fixes can wait."

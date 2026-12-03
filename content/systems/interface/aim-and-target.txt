@@ -1,0 +1,27 @@
+title: Aiming at things and people
+icon: 🎯
+status: ingame
+note: the exact reach of the top bar was not checked
+order: 40
+updated: 2026-11-10
+authority: ui-decisions > Play-tests, UI and bundles
+authority: gameplay-decisions > Gameplay rules
+
+== summary
+You pick out a person or thing just by looking at it, with a very faint circle in the middle of the screen showing where you point. Drawing your sword turns the circle into a crosshair. While you look at another player, a bar at the top shows them and their health. There is never a system that locks on to a chosen target.
+
+== facts
+no | lock-on to a chosen target
+0.45 m | how close your aim must pass to a player (a starting number)
+use key | looking at a player and pressing it picks them for a trade
+
+== detail
+- **At rest:** a small, very faint ring. It brightens a little while it rests on something you can use, read or trade with, or on a target.
+- **Sword drawn or an action under way:** the crosshair comes back quickly, with the strike direction mark and charge bar. Putting the sword away fades it slowly back to the ring.
+- **The top bar** (Nov 3) shows only while your aim is on a player. Someone you face shows only their health. It takes no key and chooses no target. The aim counts when your line of sight passes within 0.45 m of their body (a starting number that is not the developer's own). Before this, it showed for anyone within about 20 degrees of your view, up to 15 m away.
+- **Choosing a player** for a trade is done by looking at them and pressing the use key.
+
+== words
+Nov 10, 2026 | "Let's have that crosshair fade out in favor of a extremely mild very faint circle people can use to reliably know what NPC or item they're pointing out, but mostly doesn't detract from the scenery."
+Nov 3, 2026 | "it should be visible when the currently operating reticle is focused on a target" | on the top bar
+Nov 3, 2026 | "sure, as long as you don't mean any tab target system by 'targets'"

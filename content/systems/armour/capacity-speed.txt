@@ -1,0 +1,56 @@
+title: Armour capacity and speed
+icon: 🏃
+status: decided
+note: not in effect: no armour can be worn yet. A rework is paused
+order: 70
+updated: 2026-11-16
+authority: armour-speed
+authority: armour-decisions
+authority: stat-formulas > Agreed
+
+== summary
+Each character can wear only so much armour well, a limit in kilograms set by Strength, Constitution and height. Over it, you tire faster and run slower. No armour can be worn in the game yet, so this has no effect today. A rethink of how it fits with carrying weight is paused.
+
+== facts
+5 kg | base armour capacity, before Strength, Constitution and height add
+about 3.5 times | carry capacity compared with armour capacity
+× A | every stamina cost when over the limit (A = worn ÷ capacity)
+walking pace | the slowest over-limit running gets
+paused | the rework with carrying weight
+
+== detail
+**The rule in force** (agreed Nov 7, "in theory"): armour capacity in kilograms. The installed game's code has it, but it cannot apply until armour can be worn.
+
+- Armour capacity = `5 + 0.12 × (STR + CON/2 + h/2)` kg, where h = (height in cm − 150) ÷ 2. An armour piece weighs the same on everyone.
+- Over it by a factor A (armour worn ÷ capacity): every stamina cost × A, and run speed × `(1 − 0.5 × (A − 1))`, never below walking pace.
+- Carry capacity is always well above armour capacity, about 3.5 times, for every build.
+
+**The Nov 9 proposal to replace it, on hold and not in force:**
+
+- Every armour piece has a Strength requirement for speed: its mass times its material's rate. The requirements of everything worn add up.
+- Armour strength = effective Strength + half of height points.
+- At or above the total: full speed. Below it, run and sprint drop 0.4% per point short, never below walking pace (3 m/s).
+- Being short also raises every stamina cost by 1% per point (dormant while stamina is off).
+
+| Material | Rate per kg | Full set | Requirement |
+|---|---:|---:|---:|
+| Leather | 5.0 | 6 kg | 30 |
+| Bone | 5.0 | 9 kg | 45 |
+| Mythril plate | 6.67 | 15 kg | 100 |
+| Bronze plate | 5.23 | 22 kg | 115 |
+| Iron plate | 5.83 | 24 kg | 140 |
+| Steel plate | 6.8 | 25 kg | 170 |
+
+The highest armour strength in the game is 143, so steel plate is out of everyone's reach at full speed, "by far". These are plate sets alone; the layers beneath add their own weight. (The older table also lists flake, which was dropped as an armour material on Nov 9.)
+
+**Where it stands (Nov 16).** Asked whether this replaces the older rule of an armour capacity in kilograms, the answer was first yes, then withdrawn the same day: capacity stays, shown as calculated from Strength, and the slowdown and slower turning should feed from overall carried load. Then: "let's pause, and begin at the beginning of carry capacity and armor capacity." The questions are on hold until that is worked through. See also [[inventory/carry]].
+
+== words
+Nov 7, 2026 | "agreed in theory, but unimmersive in practice. I'd rather an armor piece just go on any particular person, and underscale the amount of armor weight capacity height gives (still giving it)." | on armour and load
+Nov 9, 2026 | "Speed is reduced by armor, but if your strength is sufficient for a strength value for the armor the player wears (I would presume this is additive), then you run at max speed. Material matters into the strength requirement. And some sets can never be offset in strength speed value."
+Nov 9, 2026 | "because height only scales by half, it's a good makeup for taller people wearing the same sets, letting sets be interchangable"
+Nov 16, 2026 | "No it doesn't replace capacity. Strength for armor should be about capacity, but we show it calculated by strength. Because we need to retain capacity so it can fit into carry capacity, and actually we want these slowdown and slow turn rate to feed from overall capacity, rather than being strength to armor. That is, someone holding too many items may experience the same as a dommer in full steel. And both can be below their carry capacity." | (said before the renames)
+Nov 16, 2026 | "let's pause, and begin at the beginning of carry capacity and armor capacity."
+
+== open
+How carry capacity and armour capacity fit together: one load driving slowdown and turning, with an armour capacity still shown. | Paused on Nov 16; to be worked through from the beginning.

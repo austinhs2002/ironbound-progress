@@ -1,0 +1,26 @@
+title: Ladders, ropes and vines
+icon: 🪜
+status: decided
+note: partly in the game: ladders. No ropes or vines are placed in the installed world
+order: 330
+updated: 2026-11-09
+authority: spec-mobility > Climbing
+authority: spec-mobility > Wall-mounted climb authoring
+authority: ui-decisions
+
+== summary
+You climb ladders, fixed ropes and hanging vines by getting on them and moving up or down, and you can stop and hang on. They are fixed flat against walls. Your weapon has to be away, and you step off at the top or bottom where there is room and footing.
+
+== facts
+1.6 m/s | climbing speed
+2 a second | stamina while moving on one
+0 | stamina to hold on
+
+== detail
+- Press jump while facing and touching one to get on; walking into the wall alone does not attach you. You need not be lined up exactly with the middle.
+- Forward and back climb up and down; letting go of them holds you in place. A fresh press of jump lets go.
+- At the top your hands go onto the ledge as you cross onto it.
+- Fixed ropes use hand over hand grips. Ropes you can throw or carry, and swinging, are out of scope.
+- **Design numbers:** 1.6 m/s on a climb; moving costs 2 stamina a second, holding costs none.
+- **In the installed game** (going by its data): ladders, including attic ladders, five climbs in all.
+

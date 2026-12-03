@@ -1,0 +1,58 @@
+title: Finds inside the rock, and jade
+icon: 💎
+status: decided
+note: partly in the game: Granite and Limestone give some finds at the extractor; there is no jade
+order: 20
+updated: 2026-11-08
+authority: materials > Agreed
+authority: materials > P5. Finds left out on purpose
+authority: dommer-decisions > Rocks and stone
+
+== summary
+Some things come out of a rock without being rock types of their own, such as flint, and the rare and prized one is jade. You sometimes find jade while you mine soapstone, rather than getting it by breaking the soapstone down. Flint, quartz, coal, lodestone and brimstone are all finds of this kind.
+
+== facts
+no | jade from breaking soapstone down
+1 in 360 | rocks that turn up jade (proposed)
+about 1 an hour | jade from steady Soapstone mining (proposed)
+about 1.6 kg | flint for a stone one-handed sword
+
+== detail
+**Decided** (Nov 8):
+
+- Flint, quartz, coal, lodestone and brimstone are finds inside a rock, never rock types.
+- **Granite** gives some hematite ("blood ore", the path to steel), some waterstone (the path to tungsteel) and a little flint.
+- **Limestone** gives flint.
+- **Jade** (the common name, covering both stones called jade) is an occasional find while mining Soapstone. That is true to life: jade forms in the same mountain zones as soapstone, beside it and not inside it.
+
+The newer ore decision of Nov 23 does not list flint under Granite. See the open question below.
+
+**How finds come out (proposed):** everything comes out at the extractor except jade, which drops while mining. Jade stays a chance find because that was decided, and because real jade is picked out as whole boulders. Flint is for stone weapons and starting fires, about 1.6 kg for a stone one-handed sword; that is little enough that dropping it while mining Limestone is also a fair choice.
+
+**How rare jade is (proposed):** 1 rock in 360 (0.28%), about one an hour of steady Soapstone mining. By the design's arithmetic, 30 minutes of mining finds none 61% of the time, and 2 hours finds none 13% of the time. An earlier suggestion of 1 to 2% would give 3.6 to 7 jade an hour, which reads as common.
+
+**Finds left out on purpose (proposed),** because a resource needs a job:
+
+| Find | Why it is out for now |
+|---|---|
+| Coal | Charcoal from wood does the smelting, as it really did until the 1700s |
+| Quartz | No job yet. It could later be glass or a common gem; until then it is part of Granite and Sandstone |
+| Lodestone | A natural magnet. A good magic or navigation item later. Magic's stone list does use it, so a source has been suggested: a rare find in Basalt |
+| Brimstone | Real sulphur is found at volcanic vents, so if it ever comes it belongs only to the hidden cauldron |
+
+**Cobalt** was floated as an optional rare blue find in Soapstone or Basalt, for blue glass, glaze and dye. With no job of its own, the current default is to drop it.
+
+**In the installed game** (going by its code): flint comes out of both Granite and Limestone at the extractor. There is no jade.
+
+The rare contested jade spot is in [[materials/rare-places]].
+
+== words
+Nov 8, 2026 | "instead of mining soapstone and breaking it down for jade, you sometimes 'find jade' while you mine soapstone"
+
+== open
+Does flint come from Limestone only, or from Granite too? Nov 8 gave Granite a little flint; the Nov 23 ore decision lists Granite's finds without it. | Limestone only; if flint should be near every start, keep a little in Granite (asked Nov 23, no answer recorded).
+Does everything except jade come out at the extractor, with nothing else dropping while mining? | Yes.
+How often does jade turn up? | About once an hour of steady Soapstone mining (1 rock in 360).
+Do coal, quartz and brimstone stay out until one has a job? | Yes.
+Is cobalt dropped? | Drop it.
+Where does lodestone come from, if magic uses it? | A rare find in Basalt (a proposal that would replace leaving it out).

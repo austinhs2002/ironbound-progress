@@ -1,0 +1,76 @@
+title: Riding
+icon: 🐎
+status: decided
+note: partly in the game: riding horses and donkeys; the newer speeds and other mounts are not in
+order: 90
+updated: 2026-12-02
+authority: creatures > 5. Mounts
+authority: creatures-decisions > Creatures and animals
+
+== summary
+Riding uses the same controls as walking, with a mount that turns and stops a little heavier than you do. A horse can sprint for about 40 seconds before it drops back to travel speed. Many animals are meant to be ridden, and they are ridden bare apart from the horse, which has its armour and saddles.
+
+== facts
+13 to 14 | metres a second at a horse's sprint
+about 10 | metres a second at a horse's travel gallop
+about 7 | metres a second for a player sprinting on foot
+7.8 | metres a second at a barghest's run
+2.9 | metres a second at an elephant's run
+
+== detail
+**In the installed game** (going by its code): you can ride or load a horse, and use a donkey. A horse travels at 10 m/s and gallops at 16 for 40 seconds, the planning speeds from before the Nov 30 revision below. A mount turns at a fixed share of its rider's turning, not by the rider's Dexterity. **Not in the game:** the other mounts and armour for mounts. **Not checked:** fighting from the saddle.
+
+**Getting on and off** (decided Nov 10): stand beside the mount and press the interact key for a short climb of about a second. The same key gets you off. A whistle brings your own horse to you from nearby. That you can't mount while being hit comes from the proposal's wording.
+
+**Sprint** (decided Nov 10): about 40 seconds. It refills while the mount trots or stands, in about as long as the sprint took and faster when standing, with no food needed.
+
+**Fighting from the saddle** (decided Nov 10): one-handed weapons, spears and bows work. Big two-handed weapons need you on foot. The horse does not attack, and no ridden animal attacks for now (decided Nov 18).
+
+**Horse speeds** (revised Nov 30 on researched advice; the canter and sprint are to be settled by eye):
+
+| Gait | Metres a second |
+|---|---:|
+| Walk | 1.6 |
+| Trot | 3.0, matching people walking |
+| Canter | about 6.0 |
+| Travel gallop | about 10 |
+| Sprint | 13 to 14 |
+
+**Other mounts' speeds** (decided Dec 2), in metres a second:
+
+| Mount | Walk | Run | Backing up |
+|---|---:|---:|---:|
+| Elephant | 1.2 | 2.9 | 0.8 |
+| Barghest | 1.6 | 7.8 | 0.8 |
+
+The lioness's riding speeds are still to be chosen.
+
+For comparison, a player on foot sprints at about 7. Other animals take their real speed scaled to the horse's, with anything far faster than the horse held back.
+
+**Mounts** (decided Nov 18, with later changes): horse, donkey, zebra, camel, giraffe, elephant, hippo, rhino, bison, aurochs, the bears, tiger, lion and the other big cats, doe, stag, giant beetle, the sauropelta and Skullram dinosaurs, ostrich, giant sloth, crocodile, barghest, griffon, pegasus, dragon, tyrannosaur, elephant seal, komodo and velociraptor (both scaled up), the giant pangolin, and the oryx and wild boar (added Nov 29). The komodo's riding waits for its larger size.
+
+**Not mounts:** rabbit, fox, crow and other small animals, giant cricket, wolf, hyena, the jumping spider, pig, panda, gorilla, mantis and centaur.
+
+**Bare** (decided Nov 30): a mount is ridden bare, with no invented saddles or pads. Only the horse comes with armour and saddles.
+
+**Sizes** (Nov 30): the doe and stag stay their real size, so only light, unarmoured riders can use them, at slower speeds and under a load limit like the horse's. The numbers are still to come. The black bear also stays real size.
+
+**Armoured mounts** (decided Nov 10): there is no separate war breed. Put armour on a tamed hippo or rhino, armour yourself and ride in. A ridden hippo or rhino at a run knocks down and hurts whoever it hits, more with speed. It has no bite or horn attack on command, turns slowly and tires, so a missed charge leaves you open. Horses don't charge this way. Armour for mounts is not designed yet.
+
+**Turning:** how fast a mount turns is to come from the rider's Dexterity; this is not in the installed game.
+
+== words
+Nov 10, 2026 | "Design now, build after b16." | on when mounts are built
+Nov 10, 2026 | "We really just mean put armor on it, put armor on yourself, and ride in to battle." | on battle hippos and rhinos
+Nov 18, 2026 | "A ridden nothing attacks, for now. We may step the game above Mortal Online 2 and provide for a ridden attack." | on mounted attacks
+Nov 30, 2026 | "At the basis, a animal mounted is mounted so bare." | on saddles and gear
+Nov 30, 2026 | "Yes, real size" | asked "Doe and stag as mounts: keep them real size, for light riders only?"
+
+== open
+How far a whistle carries | Not yet decided
+Whether travel speed over very long distances tires a mount | Not yet decided
+Which load limit and speeds the doe and stag get | To come with the riding work
+
+== history
+- The first planning speeds were 10 m/s travel and 16 m/s sprint (said as "10 travel, 16 sprint"). On Nov 30 the sprint came down to 13 to 14.
+- The canter was 3.0 m/s, then set to be about 5.0 on Nov 24, then about 6.0 on Nov 30.

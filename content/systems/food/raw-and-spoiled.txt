@@ -1,0 +1,30 @@
+title: Raw or spoiled food
+icon: 🤢
+status: decided
+note: partly in the game: it can leave you queasy
+order: 50
+updated: 2026-11-12
+authority: food > Settled (continued)
+authority: food-decisions > Food and drink
+
+== summary
+Eating raw meat or spoiled food still refills you a little, but it may leave you mildly sick for a few minutes. Your Endurance decides whether you shake it off. It never kills, and raw fruit, berries and bread are always safe.
+
+== facts
+5 minutes | how long you stay queasy
+no | death from raw or spoiled food
+always safe | raw fruit, berries and bread
+
+== detail
+- Eating it to win back worn maximums refills a little, then you make an Endurance roll (a Constitution aptitude).
+- If it fails, you are queasy for some minutes of play: stamina comes back slower, with perhaps a short retch that stops you.
+- It never kills.
+- Raw fruit, berries and bread are always safe.
+- How well you hold up depends on body weight and Constitution, not on your people.
+- Animals eat raw meat and never get sick from it.
+
+**In the installed game** (going by its code): raw or spoiled food can make you queasy, for 5 minutes. A retch was not checked.
+
+== words
+Nov 12, 2026 | "Endurance roll, mild sickness (Recommended)"
+Nov 12, 2026 | "Why is the player starving on the road? Just trying to get their reserves up in case they do another AI fight and need to heal up after?" | correcting how the question was put, since there is no hunger

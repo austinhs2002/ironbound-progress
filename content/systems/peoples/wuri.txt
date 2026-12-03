@@ -1,0 +1,28 @@
+title: Wuri
+icon: 🌴
+status: decided
+note: partly in the game: can be created; their land is not built
+order: 50
+updated: 2026-11-22
+authority: spec-peoples
+authority: dommer-decisions > 2026-11-22: the other peoples' names
+
+== summary
+The Wuri are a human people of warm, wet jungle, whose Wouri Empire is ruled from the capital Wouri. Their country reaches into savannah and desert, and a land road across the desert links them to Nubia. Once conquered, they are free again. You can play one today, though their land is not built yet.
+
+== facts
+Wouri Empire | their state
+Wouri | the capital, said WOO-ree
+jungle | warm and wet, reaching into savannah and desert
+Free again | once conquered, won back by the Taranians and Skaldan
+Psyche | strong potential, as with Dexterity
+
+== detail
+- **State:** the Wouri Empire. **Capital:** Wouri, said WOO-ree. The people and the land are the Wuri.
+- **Terrain:** warm wet jungle with savannah and desert reaches, linked to Nubia by land across the desert.
+- **History** (as the creation card in the installed game tells it): the pact's armies took their freedom, and the Taranians and Skaldan won it back when the old order broke.
+- **Build (decided):** strong Psyche and Dexterity potential, with Wisdom in the middle. See [[peoples/potential]].
+- **In the installed game** (going by its code): Wuri can be created. Their homeland is not in the game.
+
+== words
+Nov 22, 2026 | "Yes make the change to conform to Wouri" | on the empire's name matching its capital

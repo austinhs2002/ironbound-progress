@@ -1,0 +1,19 @@
+title: Stats and progression
+icon: 📊
+order: 30
+line: Attributes, skills learned from books, and the formulas behind every number.
+home: stat-formulas
+home: growth
+home: aptitudes
+home: dice-checks
+home: spell-formulas
+
+== summary
+These are the numbers under everything: six attributes, what they give you, how skills are learned from books, and how dice settle things outside a fight. A character has its full attribute potential from creation. What grows afterwards is what it knows, owns and has access to.
+
+== detail
+**Standing.** In the installed game, attributes drive health, stamina, carrying, running, jumping and melee damage. Skill books work for a handful of trade and animal skills. Aptitudes can be picked but nothing in the world checks them yet. Town trainers, weapon and armour skills and spells are not in the game.
+
+**What it rests on.** The stat formulas were settled with the developer on Nov 7, 2026. Labels in that file that say "proposed" record how a part started. Growth by town training and books was settled Nov 9, dice checks Nov 8, aptitudes changed Nov 10, and the spell numbers of Nov 10 are still a proposal. Newer decisions are shown over older text.
+
+Rules written in other chapters are linked and not repeated: [[inventory/carry|carrying]], [[inventory/packs|packs]], [[inventory/hauling|dragging bodies]], [[armour/capacity-speed|armour capacity]], [[armour/turning-swimming|turning and swimming]], [[creatures/taming|taming]] and [[creatures/companions|animals that follow you]]. Peoples, age, height and build are in [[peoples/potential]].

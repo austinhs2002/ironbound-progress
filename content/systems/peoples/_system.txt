@@ -1,0 +1,15 @@
+title: Peoples and characters
+icon: 👥
+order: 20
+line: The peoples of the world, and how a character is made.
+home: none | spread across the game's specifications and the character decisions
+attached: planner | Try the character planner
+== summary
+The world holds humans, elves, dwarves and orcs, each in several peoples with their own homelands, and a character is made from them. You choose a people, a body, six attributes and a few knacks. In the installed game only the six human peoples can be played.
+
+== detail
+**Standing.** The installed game's creator offers the six human peoples and mixtures of them. Elves, dwarves and Titanids are held in the game's data but cannot be created, and Mawkin cannot be created either. Of the homelands, only a small part of Tarania is built.
+
+**What it rests on.** This chapter has no single design file. It is drawn from the specifications for peoples, dwarves, elves, orcs and the body, and from the dated decisions. Where a newer decision differs from a specification, the newer one is shown as current. Several peoples were renamed on Nov 22, 2026; this chapter uses the new names.
+
+The attribute formulas, skills and aptitudes are in the stats chapter, starting at [[stats/attributes]].

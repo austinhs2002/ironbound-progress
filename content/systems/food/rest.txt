@@ -1,0 +1,38 @@
+title: Resting, and what each bar needs
+icon: 🛏️
+status: decided
+note: partly in the game: resting turns meals into stamina and a long rest restores all; there is no mana
+order: 30
+updated: 2026-11-12
+authority: food > Settled (continued)
+authority: food-decisions > Food and drink
+
+== summary
+Health comes back from food and drink, stamina needs both a meal and a rest, and mana comes back only through rest. A meal stores up stamina, and sitting quietly out of combat turns it into the real thing over a minute or two. A long rest at a bed or a safe hearth is what restores mana fully.
+
+== facts
+60 seconds | a long rest at a bed or safe hearth
+none yet | mana in the installed game
+
+== detail
+| Bar | What brings it back |
+|---|---|
+| Health maximum | Food and drink |
+| Stamina maximum | Food and rest, both needed |
+| Mana reserve | Rest only, on a short rest and long rest pattern like the daily spells of tabletop games. Food and drink never refill mana |
+
+- **Eat, then rest:** a meal stores a refill, shown as a lighter band on the bar. Resting out of combat (by a fire, in a tavern or on the ground) turns it into restored maximum over a minute or two. Eating without resting restores nothing yet, and resting without eating gives only a slow trickle.
+- **Long rest:** at a bed or safe hearth (a tavern bed, your own house, a watch tower's hearth), mana refills completely. Anywhere else out of combat gives only a very mild top-up of a low level, which only a very magic-heavy day drains below.
+- A lowered maximum is meant to show as a darker shading on its bar (intended).
+
+**In the installed game** (going by its code): resting turns a meal into restored stamina, and a long rest at a bed or safe hearth, taking 60 seconds, restores everything. There is no mana yet. The lighter band and darker shading on the bars were not checked.
+
+Mana belongs to [[magic/book-magic]].
+
+== words
+Nov 12, 2026 | "Health by food and drink; stamina by food and resting where both are required in some way; mana reserves will attempt to mirror the spells per day, short rest/long rest functionality that DnD characters have in, so through rest alone."
+Nov 12, 2026 | "Eat, then rest to use it (Recommended)"
+Nov 12, 2026 | "Right, long rest is at a bed and safe hearth, which permits the full replenishment. Anywhere out of combat may have some very mild low reserves top up that almost never really tries to deplete to unless they've had a very magic intense day."
+
+== history
+- Nov 12: letting drink bring back mana was proposed and set aside for rest alone.

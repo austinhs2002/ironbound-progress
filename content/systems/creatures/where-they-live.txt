@@ -1,0 +1,61 @@
+title: Where the animals live
+icon: 🗺️
+status: decided
+note: which land each animal belongs to; behaviour and drops are mostly not decided
+order: 30
+updated: 2026-11-18
+authority: creatures > 6. Where creatures live
+
+== summary
+Each land has its own animals, living ones and ones lost to the real world not long ago, from mammoths and cave lions to giant elephants. The Wasteland has desert dinosaurs you won't have seen worn out in films, and the Elven Land keeps some of the largest mammals that ever lived. A rough map of them is attached to this chapter.
+
+== facts
+10 | kinds of animal in the game so far
+4 | lands that hold rhinos, by size
+3.5 m | the Elven Land's giant pangolin, nose to tail
+8 m | the Wasteland's feathered Gigantoraptor
+
+== detail
+**In the installed game:** only the country around River Yard is in the game, with ten kinds of animal in it (see [[creatures/first-animals]]). The other lands and their animals are still to come.
+
+| Land | Alive today | Extinct in our world |
+|---|---|---|
+| Nubia (savannah and the Kandake) | Elephant, lion, leopard, giraffe, buffalo, crocodile, ostrich, hyena, hippo, big rhino | Giant long-horned buffalo |
+| The desert | Camel, oryx | Giant camel |
+| Wuri (jungle) | Forest elephant, gorilla, leopard, crocodile, hippo, big rhino (less often) | Giant ape |
+| Mashi | Asian elephant, tiger, panda, a smaller rhino | Stegodon, giant Asian straight-tusked elephant |
+| Yurtan (steppe) | Saiga antelope, wild horse, bison, a mildly smaller rhino (uncommon) | Woolly mammoth, cave lion, cave hyena, the "Siberian unicorn" |
+| Skaldan and Frioden | Moose, reindeer, musk ox, polar bear | Woolly mammoth, cave bear |
+| Dornhald's Spine | Snow leopard, yak, ibex | |
+| Tarania | Bison, and the first animals | Aurochs, giant deer |
+| The Wasteland | | Giant monitor lizard, and the dinosaurs below |
+| The Elven Land | | Straight-tusked elephant, scimitar-toothed cat, giant ground sloth, Sivatherium, Paraceratherium, Borson's mastodon, giant pangolin |
+
+Approved means these animals belong to these lands. For most of them behaviour, numbers, taming and what they give are not yet decided. Where each sits inside its land is a first placing by habitat on the map, not a decision.
+
+**Hippos** (decided Nov 12): the same hippo in two homes. Herds in the slow reaches and reed beds of the Kandake, which charge boats and people who come between them and the river, and also the swamps and rivers of Wuri's jungle lowlands.
+
+**Rhinos** (decided Nov 12) live in four lands by size: the big ones mostly in Nubia, the same size less often in Wuri, a mildly smaller one, uncommon, in Yurtan, and a smaller one again in Mashi, like China's extinct ones.
+
+**The Wasteland's dinosaurs** (decided Nov 12) are animals that lived together in a real dune desert, with none of the famous ones: herds of sheep-sized, beaked **Protoceratops**, a role now filled by a stand-in named the **Skullram**; the armoured, club-tailed **Pinacosaurus**; the 8-metre feathered, beaked **Gigantoraptor**; and **Tarbosaurus** as the rare top predator.
+
+**Stand-ins:** the Protoceratops, Gigantoraptor and Paraceratherium are filled by animals that fit their place, and no further model of those exact kinds is being sought.
+
+**The giant pangolin** of the Elven Land (decided Nov 18) is 3.5 m from nose to tail, two-legged and fanged, with a club tail.
+
+**The walrus** belongs to the cold coasts of Skaldan and Frioden. **Pegasi** graze in herds on high mountain meadows and **hippogriffs** nest in pairs on cliffs; see [[creatures/flying]].
+
+== words
+Nov 12, 2026 | "I approve everything in your list, and might suggest non-mainstream media dinosaur options for the wastelands, and find the most spectacular megafauna mammals not here in Elven lands." | on the list of animals by land
+Nov 12, 2026 | "Put the Asian one in Mashi, give the mastodon to elven lands," | on two of the largest elephants
+Nov 12, 2026 | "Nubia mostly the big Rhinos, same size less frequent in Wuri. mildly smaller Yurtan, uncommon. Smaller even Mashi (like the extinct ones of China)." | on where rhinos live
+Nov 18, 2026 | "Scale it up for giant pangolin and make it like a elven land thing then" | on the pangolin
+Nov 30, 2026 | "Skullram" | asked what the Wasteland's herd plant-eater should be called
+
+== open
+Exact places inside each land, and numbers | The map's first placing by habitat
+Where the jumping spiders live beyond villages | Not yet proposed
+Where the giant beetle and giant mantis live | Not yet decided
+
+== history
+- Nov 12: the Glyptodon, first picked for the Elven Land, was dropped. On Nov 18 the giant pangolin took its place.

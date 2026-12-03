@@ -1,0 +1,60 @@
+title: What dragons give, and what killing one costs the land
+icon: 💎
+status: decided
+note: not in the game yet; blessing sizes are not set
+order: 130
+updated: 2026-11-12
+authority: creatures > 3. Fantasy layer
+authority: creatures-decisions > Creatures and animals
+
+== summary
+An elemental dragon's own body is the prize, hauled home in sections for the finest dragon gear. A divine dragon gives each land a quiet blessing while it lives, and sheds a scale as a favour, at most one a week for each player. Kill a divine dragon and its land is cursed until the dragon returns.
+
+== facts
+about 6 | sets of scales from an elemental dragon
+1 | divine shed scale for each player each week
+no | harvesting a divine dragon's body
+6 | divine dragons, each blessing its own land
+
+== detail
+**An elemental dragon** gives scales for armour and shields, hide for the best leather, bone for bows and hafts, and teeth for weapon edges, with a modest hoard of coin and a few old items. It gives about 6 sets of scales. All six elemental scales are equally strong and differ only by element. You can skin it in the lair for half, or haul it whole for all of it. The body is never moved whole: it is cut up in the lair with a saw or axe, and it slowly spoils while other players can come for it.
+
+**A divine dragon's body can't be harvested.** Divine gear comes only as **shed scales** given as favour, about one armour piece a time. The cap is **1 piece for each player each week** across all six: the first divine dragon you visit that week gives it and the other five decline. Divine shed scales are as strong as elemental ones, each with one property of its own:
+
+| Scale | Property |
+|---|---|
+| Iron | one and a half times as durable |
+| Copper | mends itself |
+| Silver | wards against the undead |
+| Gold | weatherproof, and wards against Enchantment and Illusion |
+| Platinum | a small ward against all magic |
+| Mythril | no penalty to casting |
+
+**Blessings** (decided Nov 12): small, always on, different in each land, and hardly noticed until gone. They stay out of combat.
+
+| Dragon | Land | While it lives |
+|---|---|---|
+| Silver | Tarania | Gentler weather, and predators keep a little further from the roads |
+| Gold | Nubia | Harvests along the Kandake a little surer, and heat waves bite less |
+| Copper | Mashi | Calmer seas on that coast, and a little better fishing |
+| Iron | Khazan country | Tools, weapons and armour wear a little slower |
+| Mythril | Verathi uplands | Ore and gem seams yield slightly better. No effect on magic or combat |
+| Platinum | Frioden | The cold bites a little less, and high passes stay open longer |
+
+**The curse** falls on that land for as long as the lair is empty: the blessing is gone, a wrong-coloured sky hangs overhead, healing and crops falter, elemental dragons and predators grow bolder, and everyone knows who did it. Other lands feel a lighter shadow.
+
+Two new weather mechanics came out of this, **cold** and **heat waves**. Both are approved and belong to the world.
+
+== words
+Nov 11, 2026 | "I would suggest the elemental dragons are peak dragon gear, and killing the divine dragon is insanely impossible, and the reward is how you temporarily damn the realm of man for such a grave action." | on what each family gives
+Nov 11, 2026 | "You tend to just visit your own nearby one." | on one shed scale a week
+Nov 12, 2026 | "All of them are good, but Mythil doing magic is too intrusive to combat mechanics." | on the blessings
+
+== open
+The size of each blessing and each part of the curse | Not yet set
+What the lighter shadow on other lands is, and how the killers are made known | Not yet set
+How long a dragon's body takes to spoil, and how many sections it makes | Not yet set
+
+== history
+- At first every dragon's body was to be the prize. Later the same day that was narrowed to elemental dragons.
+- The Mythril dragon's first proposed blessing, cheaper magic, was turned down.

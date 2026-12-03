@@ -1,0 +1,13 @@
+title: Armour
+icon: 🛡️
+order: 50
+line: Worn in layers as it really was: gambeson, mail, plate. Only the outer layer is drawn.
+home: armour-plan
+
+== summary
+Armour is worn in layers, the way people really dressed for a fight: padding, then mail, then plate. That one idea gives the game its light, medium and heavy armour, decides what a kit weighs, and sets what that weight costs you when you turn, run and swim. No armour can be worn in the game yet; the weight rules already apply to everything you carry.
+
+== detail
+**Standing.** The layered system is not built, and no player can wear any armour today. The installed game's code already holds armour materials with weights and resistances, and the Nov 7 capacity rule, but nothing gives armour to a player. Weight-based turning, swimming and sinking are in the game. The plan was written Nov 9, 2026 and its questions were answered Nov 10. A newer direction of Nov 12 wins over the plan's older parts. Four decisions of Nov 23 (layers combine into one value per body part; the reference table; a gambeson is needed under plate only; the tier between leather and bronze) and the Nov 30 confirmation that mail under plate is optional, are recorded in the decisions file and are **not yet written into the plan**. Until they are, the two files read differently, and the concepts below say where.
+
+**What it rests on.** The plan checks every layer against what was really worn, era by era, from Greek bronze to 1600s cavalry. The numbers for armour capacity and speed are kept with the stats, not here.

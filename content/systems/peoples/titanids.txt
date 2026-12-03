@@ -1,0 +1,33 @@
+title: Titanids and the orc lands
+icon: ⛰️
+status: decided
+note: not playable in the game yet
+order: 100
+updated: 2026-11-22
+authority: spec-orcs > Names and homeland
+authority: spec-orcs > Jurisdiction
+authority: dommer-decisions > 2026-11-22: the other peoples' names
+
+== summary
+Titanids are the playable orcs: green, strong and a little taller than humans, from a dry but living wasteland. Their wide lands are still under the decisive power of the much larger Spartoi. They are meant as a strong but narrow choice of character.
+
+== facts
+green | strong and a little taller than humans
+Keldren | the elves they match in height
+smaller | pool of points for a pure Titanid
+Purple | their own legal side, as orcs
+Mawkin | the children of Titanids and humans
+
+== detail
+**The homeland.** The central orc continent is a dry, living wasteland, mostly beige to dark gray, with more life than a desert and generally less than a savannah. Some places have volcanoes and lava; they are not the whole land. It joins the human regions mostly by land, and is closest to Nubian and Skaldan country.
+
+**The people.**
+
+- Generally green, with brownish-green patterns like the mixed colours of leaves. Their browns stay greenish and do not match human brown skin.
+- Stronger and a little taller than humans, about the height of Keldren elves.
+- Quicker than the Spartoi, and less intelligent than them. (How that fits the attribute table is an open point; see [[peoples/potential]].)
+- Their leaders can mistake expansion for superiority, though their large territory remains subject to [[peoples/spartoi|Spartoi]] power.
+- A shared ancestry with humans is hinted at. Titanids and humans can have children: the [[peoples/mawkin|Mawkin]]. Titanids do not try to mate with elves or dwarves, and there are no such mixed characters.
+- A pure Titanid can be played, but is meant as a restrictive specialist choice, with a smaller pool of points. Mixing with humans gives a broader range of builds. Whether the smaller pool still makes good builds has not been shown.
+
+**In law,** orcs are marked **Purple**, as their own legal side. A faction's standing can let a visitor in without giving that visitor the guards' protection.

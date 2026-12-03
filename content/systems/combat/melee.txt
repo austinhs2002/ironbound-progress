@@ -1,0 +1,59 @@
+title: Four-way melee: charge, release and feint
+icon: ⚔️
+status: ingame
+note: going by the installed code; timings are tuning numbers
+order: 10
+updated: 2026-11-03
+authority: gameplay-decisions > Combat
+authority: spec-actions > Contracts
+authority: none | the basic attack rules are kept in the game design specification, which the site does not list yet
+
+== summary
+You attack from the left, the right, overhead or with a thrust, holding to build charge and letting go to strike. You pick the direction with your mouse or with a key, and a feint lets you change your mind while keeping the strength you built. There are no special attack moves and no hit-streak finishers that get past a normal guard.
+
+== facts
+0.8 s | time to full charge
+25% to 80% | the part of a swing's motion that can connect
+2 | stamina a feint costs
+0.25 s | drawing or sheathing a sword
+no | dice ever decide a fight
+
+== detail
+**Rules (decided):**
+
+- Four attack directions, chosen through camera or mouse movement when you start an attack.
+- Holding an attack builds charge. A quick feint keeps the strength already built.
+- You can change a developing attack's direction, within the turning limits.
+- No special melee abilities in the baseline. Weapon proficiency, charged attacks, feints, spells and Beast Mastery abilities are separate things and remain allowed.
+- Attacks never move your character. Only ordinary movement and climbing moves do.
+- Standing is the only posture you can fight in; see [[combat/crouch-prone]].
+- Dice never decide a fight (decided Nov 8): hits, parries and damage follow the rules, not rolls.
+
+**In the installed game** (going by its code):
+
+| Thing | Value |
+|---|---|
+| Controls | hold the left mouse button to charge, release to strike |
+| Choosing a direction | mouse movement, or keys 1 to 4 |
+| Control modes | click then move, or move then click |
+| Full charge | 0.8 s |
+| When a swing can connect | from 25% to 80% of its motion |
+| Feint | R, or a tap of guard while charging; costs 2 stamina |
+
+**The longsword's timing** (design numbers, confirmed Oct 25): 0.55 s to prepare, 0.50 s for a side cut or overhead, 0.50 s for a thrust. Drawing or sheathing takes 0.25 s, and you start with the sword sheathed.
+
+**Tuning defaults filled in by AI, not the developer's own words:**
+
+- Block and attack respond at once: you can switch from a swing to a guard, or start a new charge, without waiting for an animation to finish. The one lockout is the bind after being parried.
+- Pressing guard during a charge keeps the charge for 0.25 s, so letting go of guard can bring it back.
+- A swing deals damage at most once, and walls stop it.
+
+Fighting from a mount is in [[creatures/riding]], and what happens to a mage caught at sword range is in [[magic/mage-in-a-fight]].
+
+== words
+Nov 3, 2026 | "Yes, try 25–80%" | on the part of a swing that can connect
+Oct 25, 2026 | "keep what I play" | on keeping the longsword timings as they were in play
+Nov 10, 2026 | "keep .25, but verify we actually have an unsheath animation with a 15 fps check, or whatever is deemed sufficient. I know stills dont prove this." | on how long drawing and sheathing take
+
+== history
+- The window in which a swing could connect was 12% to 94% of its motion; it was narrowed to 25% to 80% on Nov 3, so a hit comes from the strike you can see.

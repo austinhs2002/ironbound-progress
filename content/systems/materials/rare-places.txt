@@ -1,0 +1,61 @@
+title: The jade hollow and the hidden cauldron
+icon: 🟢
+status: decided
+note: not in the game yet; the jade spot's yield and refill are not decided
+order: 30
+also-in: world
+updated: 2026-11-19
+authority: materials > P5b. The two rare places
+authority: materials > Agreed
+authority: world-plan > 9. Rare places
+authority: dommer-decisions > The map critique's cards
+authority: dommer-decisions > The map critique's quick points
+
+== summary
+Tarania hides two rare places: a very rare, contested jade spot high among the soapstone, and a small hidden volcanic hollow that is its only source of pumice and obsidian. The jade spot is hard to reach, with several ways in and no single doorway that one group could sit in. The cauldron is fairly small and hard to find, but striking once you find it.
+
+== facts
+1,250 to 1,400 m | how high the jade hollow sits, about
+about 1.6 km | from the jade spot to the nearest road
+at least 4.5 km | from Lindhaven to the cauldron
+at least 2.4 km | from any road, settlement or tower to the cauldron
+5 to 10 | jade from the spot before it is spent (proposed)
+
+== detail
+**The jade spot** (decided Nov 8, placed again Nov 10):
+
+- A very rare, contested jade node among the densest soapstone, deeper in the peaks.
+- It is a high hidden hollow on the north-west flank of Hochtaran, at about 1,250 to 1,400 m.
+- Rare seams of nephrite jade lie only at selected contacts in the rock, and the green shows only up close.
+- Several hard approaches and ledges that can be defended, but no single doorway one group could camp. It is to be fought over, never owned. It is about 1.6 km from the nearest road.
+
+**The cauldron** (decided Nov 8, moved Nov 19):
+
+- Tarania's one pumice and obsidian spot, with none anywhere else in Tarania.
+- A weathered volcanic vent: a low, uneven rim of pumice fragments around a compact bowl, with the glassy remains of an obsidian dome or flow inside. No tall cone, and no outline you can see from far off.
+- It now sits deep in the north-western backcountry behind the Hardt, at least 4.5 km from Lindhaven and at least 2.4 km from any road, settlement or tower.
+
+It is over 2.4 km from any road, a small hidden hollow that barely looks like part of a mountain. Neither hidden place is named on any map a player sees, and each should be striking once found. Which rock is found where is in [[materials/rock-types]].
+
+**Real basis:** pumice and obsidian come from a particular kind of silica-rich volcano, and a small old vent can stand alone with no volcanic range around it.
+
+**Rare contested sites in general** (intended): they give material one step from the finished product and should be strongly fought over, while the same finished products stay reachable through ordinary mining.
+
+**Proposed for the jade spot:** 1 spot in Tarania now and at most 3 on the continent later; hard to reach but walkable, with no climbing gear; it empties and refills over a few hours; it gives jade directly, 5 to 10 before it is spent.
+
+**Not in the game yet.** The exact spots are to be fitted to the ground.
+
+== words
+Nov 8, 2026 | "in a crazy place among a lot of soapstone" | on where a rare jade spot might be, while it was still being talked over
+Nov 8, 2026 | "instead of mining soapstone and breaking it down for jade, you sometimes 'find jade' while you mine soapstone" | on how jade is found
+Nov 10, 2026 | "this is fine" | on the jade hollow's place on the mountain
+Nov 19, 2026 | "Move it deeper" | on the cauldron's place
+
+== open
+How many jade does the spot give, and when does it fill again? | 5 to 10, then spent for a few hours.
+How many jade spots will there be? | One in Tarania now, at most three on the continent later.
+
+== history
+- Nov 8: the first example of the kind of volcano was wrong and was corrected the same evening.
+- Nov 10: the jade basin became a high hidden hollow on Hochtaran's north-west flank, in the same search area.
+- Nov 19: the cauldron was moved deeper into the woods. Its first site, agreed Nov 8, was in the southern Western Woods.

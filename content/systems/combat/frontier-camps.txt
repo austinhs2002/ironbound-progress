@@ -1,0 +1,43 @@
+title: Strong towns, refuges and frontier camps
+icon: 🏕️
+status: decided
+note: not in the game yet
+order: 220
+also-in: world, npcs
+updated: 2026-11-23
+authority: world-plan > 8. How the land is held
+authority: gameplay-decisions > 2026-11-23: mechanics review
+authority: dommer-decisions > 2026-11-23: a frontier camp
+authority: none | town and camp rules are also kept in the game design specification, which the site does not list yet
+
+== summary
+Great cities are strongly guarded, while frontier camps have just a guard or two who stop criminals but do not care about a murderer's reputation. Each country gets at least one such camp, so an outsider or a Red has somewhere to live, trade and work back into good standing. No player can vouch you in. The two Mawkin towns are to take everyone as neutral markets.
+
+== facts
+at least one | frontier camp in every country
+one or two | strong guards at a camp
+about 15 minutes | guards gone after a guild beats a camp
+200 | starting standing for a camp's visitors
+900 | standing below which guards attack
+
+== detail
+- **Major civilised cities:** overwhelming guards, fast response and, if needed, elite defenders who appear by magic.
+- **Red-friendly towns:** mainly punish current criminals, with fewer and weaker guards than the great cities, but enough to stop an easy or endless blockade by a guild.
+- **Small guarded refuges:** shelters with interiors whose protection must actually work. The roads between them stay dangerous.
+- **Camps:** usually one or two strong guards, able to stop a lone attacker. An organised guild can beat them; the guards are then gone for about 15 minutes, while the vendors keep serving and visitors are exposed. A camp may be occupied, but each defeat brings back stronger guards for a while.
+- **Frontier camps** (decided Nov 23): every country a player might choose, the elf and human ones included, gets at least one, under the camp rules. Outsiders and Reds can live, trade and run errands there that earn standing with that people.
+- **Who a frontier camp is for:** a lawful visitor from the other side, a Mawkin, who has no homeland, or a Red. Each of these starts at 200 standing where guards attack below 900 (the specification's starting figures).
+- **What its guards watch:** one or two, who act on serious crime in progress (the open criminal status), not on a murder record or on which people you belong to.
+- **Every land with the stricter kind of law** has at least one such camp.
+- **Mawkin towns** are neutral markets that take everyone on ordinary terms.
+- **Tarania's camp, the Ostkar camp** (a working name), sits on a level lip on the north rim of the Ostkar, under the east foot of Hochtaran, about 1.3 km inside the eastern border, where the law is thinnest, looking out at the lands its outsiders come from. It has no wall and no watch tower of its own: a few shelters, a fire and a trader or two. A nearly level footpath of about 1.3 km leaves the northern road to reach it. It is to be made when the settlements are dressed. The exact spot was chosen within the approved design.
+- **Not taken:** local players vouching for a guest.
+
+== words
+Nov 23, 2026 | "Yes, like "cave camp" and "Jungle camp" in Mortal Online 2, but with a lone guard who is generally keeping the criminal grey at bay and not really concerned by murder status." | on frontier errands at border outposts
+Nov 23, 2026 | "We will say yes, a frontier place for them that follows the lower regulated places, so people can safely rebound in the country of their choosing." | on frontier camps in every country
+Nov 23, 2026 | "Agreed" | on the two Mawkin towns as neutral markets that take everyone
+
+== open
+The final name of Tarania's camp. | The Ostkar camp, a working name.
+Where each other country's camp stands, and where the Mawkin towns trade. | Still to be placed on the map.

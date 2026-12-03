@@ -1,0 +1,37 @@
+title: Temples, shrines and sanctuaries
+icon: 🛕
+status: decided
+note: not in the game yet; the places are designed by role, and no faith is named
+order: 100
+updated: 2026-11-21
+authority: world-plan > 7. Settlements
+authority: gameplay-decisions > Gameplay rules
+authority: dommer-decisions > Map plan revision 6
+
+== summary
+The land is to be marked by temples, shrines and sanctuaries, built with room for idols and symbols that do not exist yet. Plinths, niches, altar spaces and ways for processions are there, but no faith, god or rite is named. No real-world religion's symbols appear anywhere.
+
+== facts
+7 | sanctuaries in the open land
+about thirty | small wayside shrines on the main roads
+3 | towns, each with a temple
+no | faith, god or rite is named yet
+
+== detail
+- **In settlements:** the Dom and its close in the capital, with a town temple, a timber shrine and a sanctuary in the capital's other parts and keep; a temple in each of the three towns (Altenbruck's also has a shrine niche in the old bridge, Lindhaven's tower is a landmark for ships, Sonnberg's is a hilltop sanctuary); a shrine in each village; a wayside or niche shrine in each hamlet and post.
+- **Seven sanctuaries in the open land,** at places that draw the eye: a shrine on the Arnjoch's crest; a walled spring court above Altenbruck; a ring of stones on the bare top of the Kahlenberg; standing plinths on the western cape above the basalt columns; a terrace and pilgrims' stair facing the Weissfall; a walled grove in the south; a tall pillar on the southern headland, seen from both seas.
+- **Wayside shrines:** about thirty small roofed niches on stone pillars, each with an empty plinth, at main-road junctions, fords and bridges.
+- **Burial grounds** follow the village's rules (see [[world/burial-ground]]); markers have plain faces for now, with room for a mark to come.
+
+The faiths themselves are to be designed before anything is dressed with them.
+
+== words
+Nov 19, 2026 | "oh, I don't know why we planned no religious marks. People without technology of convenience tend toward religiosity for obviously studied concerns." | on a plan with no religious places
+Nov 19, 2026 | "What I'm saying is get the structures in there, design landmarks that may pave the way for religio idolism, but not necessary say who, what, when is this religion" | structures now, religion later
+Nov 19, 2026 | "The world's own faiths" | whose symbols may appear
+
+== open
+Which faiths there are, and whose temple the great temple of the capital first was | For the faiths' design; nothing is named yet
+
+== history
+- An Oct 28 rule called the world religion-agnostic. Replaced on Nov 19: places of worship may carry the world's own invented gods and symbols.

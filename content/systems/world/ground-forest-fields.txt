@@ -1,0 +1,41 @@
+title: How the ground, woods and fields look
+icon: 🌲
+status: decided
+note: build state not checked
+order: 250
+updated: 2026-11-23
+authority: world-look > World look: general
+authority: world-look > Ground, forest and fields
+authority: dommer-decisions > 2026-11-23 (evening)
+
+== summary
+The world aims for high-quality realism: no simple stand-ins, and ground that changes naturally instead of repeating or stopping in hard lines. Woods have real forest floors, fields look worked with purpose, and crops usually stand tall and near harvest.
+
+== facts
+about 10 m | from a tree, past which painted floor is drawn as grass
+0.3 to 0.4 m | about how wide a field's worn edge is
+no | growing or changing crops
+
+== detail
+- **Realism:** places should be immersive; natural transitions blend unevenly, while built stone and other made surfaces may keep straight edges.
+- **Forest floor:** grass patches among leaves, natural variation and bare earth near roots. It applies to every outdoor floor: grassland also has the odd muddy or soil spot.
+- **Trees and ground:** trunks sit properly in the grass, on slopes too, and are never tilted or lifted. New alders sway in the wind like the beeches.
+- **Woods south of the village:** under tree crowns the floor is leaf litter, not grass; lone and parkland trees keep grass. Where painted forest floor has no tree within about 10 m, it is drawn as the region's grass.
+- **Repeats:** the repeating pattern of leaf litter is broken up; the rows are less visible, not gone.
+- **Fields:** a farm field has a mostly straight border, weathered, with a narrow worn edge of about 0.3 to 0.4 m. Crops usually look tall and near harvest; younger crops are a rare variation. Crops do not grow or change over time.
+- **Things to keep as they are:** the grass-to-leaf-litter edge, the village grass, the far mountain backdrop (until the true-scale far land replaces it) and the hedges.
+- **A flower meadow** is wanted.
+- **Big rocks are welcome:** they make ground interesting at little cost.
+- **Target moments:** some beautiful, immersive scenes should exist in a few places, not everywhere. The first two kept as goals are a low-sun badlands with a lone dead tree, and a misty jungle gorge under a sunlit cliff.
+- **Distant trees and plants** were returned to their intended drawing distances so woods run smoothly without being thinned.
+
+== words
+Nov 4, 2026 | "Let's make it seem like a natural floor of a forest, rather than 'oh there's only dead leaves below us'" | the wood's floor
+Nov 2, 2026 | "an intentful field" | the farm field
+Nov 4, 2026 | "I do not want dynamic crops" | crops that change over time
+Nov 4, 2026 | "People are generally more impressed by crops that appear to be 'near harvest', and taller" | how crops should usually look
+Nov 23, 2026 | "Yes, as grass" | painted forest floor with no trees
+Nov 14, 2026 | "should exist somewhere (not everywhere)" | beautiful scenes kept as goals
+
+== open
+Where the stable's buildings and pens belong in the village | Their present place is a default; for the developer and the map's designer

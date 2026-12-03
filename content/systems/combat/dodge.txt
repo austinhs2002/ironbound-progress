@@ -1,0 +1,27 @@
+title: The dodge step
+icon: 💨
+status: ingame
+note: going by the installed code
+order: 60
+updated: 2026-11-03
+authority: spec-mobility > Controls
+authority: gameplay-decisions > Gameplay rules
+
+== summary
+The dodge is a short quick step in the direction you are moving, or straight back if you are standing still. It does not make you immune to anything. You can use it about once a second, with your weapon out or away.
+
+== facts
+about 1.5 m | length of the step
+12 | stamina a dodge costs
+0.18 s | how long a dodge lasts
+once a second | how often you can dodge
+no | moment of invulnerability
+
+== detail
+- A step of about **1.5 m**.
+- **In the installed game** (going by its code): the Z key by default, 12 stamina, 0.18 s, once a second, no moment of invulnerability.
+- **Design defaults filled in by AI:** you dodge from standing on the ground, not while climbing, changing posture or in water. It ends a charge or a guard, and a fresh attack or block you can pay for ends the dodge. It has no effect on other people.
+- The key can be changed. It cannot be put on a modifier key such as Alt.
+
+== words
+Nov 3, 2026 | "take your pick. Maybe a Z" | on which key the dodge should move to

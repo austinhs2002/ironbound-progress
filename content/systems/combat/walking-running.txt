@@ -1,0 +1,43 @@
+title: Walking, running and sprinting
+icon: 🏃
+status: ingame
+note: going by the installed code; some speeds are tuning numbers
+order: 300
+updated: 2026-11-09
+authority: spec-mobility > Locomotion
+authority: gameplay-decisions > Gameplay rules
+authority: stat-formulas
+
+== summary
+You run by default, can switch to a walk or hold a slow walk, and can sprint while your stamina lasts. A nimbler character runs a little faster, and a heavy load slows you. Standing still on a slope, you stay where you are.
+
+== facts
+5 m/s | the usual run
+about 7 m/s | sprint
+3 m/s | walk
+1.8 m/s | slow walk
+0.88 to 1.06 | limits on run speed, as a share of 5 m/s
+
+== detail
+**In the installed game** (going by its code):
+
+| Pace | Speed |
+|---|---:|
+| Run (the usual pace) | 5 m/s |
+| Sprint | about 7 m/s |
+| Walk (Caps Lock switches it) | 3 m/s |
+
+- The slow walk is held on the Alt key.
+- **Run speed** is `5 × (1 + 0.125% × (DEX − 100))`, kept between 0.88 and 1.06 of 5 m/s; sprint is 1.4 times it.
+- You can stand still on a slope without sliding.
+- How a load slows you is in [[inventory/carry]].
+- Riding speeds are in [[creatures/riding]].
+
+**Design speeds not covered by the installed-game check:** slow walk 1.8 m/s.
+
+On the move, the keys can be rebound. Leaning left and right is put off for now: it may not be worth the crowded keys.
+
+== words
+Nov 9, 2026 | "keep alt" | on the slow walk staying on Alt
+Nov 10, 2026 | "Fix it" | on a still body creeping down a slope
+Nov 7, 2026 | "I approve of the speed at 0.125%. that is the decision."

@@ -1,0 +1,27 @@
+title: The world's edges and distant views
+icon: 🌅
+status: decided
+note: build state not checked
+order: 280
+updated: 2026-11-11
+authority: world-look > World look: general
+authority: dommer-decisions > Peninsula
+
+== summary
+Where the walkable world currently ends, you simply meet a plain invisible wall, with nothing drawn to explain it. When new land is added beyond it, the wall goes. And anything you can see from afar, such as a building from a high place, must not vanish.
+
+== facts
+plain wall | all that stops you at the world's end
+never | a far structure going missing
+
+== detail
+- Where the world ends there is a plain invisible wall. No jams of logs or thickets are drawn to explain it, and no extra work goes into how it looks.
+- The wall is removed when a new place is built beyond it, so it never stays inside the world.
+- Far structures never go missing; a plain low-detail version is enough. The example given: from a high peak in Mortal Online 2, players' keeps cannot be seen and only the flat ground under them shows.
+
+The Taranian eastern border is on [[world/elven-shore]].
+
+== words
+Nov 8, 2026 | "I don't think we need extra effort placed into the visuals of what stops us from going over the side. Don't do that. This is fine the way it's been so far." | the look of world edges
+Nov 11, 2026 | "Yeah take them out, we don't need something "immersive" that "stops them", just a wall they can't go through that isn't left there when we make new palces" | log jams at the world's edge
+Nov 8, 2026 | "Let's make sure we don't run into that." | distant buildings disappearing

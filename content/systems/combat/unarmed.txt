@@ -1,0 +1,30 @@
+title: Fighting with bare hands
+icon: 👊
+status: decided
+note: not in the game yet
+order: 110
+updated: 2026-11-16
+authority: stat-formulas > Smaller rules
+authority: stat-formulas > Melee combat
+authority: armour-decisions > Armour, weapons and items
+
+== summary
+Bare-handed fighting does blunt damage that grows directly with your Strength. A strong fighter's bare fists can match a crude bone or stone weapon. Fists are also what a tavern brawl is fought with.
+
+== facts
+36 | bare fists at Strength 100 and 180 cm
+no | usual Strength bonus on top
+knock out | what fists do in a town, never kill
+×1.1 | suggested for cloth hand wraps, not confirmed
+
+== detail
+- **Damage** (agreed Nov 7): `(8 + 0.26 × (STR + ½h)) × tool`, all blunt. Bare fists at Strength 100 and 180 cm do 36, about a bone sword's worth. The usual Strength bonus is not added on top.
+- **Hand tools** can raise it toward steel. The old list ran up to a steel cestus (×1.4, reaching 50, about a steel shortsword); the cestus and knuckle tools were dropped on Nov 9.
+- **Fists in a town** knock out and cannot kill. **In the wild** they can (decided Nov 16). See [[combat/brawls]].
+- **A suggested default, not confirmed:** keep cloth hand wraps as the one tool, at ×1.1.
+
+== words
+Nov 7, 2026 | "The hand 2 hand damage can be an exception, where strength directly affects it, and can be made comparable to random bone and crude stone weapons people get"
+
+== open
+Which hand tools exist now that the cestus and knuckles are gone. | Bare fists plus cloth hand wraps (suggested, not confirmed). Getting near steel would need another tool and a deliberate choice.

@@ -1,0 +1,68 @@
+title: Taranis, the capital
+icon: 👑
+status: decided
+note: not in the game yet; for now only one small walled quarter and the shaped ground of the rest are to be made
+order: 80
+updated: 2026-11-22
+authority: world-plan > 7. Settlements
+authority: dommer-decisions > Map plan revision 6
+authority: dommer-decisions > The map critique's quick points
+
+== summary
+Taranis is a great walled seaport city in three parts across its river: a high town of the powerful and rich, a town of ordinary people on the other bank, and a poor lower town on a low island, with a keep alone on a rock between them. Its grandeur comes from landmarks and the skyline seen across the water more than from the number of buildings. For now only one corner by the harbour is to be made in full, with the ground of everything else shaped and left bare.
+
+== facts
+about 1,270 | buildings planned in the whole city
+40 ha | the Oberstadt, the high town
+28 ha | the Neustadt
+17 ha | the Unterstadt, the lower town
+about 40 | buildings in the one corner made for now
+
+== detail
+**The site.** The river runs through in a cut about 40 m deep, down a run of rapids called the Steps into a harbour pool at sea level, then divides round a low island, the Werder.
+
+| Part | Size | Where | Who lives there | Its wall |
+|---|---|---|---|---|
+| **The Oberstadt**, the high town | 40 ha | the west terrace, 40 m above the pool | great merchants, the religious and political centres | stone wall 9 to 10 m, a tower every 70 m or so, a dry ditch on the land side |
+| **The Neustadt** | 28 ha | the east bank | craftsmen, shopkeepers, carters, the guard | a plainer stone wall of 6 to 7 m, fewer towers |
+| **The Unterstadt**, the lower town | 17 ha | the Werder | plainly the poor: dockers, fishers, reed-cutters, rope-makers | water on every side, an earth bank and a 4 m palisade, one gate |
+
+**The Isle** is a rock in the river, about 260 by 90 m, carrying **the Keep**, a palace-fortress with its own wall and no houses: the citadel.
+
+**Three bridges.** The **Dombrucke** joins the high town and the Neustadt, in two spans with a gatehouse at each bank. The **Muhlensteg** is a footbridge over the top of the Steps between the two banks' mills. The **Werderbrucke** is a long timber bridge on piles from the high town to the lower town; nothing bridges the ship channel, so the lower town is reached from the high town's side only. Chains close the river at the Steps and below the harbour. Great gates stand where the three roads arrive.
+
+**The high town** (about 420 buildings) holds the council quarter, where the Dominion's council sits in the **Ratshalle**; the temple close, with **the Dom**, a great twin-towered temple and the tallest thing in Tarania after the mountain, two lesser shrines and a College (scenery for now); a processional way with seven shrines and a great stair from the quays; the Great Market with its arcaded hall, guildhalls, exchange and mint; the merchants' houses; the harbour with stone quays, a treadwheel crane, tall warehouses and ships moored as scenery; and the arsenal. The oldest harbour quarter keeps the name **Old Dom**.
+
+**The Neustadt** (about 520) has craft streets, an everyday market with a public well, the guard's barracks, a timber fish wharf and carters' yards with plain inns.
+
+**The lower town** (about 330) has lanes of low timber houses on piles and earth mounds joined by plank walks, a 250 m ropewalk, tar yards and sail lofts, and a long roofed stall market with taverns and a small timber shrine.
+
+**Outside the walls:** a carters' suburb, tanners and dyers, market gardens and windmills, the burial ground and the mills on the Steps.
+
+**Buildings:** about 1,270, drawn as joined rows; the figure stands until it has been measured how many the game can carry. **First to open** are the places a player comes for: the Ratshalle, the Great Market hall, a guildhall, one inn in each part, the market's well house, the ropewalk and a gatehouse.
+
+**What is to be made now.** One proving corner, about 4 ha with about 40 buildings: the south corner of the high town, from its gate down the terrace face to the stone quay, with a stretch of wall and a tower, a gatehouse you can go up into, two stepped streets, the quay with its crane and one moored ship, the arsenal and chain tower, and one shrine niche with an empty plinth. Everywhere else only the ground is shaped, the roads run through, and the South Road crosses on a plain timber bridge until the Dombrucke is made.
+
+**How you first see it:** by ship, past the lower town's piles and smoke, the chain towers and the arsenal, up to the high town with the temple's towers and the Keep on its rock; from the west, the great wall and gate with the temple's towers above; from the south, the Neustadt's wall, the river cut and the high town across it.
+
+**Layers of history.** A few single spired buildings in the high town and on the Keep's rock read as older than, and different from, what stands around them: remains of the Keldren occupation. See [[world/elven-shore]].
+
+Taranis is never a place you can pick to start. Like every capital, it has rare resources nearby.
+
+== words
+Nov 19, 2026 | "I misused village. I don't want Dom to be small." | its size (said before the renames)
+Nov 19, 2026 | "is that area able to be reconceptualized so that we can provide grandeur to dom in a way that isn't a huge runtime load, giving us more liberty for depth?" | the first design, one walled city (said before the renames)
+Nov 19, 2026 | "I'm thinking hedging close to 30 to 45 in the main section, with the most high class, successful merchant, religious, and political centers, then one area roughly 25 to 30 that is more standard people, and then another which is clearly the lower class." | the three parts, read as hectares
+Nov 20, 2026 | "dom will be sparse, and one section which best proves the most complex concepts, so little work is made, the rest of dom is set aside as literally just the expected terrain below the city alone" | what is made for now (said before the renames)
+Nov 20, 2026 | "Plain bridge" | the river crossing until the great bridge is made
+Nov 20, 2026 | "keep it all. It may be ambiguous. The lore states Keldren and Nubian alliance dominated the world. These can stay and be pointed at relating to occupation by Keldren (elves)" | the spired buildings
+
+== open
+What form the great temple's towers take | Spired candidates are kept; the final pick waits on the developer
+Whether and when the city was held by the Keldren | The written lore does not say; left open on purpose
+How many buildings the city finally has | About 1,270 until it is measured
+Street-by-street layouts for the capital and the three towns | Waits on their sizes and the game's building limits
+
+== history
+- Nov 10: the capital was planned as a terrace town of about 80 buildings. Replaced on Nov 19 by the city in three parts.
+- An earlier design had the Dom as the council hall with no religious marks. Replaced on Nov 19: the Dom is the great temple, and the council sits in the Ratshalle.

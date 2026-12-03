@@ -1,0 +1,25 @@
+title: Campfires
+icon: 🔥
+status: decided
+note: partly in the game: you can cook at your own campfire
+order: 80
+updated: 2026-11-12
+authority: food > Settled (continued)
+authority: food-decisions > Food and drink
+
+== summary
+Anyone with flint and wood can light a campfire anywhere in a few seconds and cook simple food on it. Bread, pies and layered stews need an oven or a kitchen in a town, tavern or house. The fire burns out after a while, and its light and smoke can be seen from far away, which matters at night.
+
+== facts
+some minutes | before the fire burns out
+no | bread, pies or layered stews on a campfire
+
+== detail
+- **On a campfire:** roasting, boiling and smoking simple food.
+- **In an oven or kitchen only:** baked bread, pies and layered stews.
+- The fire burns out after some minutes.
+- Its light and smoke are visible from afar.
+
+**In the installed game** (going by its code): you light your own campfire with flint and firewood and cook on it. Burning out, and being seen from far off, were not checked.
+== words
+Nov 12, 2026 | "Build a campfire anywhere (Recommended)"

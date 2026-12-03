@@ -1,0 +1,47 @@
+title: Characters you can talk to
+icon: 💬
+status: proposed
+note: research and a proposal; on hold by decision, and not in the game
+order: 20
+updated: 2026-11-10
+authority: npc-report > 5. Recommendation
+authority: npc-report > 4. Risks to weigh
+authority: ui-decisions > Play-tests, UI and bundles
+
+== summary
+In this proposal you could type to a character and get a short reply in their own words a few seconds later. The reply would only ever be talk, and nothing a character says could by itself hand you items, gold or a quest. If a reply were too slow or unavailable, the character would say a written line instead. The idea is on hold.
+
+== facts
+proposed | not decided yet
+30 words | the most a reply would run, about
+120 | characters in a line you type
+7 days | flagged lines kept, if kept at all
+nothing | of what you type is saved by default
+
+== detail
+**What a player would notice** (proposed):
+
+- A "..." while the character thinks, then one short reply, about 30 words at most, in character.
+- Sometimes a written line. Every character has written lines, which are the base; generated replies sit on top of them.
+- A character knows only what the game chooses to tell it.
+- At most, a reply may point to one of a short fixed list of actions, such as offering a quest, and the game's own rules decide whether that is allowed, as for a button press. Nothing you type can trade, give items or finish quests.
+- When many players talk at once, replies wait or fall back to written lines.
+
+**Typing and care** (proposed):
+
+- You type only through a "talk" prompt you choose to open, in short lines of up to 120 characters, with a limit on how often.
+- Every reply is checked before it is shown, and a flagged one is replaced by a written line. Players can report or mute.
+- What players type is not saved by default and goes to no outside service. If it ever had to be kept for moderation, only flagged lines, for 7 days.
+- If this ships, the store page has to say that text is generated while you play and describe the safeguards.
+- A simpler fallback is written lines picked by the words you use, with no generated text. A stricter way is choosing from a menu, with only the wording generated.
+
+**Speaking faces** (Nov 5): a small jaw movement was left out for now. If wanted, it comes when talking characters are built.
+
+== words
+Nov 10, 2026 | "So we can hold this plan off until we get those." | on talking characters and voice chat
+
+== open
+Whether to do it at all, and when. | Yes, after the survival and gameplay work, and only as a trial first.
+Typing freely, or choosing from a menu. | Typing, only through a prompt you choose to open.
+What a character may do. | Speak only, or at most pick from a fixed list that the game checks.
+What is kept of what players type. | Nothing by default.

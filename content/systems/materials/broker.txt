@@ -1,0 +1,46 @@
+title: Selling through a broker
+icon: 🏪
+status: decided
+note: partly in the game: a broker with a 10% fee and 7-day listings; free cheap listings are not in
+order: 110
+also-in: inventory
+updated: 2026-11-23
+authority: gameplay-decisions > Gameplay rules
+authority: gameplay-decisions > 2026-11-23: mechanics review answers
+
+== summary
+A broker lists your goods for other players to buy at a price you set. A listing asking less than one gold is free, for up to seven at a time at each broker. Anything dearer, or past those seven, costs a tenth of its price when you list it, and that fee is lost if it does not sell.
+
+== facts
+7 days | how long a listing runs
+10% | listing fee, lost if the item does not sell
+under 1 gold | listings that are free
+7 | free listings at a time at each broker
+
+== detail
+**The base rule** (decided Nov 10): a listing fee of 10%, rounded, paid up front and lost if the item does not sell. Listings run 7 real days. The stable broker for animals was the first trial of this broker; see [[creatures/keeping-mounts]].
+
+**Free cheap listings** (decided Nov 23, narrowing the base rule):
+
+- A listing asking **under 1 gold** is free to list, for up to **7 listings at a time at each broker**. Under the newer coins, 1 gold is 100 copper; see [[inventory/money]].
+- The seven are listings, and a bundle counts as one: you can put up seven single items for free and sell the rest as a bundle.
+- Above that price, or past the seven, the 10% rule applies unchanged.
+- **Recent prices:** when you list something, the broker shows what that kind of item recently sold for.
+
+**Parked** (Nov 23): a board of wanted goods, paid carriage jobs, and food sold by the bowl.
+
+**Goods stay put** (a working default): broker sales stay in the settlement where the goods are, and goods are not moved there by magic.
+
+**In the installed game** (going by its code): the River Yard broker takes listings for a 10% fee, for 7 days. Vendors also buy and sell. Coin comes in by selling Granite to the donkey seller (1 silver each), trophies to the provisioner (5 silver), meat to the farmers and the tavern, and discovery notes (3 silver each). The free cheap listings are not in, and showing recent prices was not checked.
+
+Selling your own food has its own page: [[food/tavern-menu]].
+
+== words
+Nov 10, 2026 | "penalize bad sale practices so we don't have people offloading their inventory into brokers. So pay to list. Lose the listing fee if it doesn't sell?" | on when the fee is paid
+Nov 23, 2026 | "I think we should structure the listing fee around being free in ranges of value which we consider acceptable coin flow" | on the listing fee
+Nov 23, 2026 | "the quickest and most effective fix is that the free listing only applies up to a certain amount of items (per broker). Say 7."
+Nov 23, 2026 | "if all they want to sell is bales of hay, they can sell 7 individually up for free, and then just put the bundle of rest of hay up as a bundle. We'll allow it."
+Nov 23, 2026 | "we can make it simple and say under 1 gold." | on which listings are free
+
+== history
+- Nov 10 to Nov 23: every listing paid the full 10%. Since Nov 23 the cheapest listings are free, within the limit of seven.

@@ -1,0 +1,33 @@
+title: Day, night and weather
+icon: 🌦️
+status: decided
+note: partly in the game: day and night on a shorter day; there is no changing weather
+order: 170
+updated: 2026-11-12
+authority: food-decisions > Food and drink
+authority: none | no design file describes the weather itself
+
+== summary
+An in-game day passes in a few real hours, so that you see an evening whenever you play for a while, while travel and timers stay on real time. In the installed game the sun moves on a day of three and a half real hours. There is no rain, snow or changing fog yet.
+
+== facts
+3.5 hours | one in-game day in the installed game
+3 to 4 hours | the design's example for a day
+no | rain, snow or changing fog yet
+
+== detail
+**In the installed game, going by its code:** one in-game day lasts 3.5 real hours. Only the sun, the sky and things said in game hours, such as the tavern's evening, follow this clock. Weather that changes (rain, snow, fog) is not built; the only sounds of place are wind on open ground and in trees, birds and the river.
+
+**The design:** the chosen idea is a day of a few real hours, with 3 to 4 hours as the example; the exact length has not been chosen. The 3.5 hours in the game is a default inside that example.
+
+Cold and heat waves are on [[world/cold-and-heat]].
+
+== words
+Nov 12, 2026 | "Shorter in-game day (Recommended)" | picked from a card
+
+== open
+The exact length of a day | 3.5 real hours for now
+How weather works | Not designed
+
+== history
+- Oct 30: there was to be no compressed clock. Replaced on Nov 12 by the shorter day; travel and timers stay on real time.

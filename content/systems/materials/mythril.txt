@@ -1,0 +1,38 @@
+title: Where mythril comes from
+icon: ✨
+status: idea
+note: mythril is a named top material; where its ore is found is not decided
+order: 78
+updated: 2026-11-16
+authority: materials > P7. What the first proposal left out
+authority: materials > P6. Bold ideas
+
+== summary
+Mythril is the one metal that is not real, and where players will find it is not decided yet. It is meant to be the top armour metal.
+
+== facts
+idea | only a thought so far
+3 | options for where the ore is found
+10% | more from every extractor share in the Mythril dragon's land
+10% | better chance of jade in that land
+
+== detail
+Mythril is one of the settled gear materials. Its source also touches magic, where fine mythril mail has been proposed as the caster's metal, and the dragons: one divine dragon is named Mythril, and its shed scales cannot be smelted. Another, Platinum, is a dragon only; nothing makes platinum a metal here.
+
+**Options (all proposals):**
+
+| Option | What it means |
+|---|---|
+| a | Mythril ore only at a few rare contested sites, placed anywhere, with no link to the dragon |
+| b (the current default) | The same rare contested sites, in the cave country of the Verathi uplands, where the Mythril dragon lairs |
+| c | A very small share of an ordinary rock |
+
+Option b uses two things already decided and adds no new place. While the Mythril dragon lives, its land has the chosen blessing of richer ore and gem seams, with no effect on magic or combat. Killing the dragon would then make mythril scarcer for everyone.
+
+**How big "richer veins" is (proposed):** 10% more from every extractor share and a 10% better chance of jade, for rock mined in the Verathi uplands while the Mythril dragon lives. That is small enough to be hardly noticed until it is gone, and large enough that a miner who knows would choose to work there.
+
+**Not in the game yet.** The blessings are in [[creatures/dragon-rewards]], and mythril's form as armour is in [[armour/materials-forms]].
+
+== open
+Where does mythril ore come from? | Rare contested sites in the Verathi uplands' cave country.
+How large is the Mythril dragon's blessing on mining? | 10% more finds and a 10% better jade chance.

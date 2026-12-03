@@ -1,0 +1,23 @@
+title: Trading with another player
+icon: 🤝
+status: decided
+note: partly in the game: two players can swap Granite; other goods cannot be offered yet
+order: 100
+also-in: inventory
+updated: 2026-11-03
+authority: gameplay-decisions > Gameplay rules
+
+== summary
+To trade, you look at another player and press the use key, and the two of you swap goods face to face. You choose who to trade with by looking at them, never by locking onto a target.
+
+== facts
+no | tab targeting: you choose by looking
+Granite | the only thing you can offer so far
+
+== detail
+**Decided** (Nov 3): trade between players is part of the game. There is never a tab-target system: you choose a player by looking at them and pressing the use key.
+
+**In the installed game** (going by its code): you look at a player, press Use, each make an offer, and both confirm. Any change to an offer clears both confirmations. What you offer stays in your pack until both have confirmed. The offer can only be Granite so far.
+
+== words
+Nov 3, 2026 | "sure, as long as you don't mean any tab target system by 'targets'"

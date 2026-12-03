@@ -1,0 +1,26 @@
+title: Fighting other players today
+icon: 🤺
+status: ingame
+note: no PvP rules yet, by decision
+order: 150
+updated: 2026-11-03
+authority: gameplay-decisions > Gameplay rules
+
+== summary
+In today's game any player can strike any other, anywhere, and there are no rules about it yet. You never pick a target to lock on to: you see the health of whoever you are looking at, and nothing else about them.
+
+== facts
+no | target lock, target key or tab-targeting
+no | PvP rules yet
+health | what you see of someone you look at
+
+== detail
+- **In the installed game** (going by its code): any player can hit any other, in any place. There are no PvP rules and no death costs yet.
+- **No target system.** There is no chosen target, no target key and no tab-targeting. To do something with another player, such as trade, you look at them and press the interact key.
+- **What you can see of another:** their health, and perhaps their name, shown only while you are looking at them. Never their stamina, charge, attributes or other private state.
+- The laws meant to govern this are not in the game: see [[combat/crime-and-flags]].
+
+== words
+Oct 29, 2026 | "We're naked with the sword we can pull out." | on having no PvP rules and no death costs yet
+Nov 3, 2026 | "it should be visible when the currently operating reticle is focused on a target" | on when the other person's health bar shows
+Nov 3, 2026 | "sure, as long as you don't mean any tab target system by 'targets'"

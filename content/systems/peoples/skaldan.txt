@@ -1,0 +1,26 @@
+title: Skaldan
+icon: ❄️
+status: decided
+note: partly in the game: can be created; their land is not built
+order: 30
+updated: 2026-11-22
+authority: spec-peoples
+authority: dommer-decisions > 2026-11-22: the other peoples' names
+
+== summary
+The Skaldan are a hardy northern human people whose capital is Hemland, in a cold and cold-wet country of fjords. In build they are closest to the Taranians, and they can be taller than any other human people. You can play one today, though their land is not built yet.
+
+== facts
+Hemland | the capital, in a cold country of fjords
+Skaldan Empire | their state (a working name)
+178 to 214 cm | height range, the tallest of the human peoples
+2 | other towns: Kaldung and Fjordsted
+Taranians | closest in build, and allies when the old order broke
+
+== detail
+- **Capital:** Hemland. **Other towns:** Kaldung and Fjordsted.
+- **State:** the Skaldan Empire. This is a working name.
+- **Terrain:** cold and cold-wet, with fjords.
+- **Body:** physically closest to the Taranians. Their height range is 178 to 214 cm at the reference age.
+- **Neighbours and history:** their nearest human neighbours are the Taranians. When the old order broke, the two allied, and their campaign returned the Wuri to their own rule.
+- **In the installed game** (going by its code): Skaldan can be created. Their homeland is not in the game.

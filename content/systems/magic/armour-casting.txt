@@ -1,0 +1,25 @@
+title: Casting in armour
+icon: 🛡️
+status: decided
+note: mythril is an open question
+order: 70
+updated: 2026-11-10
+also-in: armour
+authority: magic-outline > 7. Armour and casting
+
+== summary
+Spells are cast with gestures, and metal gets in the way. Heavier, stiffer armour makes a cast take longer, and plate makes the strongest spells impractical. In practice a mage will not want to wear it.
+
+== facts
+plate | makes the higher circles impractical
+none | casting penalty from fine mythril mail
+
+== detail
+- **The developer's own choice:** if spells have a gesture component, metal armour interferes with casting, and in practice a mage will never want to wear it anyway.
+- *Filled in and accepted with the outline:* gestures are already the wind-up's tell, so this is in: heavier and stiffer armour lengthens the wind-up, and plate makes the higher circles impractical.
+- As the formula stands, mythril counts as metal like any other and lengthens the wind-up by half.
+
+See [[armour/materials-forms]] for mythril's preferred form, fine mail.
+
+== open
+Does mythril hinder casting like other metal? It also concerns the armour design. | Fine mythril mail does not hinder casting at all; mythril plate still does, like any plate. That gives the rare metal a use for mages without letting a caster stand in full plate.

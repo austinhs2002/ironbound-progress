@@ -1,0 +1,55 @@
+title: What attributes give a spellcaster
+icon: 🔮
+status: decided
+note: not in the game; set aside until spells arrive, and partly revisited by a newer proposal
+order: 110
+also-in: magic
+updated: 2026-11-08
+authority: stat-formulas > Parked, as documented
+authority: spec-attributes > Shared mental-attribute effects
+authority: spec-attributes > Mana capacity and regeneration
+authority: spec-attributes > Psyche and spell duration
+authority: spec-attributes > Spell base damage and school calibration
+
+== summary
+Intelligence, Wisdom and Psyche decide how much magic you hold, how fast you cast, how hard your spells hit, how well you resist others' and how long some effects last. Wisdom gives the biggest store of mana and shares in both attack and defence. None of this is in the game yet.
+
+== facts
+0.85 | cast time at Intelligence 115
+18% | more mana per Wisdom point than Intelligence or Psyche
+1% | of greatest mana back each second at rest
+118% | the longest a harmful effect can last, of its base time
+
+== detail
+**Agreed Nov 7 to be put in roughly as written when spells arrive:**
+
+| What | Formula |
+|---|---|
+| Mana | 20 + 0.30 × (INT + PSY + 1.18 × WIS) |
+| Mana coming back | 1% of greatest mana a second at rest; other conditions to be set with spells |
+| Cast time | 1 − 0.15 × ((INT − 10) ÷ 105, held between 0 and 1): 0.85 at Intelligence 115 |
+| Spell damage | 0.5 + 0.005 × offence, offence = (2 × INT + WIS) ÷ 3 |
+| Spell damage taken | × (1 − 0.20 × ((resistance − 10) ÷ 110, held between 0 and 1)), resistance = (2 × PSY + WIS) ÷ 3 |
+| A harmful effect's length on a foe | × (1 + 0.18 × ((your Psyche − theirs) ÷ 60, held between 0 and 1)) |
+| A helpful effect's length on you or an ally | × (1 + 0.18 × ((your Psyche − 10) ÷ 110, held between 0 and 1)) |
+
+The skill bonus from attributes is in [[stats/attributes]]. The newer spell numbers, still a proposal, are in [[stats/spell-numbers]].
+
+**What the specification holds as decided:**
+
+- Wisdom takes over part of Intelligence's say in damage and Psyche's say in resistance. Three mental attributes together must not make a bigger gap between weak and strong than two would, compared with a chosen benchmark. Wisdom is not a further gate to ordinary spellcasting.
+- Wisdom adds 18% more mana for each point than Intelligence or Psyche. This is on Wisdom's own share, not on the whole bar.
+- Mana comes back in proportion to your greatest mana. There is no second Wisdom bonus to it.
+- Intelligence casts faster and so spends mana faster; Wisdom gives a bigger reserve that also refills faster.
+- A harmful effect on a foe lasts from 100% to 118% of its base time, longer only if your Psyche is higher. Wisdom plays no part, and no second bonus is added. How the rise is shaped, and what gap reaches 118%, are not settled. Helpful effects use your own Psyche toward 118%. Whether flying missiles, ground effects and summons count is decided spell by spell.
+- The first school of magic, Conjuration, starts at about two thirds of the base spell damage of the game it is measured against, and later schools are balanced against it. At 0.85 cast time a caster gets about 17.65% more casts a second; at two thirds damage that is about 78% of the benchmark's damage over time, if casting time is the only limit. Matching it is something to test, not a result.
+- Testing should compare low, middle and high offence against low, middle and high resistance (such as 30 against 30, 50 against 50 and 130 against 130, and crossed), including one large direct spell.
+
+== words
+Nov 7, 2026 | "parked for now, agreed. and we implement them as we roughly see documented." | on the magic and armour formulas set aside until they are needed
+
+== open
+The damage and resistance curves, the mana refill rate, spell costs and burst against lasting output. | To be tuned when spells are built.
+
+== history
+- **Nov 8, dropped:** a chance, from Dexterity, for an unblocked hit to find a gap in armour and meet only half its resistance. It was part of the set agreed Nov 7.

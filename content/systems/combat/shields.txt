@@ -1,0 +1,28 @@
+title: Shields
+icon: 🛡️
+status: decided
+note: not in the game yet; how blocking with a shield works is not designed
+order: 130
+updated: 2026-11-09
+authority: armour-decisions > Armour, weapons and items
+authority: weapons-report > 4. How it would work
+
+== summary
+Shields are first in line, with polearms, among the new weapons. For most of history a shield went with a spear and was something nearly every common soldier had. How a shield changes blocking in the game is not designed yet.
+
+== facts
+first | shields and polearms are the first new families
+not designed | how a shield changes blocking
+
+== detail
+- **Decided (Nov 9):** shields and polearms are the first new families.
+- **Kinds the history research names:** round, kite and heater shields, and the small buckler that townsfolk carried with a sword.
+- **What would change in a fight** (the research's reading): blocking with an object brings in how much it covers, its own durability and damage that gets through. Today's parry depends only on timing, direction and stamina.
+- **Materials** would follow the armour materials: wooden boards, a leather face, an iron boss and rim.
+- A shield goes in the off hand, and needs its own guard poses.
+
+== words
+Nov 9, 2026 | "I like the new families"
+
+== open
+Coverage, wear and chip damage for a shield. | Not designed.

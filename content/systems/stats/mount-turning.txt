@@ -1,0 +1,56 @@
+title: How sharply a mount turns
+icon: 🐎
+status: decided
+note: not in the game yet; the numbers are to be adjusted after riding
+order: 100
+also-in: creatures
+updated: 2026-11-24
+authority: stat-formulas > Mount turning
+authority: creatures-decisions > Creatures and animals
+
+== summary
+A horse cannot spin on the spot: the faster it goes, the wider it turns. A rider with high Dexterity turns it more sharply, while a heavy load or a hungry horse makes it turn wider. It is the rider's Dexterity that counts, never anything of the horse's.
+
+== facts
+150° | a second, base turn standing or at a walk
+0.65 g | the grip limit on turns at speed
+180° | the most a mount can turn a second
+80 kg | load you can carry before turning suffers
+
+== detail
+- **Base turn:** 150° a second standing or at a walk. At speed it is held to what a real horse's grip allows (0.65 g): the lower of 150° a second and grip ÷ speed.
+- **Rider's Dexterity:** from ×0.8 at 50 or below to ×1.1 at 125 or above, changing smoothly by 0.4% a point from 100.
+- **Load:** the rider's body and everything they carry, armour and weapons included, plus the saddle bags, against a comfortable 100 kg. Nothing is lost up to 80 kg, falling to ×0.6 at 130 kg. While riding, this takes the place of your own carried-weight turn limit. Until the body model gives a rider's weight, it counts as 75 kg.
+- **Hunger:** a horse unfed for 6 hours loses another tenth.
+- These add into one factor, never multiply each other, and stay between ×0.6 and ×1.1. The turn is never above 180° a second or below 10.
+- During a swing, the combat turn limit still applies if it is lower.
+- **Other mounts** are to get their own figures for each kind. Until then the donkey uses the horse's, with 50 kg as its comfortable load, and other kinds use the horse's.
+
+| Case | Degrees a second |
+|---|---:|
+| Standing, light rider | 144.0 |
+| Walking at 1.6 m/s, light | 144.0 |
+| Travelling at 10 m/s, light | 35.0 |
+| Sprinting at 16 m/s, light | 21.9 |
+| Travelling, Dexterity 125 | 38.7 |
+| Travelling, Dexterity 40 | 27.7 |
+| Travelling, steel knight of 150 kg | 21.9 |
+| Worst: sprint, Dexterity 40, 150 kg, hungry horse | 13.7 |
+| Best: standing, Dexterity 141, 60 kg | 165.0 |
+| Travelling, light, swing limit of 120 | 35.0 |
+| Standing, light, swing limit of 45 | 45.0 |
+
+"Light" means 85 kg all in, Dexterity 100, with a fed horse.
+
+**How it should feel:** a quarter turn takes about 0.6 seconds standing, about 2.6 seconds at travel on a 16 m curve, and about 4 seconds at a sprint on a 42 m curve. A steel knight turns about 40% wider than a light rider. Slowing down before a turn tightens it. The sprint speed in these cases is the earlier planning figure; the newer speeds are in [[creatures/riding]].
+
+The developer chose whose Dexterity counts, the real grip and which weight counts, then left the rest of the figures to be worked out, to be pulled back after riding if needed.
+
+**In the installed game** (going by its code): a horse turns at 0.85 of the rider's own turn rate, and no attribute changes it.
+
+== words
+Nov 23, 2026 | "Horse's should have turn rate, affected by Dexterity."
+Nov 23, 2026 | "The rider's (Recommended)" | asked whose Dexterity counts
+Nov 23, 2026 | "Real grip, 0.65 g (Recommended)" | asked how sharp a turn is at speed
+Nov 23, 2026 | "Everything on the horse (Recommended)" | asked what weight counts
+Nov 24, 2026 | "Animals will never have attributes in the way players do."

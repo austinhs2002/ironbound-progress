@@ -1,0 +1,29 @@
+title: Each land its own dishes
+icon: 🥘
+status: decided
+note: partly in the game: recipe books for three lands
+order: 90
+updated: 2026-11-12
+authority: food > Settled (continued)
+authority: food-decisions > Food and drink
+
+== summary
+Every people and land cooks from its own crops and animals, and you find or buy its recipe books where that food comes from. Travel and trade carry dishes and ingredients home. One warm land of grain and cheese makes a flatbread topped with cheese.
+
+== facts
+6 to 12 silver | what a recipe book costs
+not named | the land the cheese flatbread belongs to
+
+== detail
+- **Examples:** mutton and fermented milk on the Yurtan steppe, rice and fish on Gohyang's coast, dark bread and ale in Tarania.
+- **Recipe books** are found or bought where the food comes from.
+- **The cheese flatbread** is a pizza in all but name, and is not called pizza. It belongs to one warm land of grain and cheese; which land that is has not been named.
+- **Peoples differ in what they cook and brew,** not in special food rules.
+
+**In the installed game** (going by its code): recipe books sorted by land are sold, among them a Taranian kitchen book, a Yurtan one and one for the flatbread, for 6 to 12 silver.
+
+== words
+Nov 12, 2026 | "Each land its own dishes (Recommended)"
+
+== open
+Which land is home to the flatbread? | Not yet named.

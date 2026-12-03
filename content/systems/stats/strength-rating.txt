@@ -1,0 +1,37 @@
+title: Being strong enough for a weapon
+icon: 🏋️
+status: decided
+note: partly in the game: it works, but players can only hold a longsword
+order: 60
+also-in: combat
+updated: 2026-11-07
+authority: stat-formulas > Smaller rules
+authority: stat-formulas > Melee combat
+
+== summary
+Every weapon asks for a certain Strength, and if you have it you swing at the normal stamina cost. Fall even one point short and everything you do with that weapon costs twice the stamina, rising to five times. You are never locked out, but far short of it the weapon is hardly usable.
+
+== facts
+x2 | stamina cost when one point short
+x5 | the most, ten or more points short
+10 | stamina for a standard steel longsword attack
+about 63 | Strength the installed longsword asks for
+
+== detail
+- **Normal cost** of an attack: `4 + 2.4 × swing weight` stamina. A standard steel longsword costs 10.
+- **Short of the rating:** every stamina cost of that weapon (holding it up to guard, charging, swinging, feinting) is multiplied by `2 + (points short − 1) ÷ 3`.
+
+| Points short | Stamina cost |
+|---|---:|
+| 1 | ×2 |
+| 4 | ×3 |
+| 7 | ×4 |
+| 10 or more | ×5, and no higher |
+
+- Swing weight, the rating and swing speed all come from the weapon's mass; see [[combat/crafted-weapons]].
+- For a bow, the draw strength is the rating.
+- **In the installed game** (going by its code): this rule is live. The steel longsword that players carry asks for about 63 Strength.
+
+== words
+Nov 7, 2026 | "start the penalty high. directly at x2 1 strength under, up to x5. This makes the weapons unusable at those ratings, and is what we want"
+Nov 7, 2026 | "every stamina cost. They have to hold it up to charg swing feint stuff"

@@ -1,0 +1,62 @@
+title: Slots, and how much room things take
+icon: 🔲
+status: decided
+note: partly in the game: rocks, coins and the four bare slots, and the size tiers, four of which the design still calls proposed
+order: 20
+updated: 2026-11-30
+authority: stat-formulas > Inventory, packs and carried volume
+authority: armour-decisions
+authority: stat-formulas > Rough density tiers
+
+== summary
+One slot is the room a one-kilogram, fist-sized rock takes up, and everything else is measured against it. One rock fills one slot, and nothing stacks to a hundred. Bigger and less dense things take more: a kilogram of meat or hide is two slots, because flesh is about half as dense as stone, while a hundred coins share one. Long things like spears are carried in the hand or on the back. With no pack at all, a character has four slots. Every new item gets this rough check before it goes into the game.
+
+== facts
+4 | slots with no pack
+1 kg | a rock, which fills one slot
+2 | slots per kg of meat or hide
+100 | coins share one slot
+
+== detail
+- **A slot is a volume:** the space of one 1 kg rock, about 0.5 litres with packing gaps. One rock fills one slot; nothing stacks to 100.
+- **Bigger items take more slots by size:** a sword out of its sheath takes 2 to 3. Long items (spears, polearms) go only in hand or on a back strap. Small things (coins, gems, arrows) share a slot up to its volume.
+- **The sheath** holds one weapon and takes no slots.
+- **Weight is separate from slots.** See [[inventory/carry]].
+- **A pack adds its slots to the bare ones** (decided Nov 30). See [[inventory/packs]].
+
+**No pack is 4 slots** (Nov 8), which replaced the 2 of Nov 7. The installed game has 4.
+
+**In the installed game:** one rock per slot and the 4 bare slots. The other lines above, on larger items, the sheath and shared slots for small things, were not checked.
+
+**What it replaces:** the specification's older line that raw resources have unrestricted stack sizes, for anything carried.
+
+**How much room things take**
+
+**The rule:** every item belongs to a tier, and its slots = `ceil(mass in kg × the tier's slots per kg)`, at least 1. The starter rock is the anchor: 1 kg, 1 slot.
+
+| Tier | Slots per kg | Examples | Standing |
+|---|---:|---|---|
+| Stone and ore | 1 | Rock, ore, raw stone | **Decided** |
+| Flesh | 2 | Whole bodies, sections, meat, hides | **Decided** |
+| Coins and gems | 100 coins per slot | Coin; gems share a slot by count | Coin decided; gems proposed the same way |
+| Metal bars | 0.5 (2 kg per slot) | Ingots, bars, scrap metal | Proposed |
+| Liquids | 2 | Water, wine, milk, oil, in their containers | Proposed |
+| Wood | 4 | Logs, planks, charcoal | Proposed |
+| Light goods | 6 | Cloth, wool, feathers, herbs, flowers | Proposed |
+
+- **Crafted things** (weapons, armour pieces, packs, tools) have a slot count set from their shape, but never fewer slots than their tier gives for their mass. A shape can make an item bulkier than its material, never more compact.
+- **The check,** to be written when the inventory is built: the item list is refused if any item has no tier, or has fewer slots than its tier and mass give. It also confirms the starter rock is still 1 kg and 1 slot.
+- Food items follow the flesh tier (the design's line; the installed game puts some food in other tiers).
+
+**In the installed game** (going by its data): a rock takes one slot and 100 coins share one. All four proposed tiers are already used: metals at 0.5 slots per kg; charcoal, timber and planks at 4; drinks and stews at 2; and berries, herbs and bread as light goods at 6. Salt counts as stone.
+
+== words
+Nov 7, 2026 | "1 rock, weighs 1kg and reasonably must have a big pack to hold the rocks… This rock, that weighs 1kg sets a volume… for 1 slot… Sort of like the inventory system of Wardogs."
+Nov 8, 2026 | "we can keep the player as is, but when we get our first backpack asset mechanic, we change to 4 slots bare, and scale up by having packs"
+Nov 12, 2026 | "new items that go into inventories get a rough density check before assigning how many slots they take per 1kg"
+Nov 12, 2026 | "I would say the rock is roughly twice as dense based on my research … I don't want to get mega complex there, but I don't want to also insinuate a rock is the same density as an animal." | on bodies
+Nov 12, 2026 | "As recommended" | to "2 slots per kg, packs unchanged"
+
+== open
+How does a very large item show on screen? "We need to guard against these being too big, for player natural operation" | A body or section shows as one icon with its size written on it ("Stag, 220 slots"), never as a huge block of cells. A pack shows how full it is as a bar. The game refuses to put into a pack anything bigger than its free space, and says so plainly.
+The four proposed tiers: metal bars, liquids, wood and light goods. | As listed in the table.

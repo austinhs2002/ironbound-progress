@@ -1,0 +1,27 @@
+# Copy this file into content/systems/<system>/ under a short lower-case name
+# with hyphens (the name becomes the link). Lines starting with # are notes.
+title: A plain title a friend would understand
+status: idea
+# status is one of: idea, proposed, decided, building, ingame
+# note: a few words that qualify the status (optional)
+order: 500
+# order: lower comes first on the page
+updated: 2026-01-31
+# updated: the date of the newest decision in this concept
+authority: source-id > Start of a heading in that file
+# authority: an id from local/sources.txt. Or:  none | why there is no file
+
+== summary
+The first sentence is all the Overview shows, so it must make sense on its own. Two to four plain sentences for a friend. What a player does or sees. No file names, no dates of meetings, no talk of who wrote what.
+
+== detail
+The dense part: tables, numbers, the exact rules. Markdown.
+
+== words
+Nov 12, 2026 | "The developer's exact words, typos and all." | what they were answering (optional)
+
+== open
+A question still waiting on a decision | The default, if there is one
+
+== history
+- What this replaced, and what was turned down, with dates.

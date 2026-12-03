@@ -1,0 +1,35 @@
+title: How rivers and water look
+icon: 💧
+status: decided
+note: build state not checked beyond there being rivers you can wade and swim
+order: 260
+updated: 2026-11-18
+authority: world-look > River
+authority: world-look > 2026-11-15
+authority: dommer-decisions > Peninsula
+
+== summary
+Rivers are ordinary-sized, with banks that look natural and nothing placed in them just to block your way. The village river is about 20 to 30 m across and deeper than a player is tall, with shallow edges.
+
+== facts
+about 20 to 30 m | how wide the village river is
+2.35 m | depth over the channel bed, against a 1.8 m player
+no | objects put in a river to block you
+
+== detail
+- **Width:** about 20 to 30 m, with the channel and banks fitted to it.
+- **Depth:** deeper than a player; as measured, 2.35 m over the channel bed against a 1.8 m player, with a shallow shelf at the banks.
+- **Banks:** no hard slope edges and no hard-edged soil patches. Wet soil near water is darker.
+- **Reeds** in the water are approved and are to be kept as good as they are.
+- **A village crossing** is a simple, straight, flush plank bridge.
+- **Stays clear:** nothing is put in a river to block it or to mark where one region ends. No object is used as a barrier where players cannot run. A snag or stone that naturally belongs may stay if it looks normal, with solid shape matching what is drawn.
+- **Bridges over dry ground** come out: one crossing over a dip that came out nearly flat was removed.
+- **Matching:** the rivers of neighbouring places are meant to look like one river.
+- **More variation on the water's surface** is a "possible later" idea.
+
+== words
+Nov 3, 2026 | "that river bank is great" | the village river's banks
+Nov 4, 2026 | "highly approved high quality implementation" | the reeds in the water
+Nov 11, 2026 | "let's stop putting stuff in the rivers anymore. No more asset barriers for where people can't run. If it's a normal asset that belongs in the river, figure it out and make it look normal." | logs jammed across a river
+Nov 12, 2026 | "Remove the bridge" | a footbridge over dry ground
+Nov 8, 2026 | "Fix it all so it's cohesive" | matching neighbouring rivers

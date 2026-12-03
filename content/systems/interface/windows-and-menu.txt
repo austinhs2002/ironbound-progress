@@ -1,0 +1,45 @@
+title: Windows and the menu
+icon: 🪟
+status: decided
+note: partly in the game: the windows, the short menu and the help page. Every menu opening over every other was not checked
+order: 50
+updated: 2026-11-15
+authority: ui-decisions > The combined candidate's final scope
+authority: gameplay-decisions > Gameplay rules
+authority: ui-design > 6. Layout system
+
+== summary
+Game windows open on their own keys or by using what you stand at, and any menu is meant to open over other menus without losing what you were doing. The Esc menu is only for the game itself: resume, settings, help, credits, leaving and quitting. Its help page lists the controls and follows any keys you have changed.
+
+== facts
+I C L M N | pack, character, skills, map, emotes
+6 | entries on the Esc menu
+movable | windows, in the newer decisions
+
+== detail
+**Decided** (Nov 15): every available menu can open over other menus and processes that are under way, each with its own place and focus, keeping drafts and ongoing actions. It is one shared design for all windows.
+
+**In the installed game** (going by its code):
+
+| Opens with | What |
+|---|---|
+| I | Your pack, beside the bank, chest or trade panel when one is open. See [[inventory/screen]] |
+| C | Your character: a still of your figure with a card for each body part, and attributes |
+| L | Your skills |
+| M | The discovery map |
+| N | Emotes |
+| The use key | What you stand at: a shop, the tavern, a stable, a workbench or furnace |
+| Esc | Resume, Settings, Controls & help, Credits, Leave to title, Quit |
+
+A graphics preview entry also appears in the menu while new graphics settings wait to be kept.
+
+
+**The design's layout ideas** (proposed): yours on the left and the other side's on the right, one pane for details, the main button at the bottom right with Back or Cancel to its left, a strip along the bottom listing only the keys that work on that screen, Esc closing the top window, and tooltips that say what a thing is, what it weighs, what it is for and which key does what. The design also proposed windows in fixed places that are never dragged; the newer decisions have movable windows.
+
+== words
+
+== history
+- Nov 10: the I, C and L sheets were approved as one window.
+- Nov 15: any menu opening over others, each with its own place, was decided.
+- The Nov 9 design had windows that are never dragged; the newer decisions have movable windows.
+- The Esc menu once listed every game window as well; it was cut back to the game's own entries.

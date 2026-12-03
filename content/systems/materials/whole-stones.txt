@@ -1,0 +1,50 @@
+title: Jobs for the rocks used whole
+icon: 🧱
+status: proposed
+note: what Soapstone, Slate, Pumice and Obsidian are for was left to be decided later
+order: 80
+also-in: magic
+updated: 2026-11-16
+authority: materials > P4. Jobs for the rocks used whole
+authority: materials > P4b. P4 beside magic
+authority: materials > Agreed
+
+== summary
+Rocks that hold no metal are meant to be useful as they are, for things like moulds, sharpening stones and building. Each one is to do a job no other rock does. Magic may turn out to be a large part of what some of them are for.
+
+== facts
+proposed | not decided yet
+8 | stones with a candidate job listed
+3 | of them with no magic job: Sandstone, Basalt, Flint
+
+== detail
+**Decided** (Nov 8): what Soapstone, Slate, Pumice and Obsidian are for is decided later, and involvement in magic might be some kind of key.
+
+**Candidate jobs (proposed):**
+
+| Rock | Craft job | Magic job |
+|---|---|---|
+| Soapstone | Casting moulds: bronze, silver and gold items are cast in them, while iron and steel are forged | Carved idols and focus carvings; magic proposes shaping and summoning |
+| Slate | Whetstones for keeping an edge, and roofing | Inscribed spell slates; magic proposes wards |
+| Sandstone | Building stone, and grindstones at a structure | none |
+| Basalt | The heaviest building stone for walls and roads, and siege ammunition | none |
+| Pumice | Polishing, which raises a crafted item's quality, and light building stone | A stone that floats; magic proposes movement |
+| Obsidian | The sharpest stone blades and arrowheads, brittle and above flint in edge | Mirrors for scrying; magic proposes sight and illusion |
+| Flint | Stone weapons and starting fires | none |
+| Jade | The first gem, set in jewellery and attuned | Later a focus; magic proposes healing |
+
+Granite and Limestone stay craft, building, smelting and ore stones. If the stone list for magic is accepted, every rock used whole has both a craft job and a magic job.
+
+**One gap:** magic's list also has lodestone, for finding, and the materials plan leaves lodestone out for now.
+
+The magic side of stones is in [[magic/stones]].
+
+== words
+Nov 8, 2026 | "I think maybe involvement in magic might be some kind of key. But we'll follow nature and implement that later"
+
+== open
+Are soapstone moulds and slate whetstones in now, with the magic jobs waiting for magic? | Yes.
+Is the list of which stone favours which spells decided? The materials design (Nov 16) says it is still magic's proposal; the magic chapter shows it as filled in and accepted with the magic outline. | Not settled here.
+What makes one stone better than another, when each rock has a single grade? | The kind of stone sets which spells it favours; how well it is cut and carved sets how good it is.
+Is a caster's focus a mined rock or a worked item? | Worked: a carver turns a rock into a focus.
+Where do stones refill? | Near their own kind of place, quickly at a strong site; the jade hollow and the cauldron would be natural strong sites.

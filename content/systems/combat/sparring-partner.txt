@@ -1,0 +1,21 @@
+title: The sparring partner by the village
+icon: 🥊
+status: ingame
+note: going by the installed code
+order: 160
+authority: none | a practice opponent the installed game has; no developer decision covers it
+
+== summary
+A practice opponent patrols near the village and fights back once you have hurt it. If you put it down, it is back a few seconds later.
+
+== facts
+160 | its health
+110 | its stamina
+3 seconds | before it comes back after it falls
+
+== detail
+**In the installed game** (going by its code):
+
+- It patrols its spot, and fights back once it is hurt.
+- It has 160 health and 110 stamina.
+- It comes back 3 seconds after it falls.

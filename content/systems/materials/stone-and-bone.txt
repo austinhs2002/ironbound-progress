@@ -1,0 +1,27 @@
+title: What stone and bone still make
+icon: 🦴
+status: decided
+note: not in the game yet
+order: 85
+updated: 2026-11-09
+authority: armour-decisions
+authority: materials > P1. The chain
+
+== summary
+Stone and bone are for weapon points and heads, while swords start at bronze. Bone and stone make daggers, spear and arrow points, axe heads and club or mace heads.
+
+== facts
+no | stone armour: knapped stone is dropped as armour
+
+== detail
+- **Decided** (Nov 9): bone and stone make daggers, spear and arrow points, axe heads and club or mace heads. Swords start at bronze.
+- **Stone stays for weapons.** Knapped stone is dropped as an armour material; see [[armour/materials-forms]].
+- **A disagreement:** later working figures in the materials design (Nov 16 and Nov 23) include a flint one-handed sword of about 1.6 kg, about 16 Limestone. That does not match swords starting at bronze.
+- Animal bone also comes from butchery; see [[creatures/butchery]].
+
+== words
+Nov 9, 2026 | "Flake armor is stopped. It's nonsense"
+
+== open
+Can there be a flint sword? The Nov 9 decision says swords start at bronze; the materials design's later figures price a flint one-handed sword. | The Nov 9 decision is the one on record from the developer.
+Which animals give shell hard enough for armour? Boiled heavy leather and shell are the tier between leather and bronze, and the creatures design ties no shell to armour yet. | Not answered.

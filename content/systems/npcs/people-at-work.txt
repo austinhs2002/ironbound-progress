@@ -1,0 +1,30 @@
+title: The people of the place
+icon: 🧑‍🌾
+status: ingame
+order: 10
+updated: 2026-11-30
+authority: none | no design file covers these people as a group; this describes only what the installed game has
+
+== summary
+The people who run shops and fill the village appear as real people at their jobs, such as the banker in the storehouse, farmers, vendors and the one who serves at the tavern. Where one runs a shop, a bank or a stable, you press the use key to open its window and buy, sell, store or list goods. There is no talking with them, and they cannot be hit.
+
+== facts
+no | guards, quests from people, conversations or voices
+none | people blocking your way
+by the clock | how a farmer's day runs
+same | face and body from one visit to the next
+fights back | the village sparring partner, once hurt
+
+== detail
+**In the installed game** (going by its code):
+
+- The storekeeper who keeps your bank, farmers who walk their fields, the village provisioner and the watchtower provisioner, the stable hand, the stable broker, the donkey seller, the tavern keeper, a bard in the evening and patrons who cheer.
+- Each keeps the same face and body from one visit to the next.
+- Using their windows is all you can do with them. They do not block your way.
+- A farmer's day follows the clock: walking a stretch, then stopping to work the soil.
+- Most job motions have no animation of their own in the game's files, so the person stands; see [[interface/emotes]].
+- No guards, quests from people, conversations or voices.
+
+The bank is on [[inventory/bank]].
+
+**Also in the game:** a sparring partner near the village who patrols and fights back once hurt.

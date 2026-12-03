@@ -1,0 +1,26 @@
+title: Strength through a parry
+icon: 🤺
+status: decided
+note: partly in the game: coded, but it practically never happens yet
+order: 80
+also-in: combat
+updated: 2026-11-07
+authority: stat-formulas > Agreed
+authority: stat-formulas > Smaller rules
+
+== summary
+A much stronger attacker can push some harm through your parry. How much depends on how far their Strength is above your own Strength and your Blocking skill together. A well-matched or skilled defender takes none.
+
+== facts
+0 to 100% | of a hit that can come through a parry
+none | harm to a well-matched or skilled defender
+torso | where it lands, so torso armour reduces it
+
+== detail
+- **Harm through a parry** = attacker's Strength − defender's Strength − defender's Blocking, as a percentage of the hit, never below 0 or above 100.
+- It counts as a hit to the torso, so torso armour reduces it.
+- This replaces an older chip rule in the specification.
+- **In the installed game** (going by its code): the rule is there, but everyone's Blocking is held at 100 until the Blocking skill exists, so harm gets through only if the attacker's Strength is more than 100 points above the defender's.
+
+== words
+Nov 7, 2026 | "agreed." | to the parry rule

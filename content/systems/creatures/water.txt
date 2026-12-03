@@ -1,0 +1,31 @@
+title: Swimming animals and water mounts
+icon: 🦭
+status: decided
+note: not in the game yet: there is no walrus; how other animals swim was not checked
+order: 110
+updated: 2026-11-18
+authority: creatures > 3. Fantasy layer
+authority: creatures-decisions > Creatures and animals
+
+== summary
+The walrus is the swimming mount of the cold coasts: slow on land, and in the water as fast as a horse travels. It can carry you across a sound or along a coast, diving briefly while you hold your breath. Other animals swim in the way that suits them, and never tumble into water by accident.
+
+== facts
+10 m/s | a walrus's swimming speed
+3 | mount classes: swimming, flying and both together
+
+== detail
+**The walrus** (decided Nov 10): it hauls itself along the shore at a walk and swims at horse travel speed, 10 m/s. It is friendly and can be tamed. A walrus dive soaks a rider without fur that sheds water (from the cold and heat ideas accepted Nov 19). It has no model at the moment: an earlier one was dropped and the species stays in the design.
+
+**How other animals swim:** a real swim animation where one exists and looks right, otherwise the walk or trot that fits best (decided Nov 12). Later decisions: the doe and stag swim on their walk or run, lowered to the waterline, the giant beetle on its fast walk, and the giant sloth gets a swim of its own (decided Nov 17).
+
+**Animals in the water** is a change still to come to the game itself (standing as proposed).
+
+**Mount classes** (decided Nov 10): swimming, flying, and both together. Which creatures fill which class is not decided beyond the walrus.
+
+== words
+Nov 12, 2026 | "I think my determination is to avoid reanimation entirely, choosing to most relevant trot/walk animation or otherwise one that fits the situation best, if no usable swimming animation exists." | on how animals swim
+
+== open
+How long a walrus dive lasts | Not yet set
+Whether the walrus can be ridden in combat | Not yet decided

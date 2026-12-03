@@ -1,0 +1,39 @@
+title: Weapon wear and durability
+icon: 🔧
+status: decided
+note: partly in the game: weapons wear down as they are used to parry, and can break
+order: 100
+also-in: stats, materials, armour
+updated: 2026-11-07
+authority: stat-formulas > Armour mass, mining, repair
+authority: stat-formulas > Durability and hardness
+
+== summary
+Weapons wear down as they fight and can break. Harder materials last far longer, and softer gear wears out quickly against harder gear. In the design, repair is there for gear someone is attached to, and it is always less thrifty than making a new one.
+
+== facts
+2 to 16 | hardness, from padded up to mythril
+10 | steel's hardness
+1.25 times | the material repair takes, against making new
+2% | taken off an item's greatest durability by each repair
+none | wear from hitting bare flesh
+
+== detail
+- **Hardness** is one number for each material, shown to the player:
+
+| Padded | Leather | Bone | Flake | Bronze | Iron | Steel | Mythril |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2 | 2.5 | 2.5 | 3 | 6 | 8 | 10 | 16 |
+
+(Flake was dropped as an armour material on Nov 9; stone stays for weapons.)
+
+- Harder materials last longer. Every hit on armour wears that piece, and the armour wears the weapon in return. A parry that connects wears both weapons. Bare flesh wears nothing.
+- When the striker is harder, the softer item's life falls off steeply with the gap, so soft gear goes fastest under steel.
+- **Worn gear works fully** until it is used up, and then it is destroyed.
+- **Repair** is for gear someone is attached to. For each point restored, it takes 1.25 times the material that making new would, and each repair takes 2% off the item's greatest durability.
+- Only the outer armour layer on a part wears in the armour plan; see [[armour/protection]].
+- **In the installed game** (going by its code): weapons wear down as they are used to parry, and can break. No armour can be worn.
+
+== words
+Nov 7, 2026 | "Steel lasts significantly longer than stone… a flake sword has a hardness of 3, and a steel sword has a hardness of 10"
+Nov 7, 2026 | "repair sure, if someone's attached. Make it always less efficient than making new, per durability."

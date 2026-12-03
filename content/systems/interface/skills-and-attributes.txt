@@ -1,0 +1,29 @@
+title: The skills sheet and how scores are shown
+icon: 📋
+status: decided
+note: partly in the game: the skills sheet with action skills, profession skills and aptitudes. How scores and the points pool are shown was not checked
+order: 80
+updated: 2026-11-09
+authority: ui-decisions > Play-tests, UI and bundles
+authority: ui-design > 6. Layout system
+
+== summary
+The L key opens your skills, kept apart from the pack, with action skills, profession skills and aptitudes. Wherever an attribute is shown, the score you actually have is meant to be the big number, with the sum that makes it in small text beside it. The pack and character screens have their own page.
+
+== facts
+L | opens your skills
+3 | tabs: action, profession and the roleplay kind
+10 base + 90 | the sum shown small beside your score
+no | points pool for profession skills
+
+== detail
+- **Three tabs** (Nov 9): **Action** (trained and untrained, with a points pool, "say, 1000 or 800"); **Profession** (trained and untrained, with no pool); and a third for the roleplay kind of skill. In the installed game the third holds aptitudes. The key was asked for as L or O.
+- **Scores** (Nov 9): the big number goes on the right and "10 base + 90" in smaller text on the left, in the creator and on the character screen. This came from a player reading "+90" as a score of 90.
+- **In the installed game** (going by its code): the skills sheet is also where the reading slot is, and an action skill can be set to learn, lower or lock.
+- The pack and character screens are on [[inventory/screen]].
+
+**The design's ideas for this sheet** (proposed): the reading slot on top with its progress, a find box, groups, untrained skills dimmed, and a detail pane in plain words.
+
+== words
+Nov 9, 2026 | "Put the big number on the right what score you're getting, and show the 10 base + 90 math in smaller text on the left"
+Nov 9, 2026 | "deviation from Mortal online 2" | no pool for profession skills

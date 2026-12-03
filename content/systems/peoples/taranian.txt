@@ -1,0 +1,31 @@
+title: Taranians
+icon: 🏰
+status: decided
+note: partly in the game: can be created, and a small part of the land is built
+order: 20
+updated: 2026-11-22
+authority: spec-peoples
+authority: dommer-decisions > 2026-11-22: the people and land renamed
+
+== summary
+The Taranians are the human people of Tarania, ruled from the capital Taranis, and their state is the Dominion. Their country is forested and its climate varies widely, from dry savannah and sunny coasts to wet, cold woodland. Proud folk, they refused the elves' pact. You can play one today.
+
+== facts
+Taranis | the capital
+Dominion | their state
+100 | every attribute limit, at the reference age and build
+largest | pool of points of any people
+River Yard | the built village in their country
+
+== detail
+- **Land:** Tarania. **People and adjective:** Taranian. **Capital:** Taranis. **State:** the Dominion, which people sometimes call by the capital's name or the Taranian dominion.
+- **Terrain:** forested, with climates from dry savannah and Mediterranean to wet cold forest.
+- **History:** a leading human contender. They rebuked the Keldren elves' pact, and later allied with the Skaldan in the campaign that gave the Wuri back their sovereignty.
+- **The creation card in the installed game** adds that the Keldren sought the Taranians first as allies, and that the two armies marched through Nubian lands to free the Wuri.
+- **Build:** Taranians are the broad all-rounders. All six attribute limits are 100 at the reference age and build, and they get the largest pool of points. See [[peoples/potential]].
+- **Name:** the capital's likeness in sound to "tyranny" is intended. A note on how it is said: "Tar-an-is". People may say it other ways.
+- **In the installed game** (going by its code): Taranians can be created. The village of River Yard and the land near it are the built part of their country.
+
+== words
+Nov 22, 2026 | "with a note that people sometimes call it The taranis or the Taranian dominion" | on the state keeping the name the Dominion
+Nov 22, 2026 | "Taranis sounding a bit like tyranny was sort of intentional when I realize that word emerged that way" | on the capital's name

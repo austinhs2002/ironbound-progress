@@ -1,0 +1,30 @@
+title: Redrawn pack and storage windows
+icon: 🎒
+status: proposed
+note: from the interface design; how much of it is in the game could not be told
+order: 90
+updated: 2026-11-09
+authority: ui-design > 5. Area use
+
+== summary
+In this proposal your bag is drawn as its own grid inside the shape of the bag, so a bigger bag looks bigger. Your things sit on the left, and a bank, shopkeeper or chest on the right. A store holding several kinds of goods gets kinds to choose from and a find box.
+
+== facts
+proposed | not decided yet
+2 by 2 | places in the bag grid with no pack
+4 by 2 | places in the bag grid with a small sack
+4 | quick slots on a belt, a later idea
+
+== detail
+- **Pack:** the worn bag at the top with a button to take it off, the weight you carry against the most you can carry, the bag's places as a grid (no pack: 2 by 2; small sack: 4 by 2; bigger packs, bigger grids) and a line saying how many places are used.
+- **Storage:** kinds down the left with counts, a find box, sections that fold away, and how much is stored out of the limit. A "store all stone" button.
+- **Tooltips:** name, kind and where it comes from, weight, what it is for, and a line for each action that works right now, with its key.
+- **Sizes:** in this proposal every item still takes one place. The slot rules decided elsewhere have bigger items taking more slots by size; see [[inventory/slots]]. Shaped items that must fit the grid, turning them, and bags with divided pockets are not part of this stage.
+- **A belt** of four quick slots under the bag, for things used without opening the pack, is a later idea.
+- **Left out on purpose:** buying whole kits with money, buying the last kit again, and a total value for your gear.
+
+How slots, packs and the bank work is on [[inventory/slots]], [[inventory/packs]] and [[inventory/bank]].
+
+== open
+Items of several sizes in packs, such as a book or a tool taking more than one place in a row. | The design: not yet; decide when books and a second kind of tool exist. The slot rules already have bigger items taking more slots.
+Setting something down in the world from a quick slot. | Waits for the belt; it would change play, not only looks.

@@ -1,0 +1,32 @@
+title: How much you can carry
+icon: 🏋️
+status: ingame
+note: going by the installed code; a rework with armour capacity is paused
+order: 50
+updated: 2026-11-16
+authority: stat-formulas
+authority: armour-speed > 4. Questions for the user
+
+== summary
+Weight is counted apart from space. Everything worn and held counts, armour included. A stronger, sturdier, taller character carries more. Carry too much and you can no longer sprint; more still and you slow to a walk; past twice your limit you cannot move at all.
+
+== facts
+about 72 kg | what an ordinary character carries
+100% | of your limit: past it, no sprint
+150% | of your limit: run slows to walking pace
+200% | of your limit: past it, you cannot move
+
+== detail
+- **Carry capacity:** `20 + 0.35 × (STR + CON/2 + 2h)` kg, where h = (height in cm − 150) ÷ 2. An ordinary character carries about 72 kg.
+- **Load rules:** over 100% no sprint; run slows to walking pace at 150%; walk only above 150%; cannot move above 200%.
+- **Carry counts everything** worn and held: rocks, the pack, armour and weapons.
+- **In the installed game:** this formula and these load rules. Between 100% and 150% your run slows steadily to walking pace (3 m/s). What counts is rock (1 kg each), the pack, weapon and armour worn, and animal parts or a dragged body (at half its weight). The character creator shows how much you can carry.
+
+**Being revisited.** On Nov 16 the developer asked that slowdown and slower turning feed from overall carried load, so that "someone holding too many items may experience the same as a dommer in full steel. And both can be below their carry capacity" (said before the renames), and then paused to begin again from the start of carry capacity and armour capacity together. See [[armour/capacity-speed]] and [[armour/turning-swimming]].
+
+== words
+Nov 7, 2026 | "agreed in theory" | on the carry capacity formula and load rules
+Nov 16, 2026 | "let's pause, and begin at the beginning of carry capacity and armor capacity."
+
+== open
+How carry capacity and armour capacity fit together. | Paused on Nov 16; to be worked through from the beginning.

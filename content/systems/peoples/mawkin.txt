@@ -1,0 +1,40 @@
+title: Mawkin, the half-orcs
+icon: 🤝
+status: decided
+note: not playable in the game yet
+order: 120
+updated: 2026-12-02
+authority: character-decisions > Mixed ancestry
+authority: spec-orcs > Ancestry and build rules
+authority: gameplay-decisions > 2026-11-23: mechanics review answers
+authority: dommer-decisions > 2026-11-22: the other peoples' names
+
+== summary
+The Mawkin are playable people of mixed blood, always exactly half Titanid and half human, who have no homeland that recognizes them. Mawkin towns are meant to be neutral markets that take everyone on ordinary terms.
+
+== facts
+50% / 50% | Titanid and human, always exactly
+25% each | when two human peoples make the human half
+none | homeland that recognizes them
+75% | of one people needed for homeland recognition, which they never get
+neutral | Mawkin towns are meant as markets that take everyone
+
+== detail
+- **Exactly half** (decided Dec 2): a Mawkin is 50% Titanid and 50% human: one human people at 50%, or two human peoples at 25% each. This replaces the earlier range of 26% to 75% Titanid. See [[peoples/mixed-ancestry]].
+- **No homeland anywhere.** Mawkin never get homeland recognition, which needs at least 75% of one people. They are their own category for the penalties of being a foreigner. Standing earned with a faction still changes what they can reach.
+- **Attributes** come from the Titanid and human ancestry; Mawkin have no limits of their own. How the two are blended is not chosen yet.
+- Ordinary details of their settlements are still to be written.
+- **The outsider's start** (Nov 23): a Mawkin visiting a guarded country starts with low standing, as other outsiders do. Mawkin towns as neutral markets were agreed the same day. The reading of that day's record is that there are two such towns, still to be placed.
+- Starting knack: see [[stats/aptitudes]].
+
+== words
+Nov 22, 2026 | "My change is now Spartoi is the blue-grey Orcs. Titanids retain their name, and Mawkin become the half orcs." | on naming the peoples of the orc lands
+Dec 2, 2026 | "I accept your plan there, with a change: Giantkin is always half Titan. Also ensure we reflect this with the new names, rather than the old ones" | on Mawkin always being half Titanid (said before the renames)
+Nov 23, 2026 | "Agreed" | to "Mawkin towns as neutral markets that take everyone on ordinary terms"
+
+== open
+How attribute limits, point pool, height range and rounding are blended from the two ancestries. | Not yet chosen.
+Where the Mawkin towns are, and how they are run. | To be placed in the world design.
+
+== history
+- Until Dec 2 the Titanid share could be chosen from 26% to 75%, in sixteenths. A Mawkin is now always exactly half.

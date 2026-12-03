@@ -1,0 +1,71 @@
+title: Towns, villages and how they are defended
+icon: 🏘️
+status: decided
+note: partly in the game: River Yard village; no town, other village, hamlet, post or settlement wall is in the installed game
+order: 90
+updated: 2026-11-20
+authority: world-plan > 7. Settlements
+authority: dommer-decisions > Peninsula
+authority: dommer-decisions > The map critique's cards
+authority: dommer-decisions > The map critique's quick points
+
+== summary
+River Yard is where you start for now; later you will pick one of three busier walled towns instead: Altenbruck on its old bridge, Lindhaven on its western inlet, or Sonnberg on its southern hill terraces. Villages, hamlets and posts have defences sized to them, and a wall is a real barrier, so the only ways in are the gates, where guards can answer. Buildings come in two regional styles, and each place is laid out from its own ground.
+
+== facts
+about 110 | buildings in each starting town
+5 to 7 km | how far each town is from the capital
+6 m | height of a town's stone wall
+4 m | height of a village's palisade
+about 1,742 | buildings planned outside River Yard
+
+== detail
+**The three starting towns**, about 110 buildings each, walled, each 5 to 7 km from the capital:
+
+| Town | What it is |
+|---|---|
+| **Altenbruck** | a bridge town. The Erle runs here in a rock cut 8 to 12 m deep, so the old bridge is the one level way over, and it is the town's north gate. A wide market street, a drovers' quarter, the cattle green outside the walls. The first town to be made |
+| **Lindhaven** | a harbour town in a crescent on a terrace 20 m above the water: quay street, shipyard and sawpits, net lofts and smokehouses, a tower at the inlet's narrows, a town mill |
+| **Sonnberg** | a hill town on terraces in the southern style: courtyard houses, streets that are stairs between terrace walls, a fountain square, a watch tower on the hilltop |
+
+**Smaller places**
+
+| Place | Kind | What it is |
+|---|---|---|
+| River Yard | village | the start for now; later not a pick |
+| Eichenrode | village, about 24 buildings | three yards at a crossroads between cut woodland and grazing; a tower house |
+| Kaltenegg | village, about 22 | a compact street 580 m above the North Sound; a hospice tower; a path down to the bay |
+| Heidenau | village, about 28 | loose yards on the Weissach's terrace; bank and palisade; Hochtaran over the roofs |
+| Weissmund | hamlet, about 14 | a quay above the eastern flats |
+| Hagenau | hamlet, about 16 | a farming pocket above its cove |
+| Haselfurt | hamlet, about 16 | a short street and a mill at the Hasel's crossing |
+| Erlenhof | hamlet, about 12 | farm yards on river terraces |
+| The Jochhaus | post, about 4 | a fortified hospice below the Arnjoch's crest |
+| Halswacht | post, about 6 | a border tower and yard before the southern neck; no wall across the neck |
+
+About 1,742 buildings are planned outside River Yard: 1,270 in the capital, 330 in the three towns and 142 in the smaller places. The frontier camp is on [[combat/frontier-camps]].
+
+**Defences**
+
+| Tier | Defence |
+|---|---|
+| City | see [[world/taranis]] |
+| Town | a stone wall 6 m high on every land side, two or three gates; a water side may be a sea wall |
+| Village | a bank and 4 m palisade, or a hedge and ditch that slows you but does not seal; one stone tower or tower house as a refuge |
+| Hamlet | no circuit; one four-sided yard with a 4 m stone wall as a refuge |
+| Post | a walled yard, 4 m, and a tower |
+
+A ridden mount cannot jump or climb. Wall tops are built to be real cover: each merlon is its own solid about 2.0 m high over the wall walk, each gap 0.6 to 0.9 m wide with a sill about 1.0 m high.
+
+**How they look.** One style for Tarania: timber frame on stone footings with steep roofs, in six forms (river: thatch, shingle and limewash; coast: weatherboard, tar and boat sheds; upland: stone lower storeys and weighted shingle roofs; grassland: long low houses with thatch and turf; woods: oak frame and weatherboard; city: tall narrow jettied town houses with tile roofs and arcades). A second style for the south, at Sonnberg, Halswacht and the southern farms: stone and render, low clay-tile roofs, courtyards, loggias and outside stairs. Worked fields follow terraces and lanes in unequal shapes. No settlement is laid out as a copy of a ready-made demonstration town.
+
+People, guards, vendors and interiors are not part of making the land.
+
+== words
+Nov 10, 2026 | "for now it's the River Yard village, but I'd like a couple towns that are significantly more 'busy looking', and keep River yard as something we eventually do not pick to spawn in. 3 Towns in Dommer sounds right." | starting places (said before the renames)
+Nov 10, 2026 | "Yes, those three" | the three towns
+Nov 19, 2026 | "One kit, varied. And creatively plan what the villages, towns, and cities must look like without confining to what we "do have"." | how settlements are designed
+Nov 19, 2026 | "make decisions on obstructions that may exist for appropriately sized human settlements for guards and mechanics to present the appropriate level of safety from evil doers outside." | walls and defences
+
+== history
+- Nov 10: the three towns were first agreed at about 40 buildings each. Replaced on Nov 19 by about 110 each, walled.

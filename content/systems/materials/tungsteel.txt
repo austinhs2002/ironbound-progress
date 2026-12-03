@@ -1,0 +1,46 @@
+title: Tungsteel
+icon: ⚙️
+status: proposed
+note: the waterstone path was named by the developer; the numbers are not agreed
+order: 75
+updated: 2026-11-16
+authority: materials > P7. What the first proposal left out
+authority: materials > Agreed
+
+== summary
+Tungsteel is steel made harder with a little tungsten, which comes from waterstone in Granite. It is meant to sit above steel and below dragon gear.
+
+== facts
+proposed | not decided yet
+11 | hardness, against steel's 10
+1.05 | edge: cuts and thrusts hit 5% harder
+48 / 38 / 45 | armour: slashing, blunt, piercing
+about 25.8 kg | a full set, against 25 for steel
+
+== detail
+**The path** (Nov 8): Granite gives some waterstone, the path to tungsteel, in the way blood ore is the path to steel. The Nov 23 ore decision keeps a little tungsten ore in Granite.
+
+**Why the numbers matter:** the settled materials run steel (hardness 10), elemental dragon (12), mythril (16). Tungsteel must sit above steel and below dragon gear, or it either does nothing or beats a dragon kill.
+
+**Proposed, not agreed:**
+
+| | Tungsteel |
+|---|---|
+| Hardness | 11 |
+| Edge | 1.05: cuts and thrusts hit 5% harder, blunt blows the same |
+| Armour (slashing / blunt / piercing) | 48 / 38 / 45 |
+| Weight of a full set | about 25.8 kg, against 25 for steel |
+
+- By the design's arithmetic, a steel greatsword's cut lands for about 31 on it, against 35 on steel. That is a clear step below dragon scale, and mythril stays the only material near 80% protection.
+- A tungsteel greatsword cuts for about 63 where steel cuts for 60.
+- Tungsteel wears out later than steel, keeping the order steel, tungsteel, dragon, mythril.
+- 5% tungsten makes the alloy about 3% denser, which is why a set weighs a little more than steel.
+
+By the proposed shares, an hour of Granite gives tungsten for 36 kg of tungsteel, so ore does not limit it.
+
+**Not in the game yet.** Chromium steel stays a note with no numbers.
+
+== open
+Are these the numbers for tungsteel? | Hardness 11, edge 1.05, armour 48 / 38 / 45.
+Should waterstone be rarer? | No default; at the proposed shares ore does not limit tungsteel.
+How much Strength tungsteel armour asks for. | Waits for the paused rework of armour and carrying.

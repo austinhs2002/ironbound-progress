@@ -1,0 +1,47 @@
+title: Jumping, vaulting and pulling yourself up
+icon: 🧗
+status: ingame
+note: going by the installed code; heights are tuning numbers
+order: 320
+updated: 2026-11-07
+authority: spec-mobility > Jumps
+authority: spec-mobility > Traversal
+authority: spec-mobility > Intentional low-obstacle jumps
+authority: stat-formulas
+
+== summary
+You can jump, go over low obstacles, haul yourself onto higher ones and lower yourself down again. To reach a high ledge you jump first, and you catch it and pull up only if your jump really gets you within arm's reach. You jump higher with your weapon put away, and a stronger character jumps a little higher.
+
+== facts
+1 m | the height of a vault
+1.5 m | the height of a mantle
+2.1 m | the height of a pull-up
+0.90 to 1.40 m | jump rise with your weapon away
+4 | stamina a jump costs
+
+== detail
+**In the installed game** (going by its code):
+
+| Move | Height |
+|---|---:|
+| Vault | 1 m |
+| Mantle | 1.5 m |
+| Pull-up | 2.1 m |
+
+- **Jump rise**, weapon away: `1.25 + 0.0015 × (STR − 100)` m, between 0.90 and 1.40. With the weapon drawn it stays 0.90 m. Jumps cost 4 stamina.
+- Space jumps, climbs or vaults; G is a second way over or up; K lowers you or climbs down.
+
+**Rules:**
+
+- Holding the jump key does not repeat the jump.
+- Low obstacles take a jump on purpose: there is no automatic step-up or knee-high climb, except over low rocks (see [[combat/what-you-pass]]).
+- Climbing moves need your weapon fully away and your hands free, enough stamina, a clear path and room to stand. While making one you cannot fight, jump or sprint.
+- A ledge should look as climbable as it is: a clean edge you can reach should work, and one you cannot use should look unsuitable.
+- A jump never adds damage.
+- G was put in as a second binding to compare with Space, and the design says to remove it after testing.
+- **Left out for now:** free climbing, rolls, slides, diving, rope swinging and new movement skill trees.
+
+**Design numbers:** a vault takes 0.75 s, a mantle 1.1 s, a pull-up or lowering 1 to 1.2 s.
+
+== words
+Nov 7, 2026 | "To jump I approve." | on Strength raising jump height

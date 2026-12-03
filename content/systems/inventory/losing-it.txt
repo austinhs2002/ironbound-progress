@@ -1,0 +1,32 @@
+title: What happens to your goods when you die
+icon: 💀
+status: decided
+note: not in the game yet: there are no death costs so far
+order: 90
+updated: 2026-11-23
+authority: none | death has no design file yet; these lines are in the gameplay decisions
+authority: gameplay-decisions
+
+== summary
+This is a full-loot world: what you carry can be taken from you. When you die you choose where to wake, near your body or back at your home hearth beside the bank and your spare kit. Giving up and returning to your waking place leaves your goods where you stood. None of this is in the game yet: today death has no cost, and you wake at the common room.
+
+== facts
+full loot | what you carry can be taken
+2 | choices of where to wake: priest or hearth
+none yet | death cost in the game today
+5 seconds | before you wake today
+
+== detail
+- **Full loot stands.**
+- **Where the dead wake** (Nov 23): the player chooses between the nearest priest or shrine (near the body, but possibly unguarded) and the hearth of the town they are bound to (guarded, beside the bank and spare kit, a long way back).
+- **Giving up** (Nov 23): once death has a cost, returning to your waking place by choice takes you where death would, and the goods you carry stay where you stood.
+- **A book in the reading slot survives death;** a book in the inventory can be looted.
+- **In the installed game** (going by its code): there are no death costs yet. After 5 seconds you wake in the River Yard common room at full health, with your sword sheathed. The choice of where to wake is not in the game.
+
+== words
+Nov 23, 2026 | "You choose: priest or home hearth" | where the dead wake
+Nov 23, 2026 | "Same place, leaves goods behind (Recommended)" | on giving up once death has a cost
+
+== open
+How a player binds to a hearth. | A rented bed is the natural fit (a suggestion in the record, not decided).
+Does "nearest priest" need a place already visited?

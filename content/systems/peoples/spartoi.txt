@@ -1,0 +1,40 @@
+title: The Spartoi, and the great expansion
+icon: 🗿
+status: decided
+note: never playable; history of the world, not in the game yet
+order: 110
+updated: 2026-11-22
+authority: spec-orcs
+authority: spec-orcs > Expansion and devastation
+authority: dommer-decisions > 2026-11-22: the other peoples' names
+
+== summary
+The Spartoi are huge blue-gray to violet orcs that no player can be, and their past expansion devastated much of the world. They live now in a small enclave among the Titanid lands, with a shrunken empire but decisive power over their neighbours.
+
+== facts
+Never | playable; characters the game runs only
+immune | to Domination, always
+purple | the most common colour, with ash-gray
+small enclave | where they live now, among the Titanid lands
+nearly wiped out | elves, and dwarves on or near the surface
+
+== detail
+**The people.**
+
+- Far larger and stronger than Titanids; stubborn and more brutal. Colours run from blue-gray through ash-gray to purple, violet included; purple and ash-gray are the most common.
+- Their intellect is about in the low to middle human range.
+- One is frightening and self-serving when local strength favours it, yet they can deal pragmatically between empires.
+- They are not unusually long-lived. The Spartoi Empire's reach has contracted.
+- They are always immune to Domination.
+- They can appear only as characters the game runs. Their limits in the design are for comparison, and do not hold their strength down to what players can reach.
+
+**The great expansion.**
+
+- Human and Titanid peoples lost their sovereignty and suffered casualties, but were preserved once dominated, with their variety intact.
+- Elves, and dwarves on or near the surface, were nearly wiped out. The Spartoi readily entered shallow underground places, so the Verathi cave cities suffered like other elf cities. The deepest dwarf refuges, above all those of the Iwami, escaped.
+- Later they withdrew to their own continent, leaving human civilizations preserved but once subjugated, and the surface realms of elves and dwarves in ruins.
+
+This history shapes what a player finds; no new expansion happens in play. Parts of it are left for players to discover and are not told here.
+
+== open
+The comparison table gives the Spartoi less Intelligence than the Titanids (rating 1 against 4), while the earlier description makes them the more intelligent. Does Intelligence there mean magic and learning rather than practical cunning, or does the description change? | The history is not rewritten until this is answered.

@@ -1,0 +1,41 @@
+title: Heat and cold by people
+icon: 🌡️
+status: decided
+note: not in the game as far as could be checked
+order: 200
+updated: 2026-11-19
+authority: creatures-decisions > Creatures and animals
+
+== summary
+Some peoples bear cold better and others bear heat better. Cold peoples start to feel the cold later, and hot peoples start to suffer from heat later. Temperate peoples get a little of both.
+
+== facts
+3 | classes: cold, temperate and hot
+Cold | Skaldan and all three dwarf peoples
+Hot | Nubians, Wuri, Mawkin and Titanids
+1 step | shift for cold and hot peoples
+half a step | what temperate peoples get at each end
+
+== detail
+| Class | Peoples |
+|---|---|
+| Cold | Skaldan, and all three dwarf peoples |
+| Temperate | all the elves, Taranians, Yurtan, Mashi |
+| Hot | Nubians, Wuri, Mawkin, Titanids |
+
+- A cold people's point where cold begins sits one step lower. A hot people's point where heat begins sits one step higher. A temperate people gets half a step at each end.
+- A mixed character takes the weighted average of its shares.
+- The steps and the way they are applied were filled in under the developer's instruction to decide them for the game.
+
+**The weather rules these belong to** (decided Nov 19):
+
+- Heat and cold wear you down first, and kill only at the extreme.
+- You read it from the world and one plain word of status, with no thermometer. Any distortion of the view stays very mild until you are near death.
+- In a fight it works only through stamina, reserves and armour, never through hits or dice. The weight of your armour counts both ways: more of it is worse in heat, and it can offset or cancel cold.
+- Certain plain items, such as furs and wraps in a cloak slot, help more than their weight alone would. Their weight still counts as armour weight.
+- Cold goes by place (north, height, night, wet). Heat waves are multi-day weather in Nubia and the desert.
+
+== words
+Nov 19, 2026 | "Yes, they do. ... We will generalize here." | on whether peoples differ in how they bear heat and cold
+Nov 19, 2026 | "Colds will have a lower cold value (meaning it all starts in colder values). Hot will have a higher hot value (meaning it all starts when it's hotter values). Temperates will expand both slightly, we can say half might be fair. ... Keep it balanced."
+Nov 19, 2026 | "Armor weight alone suffices." | on how armour counts in heat and cold

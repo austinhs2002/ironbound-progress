@@ -1,0 +1,53 @@
+title: The look of the windows
+icon: 🎨
+status: decided
+note: partly in the game: a dark, warm look is the default and the earlier grey can be chosen. Whether the colours match the newest choice in full, and the item pictures, were not checked
+order: 10
+updated: 2026-11-15
+authority: ui-decisions > The combined candidate's final scope
+authority: ui-design > 4. The look
+
+== summary
+Windows and the screen are dark, warm and a little worn, made to be easy on the eyes and to feel like fantasy in place of bright white and grey. The newest colour choice is a neutral charcoal and olive with slightly tattered edges and a mottled, aged surface. Stamina is a yellow bar, because blue is kept for magic. A player who prefers the earlier grey can switch to it in the settings.
+
+== facts
+Hearth | the default look, dark and warm
+Plain | the earlier grey, which you can choose
+yellow | the stamina bar; blue is kept for magic
+charcoal, olive | the newest colour choice
+
+== detail
+**How the colours moved**
+
+| Date | Decision |
+|---|---|
+| Nov 9 | A look somewhat like Mortal Online 2, studying how Wardogs keeps its screens efficient, and no bright whites and greys |
+| Nov 10 | More worn and slightly tarnished: ragged frame edges, mottled soot, a rubbed bronze line, a faded and scratched title band, a torn parchment page. On how worn it came out: "About right" |
+| Nov 10 | Stamina is a yellow bar; blue is kept for magic |
+| Nov 15 | The red goes. First a dark steel blue was named, then refined the same day: a neutral charcoal and olive, with restrained worn or tattered edges and a mottled, aged surface |
+
+**In the installed game** (going by its code): the default look is called Hearth (dark and warm, with parchment-coloured text). Plain, the earlier grey, is the other choice. Window surfaces are charcoal-olive plates with a mottle. Whether every red part of the older design is gone was not checked.
+
+**The design's wider ideas** (the Nov 9 paper; its colours are older than the Nov 15 change):
+
+- Warm near-black panels and parchment text in place of white, with a few rich accents.
+- Serif capitals for titles and names, and a clean face for anything read quickly.
+- Thin double frame lines and square corners.
+- Painted, realistic item icons in dark square slots with the count in the corner.
+- One way to show a key everywhere: a small key cap.
+- Text meant to stay readable even over a bright sky, with health and stamina told apart by place and label as well as colour.
+- The world behind an open window blurred and darkened (proposed; a flat shade at low graphics quality).
+
+**Item pictures** (Nov 15): illustrated information cards are preferred over pictures made from the game's 3D items, one for everything expected to become an item. Field-note cards and icons for pumice, obsidian and limestone were approved on Nov 8.
+
+**The opening menu** is covered in [[interface/title-screen|the title screen]].
+
+== words
+Nov 9, 2026 | "A look that looks like Mortal in a way, but also research study how wardogs looks … the overall UI in wardogs is very efficient. And no these bright white and greys … but also there's other easy on the eyes things that immerse people into fantasy."
+Nov 10, 2026 | "good color direction, but try to make it more worn and slightly tornish" | on the new look
+Nov 10, 2026 | "convert stamina to a yellow bar, as blue is more suited for magic"
+Nov 8, 2026 | "those are good images" | on the stone field-note cards
+
+== history
+- Nov 10: the worn, warm look was built with oxblood title bands.
+- Nov 15: the red, which is common in the genre, was replaced: first by dark steel blue, then by neutral charcoal and olive.

@@ -1,0 +1,9 @@
+title: Faith
+icon: 🕯️
+order: 110
+filled: no
+line: The world's faiths. Options are prepared; nothing is decided yet.
+home: faiths-prep
+
+== summary
+The world's faiths. A set of options has been prepared and is waiting to be gone through; nothing is decided yet.

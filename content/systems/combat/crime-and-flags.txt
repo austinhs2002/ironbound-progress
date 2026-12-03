@@ -1,0 +1,46 @@
+title: Crime, and who may fight whom
+icon: 🚩
+status: decided
+note: not in the game yet; there are no PvP or crime rules today
+order: 180
+updated: 2026-11-12
+authority: none | the crime rules are kept in the game design specification, which the site does not list yet
+authority: food-decisions
+
+== summary
+The law is meant to tell a crime from a fair fight: attacking someone the law protects marks you as a criminal and turns the guards on you. Some people, such as a known murderer or an unwelcome outsider, can be attacked without that mark, and they may defend themselves against whoever comes at them. Your ordinary side stays what it was underneath any mark.
+
+== facts
+Blue | the ordinary side for everyone but Orcs
+Purple | the ordinary side for Orcs
+no | crime in attacking a Red
+not set | how long a Dark Grey mark lasts
+
+== detail
+**The separate things the law keeps track of:** which side you belong to, crimes, reported murders, standing with a people, and personal retaliation.
+
+| Mark | Meaning |
+|---|---|
+| Blue | the ordinary side for everyone but Orcs |
+| Purple | the ordinary side for Orcs |
+| Dark Grey | a criminal for a while; guards are hostile |
+| Red | known for reported murders; see [[combat/murder-reports]] |
+| Light Grey | a private mark between two people in a fight |
+
+Red and Dark Grey sit on top of Blue or Purple and do not erase it.
+
+- **Crimes** include stealing from a loot bag that local law protects, and unlawfully attacking protected players, people of the world or buildings.
+- **Not a crime:** attacking a Red, a Purple visitor in civilised Blue land, or a Blue visitor in Orc land. Attacking an uninvolved, protected person is still a crime, whoever you are.
+- **No guard protection** for those three against permitted attacks, even when their standing lets them in. Whoever attacks one turns Light Grey **to that target**, who may fight back against that attacker only, without becoming a criminal.
+- **Healing and helping** never pass that private mark on and give no way into the fight. Helping a Red there costs standing.
+- **It runs both ways.** An outsider Blue in Orc land and an outsider Purple Orc in civilised land are treated alike. Orcs earn murder counts and turn Red like anyone else. In civilised land Purples and Reds may attack each other as Reds may attack Reds; in Orc land Blues and Reds may do the same. Neither side turns criminal or earns murder counts from that alone.
+- **Crossing a border** clears no murder count and no crime timer.
+- **Poisoning** food or drink is allowed and is a crime. The poisoner's mark stays on the item, it can be noticed, and taverns check what players sell (decided Nov 12).
+- **Necromancy** makes the caster a criminal; see [[magic/dark-practice]].
+- **Teaching it:** the game should clearly teach crime, death and the step out of protected land, so that not knowing the rules is never the main way to lose.
+
+== words
+Nov 12, 2026 | "Yes, but it's a crime (Recommended)" | on poisoning food or drink
+
+== open
+How long a Dark Grey mark lasts. | Not set.

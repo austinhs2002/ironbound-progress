@@ -1,0 +1,32 @@
+title: Bows and crossbows
+icon: 🏹
+status: decided
+note: not in the game yet; how aiming and arrows work is not designed
+order: 120
+updated: 2026-11-10
+authority: stat-formulas > Smaller rules
+authority: weapons-report > 4. How it would work
+authority: spec-actions > Physical combat
+authority: creatures > 5. Mounts
+
+== summary
+Bows are meant for war and for hunting, with the strength of the bow's draw setting how hard its arrows hit. Your own Strength bonus and height add nothing to an arrow. The crossbow is to arrive with the work that makes bows shoot. You aim yourself: nothing locks on to a target for you.
+
+== facts
+no | target lock and no guaranteed hit
+no | Strength bonus or height on an arrow
+third | the crossbow's place among the new weapon families
+
+== detail
+- **Arrow damage** comes from the bow's draw strength, which is also the bow's Strength rating (decided Nov 7).
+- **Crossbow:** third in line among the new weapon families (decided Nov 9).
+- **Archery** is a proposed skill, with a smaller proposed skill under it for steadiness. No target lock and no guaranteed hit.
+- **From the saddle** a bow works; on a flying mount it does not. See [[creatures/riding]] and [[creatures/flying]].
+- **Not designed:** shooting itself: how arrows travel, where they hit, and arrows as items.
+- **In the installed game** there is no bow and nothing that shoots.
+
+== words
+Nov 7, 2026 | "The bows strength draw sets arrow damage,correct, strength daage bonus doesn't apply (nor does height)."
+
+== open
+How aiming, arrow flight and ammunition work. | Not designed.

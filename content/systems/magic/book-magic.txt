@@ -1,0 +1,25 @@
+title: Book magic: how everyone casts
+icon: 📖
+status: decided
+order: 10
+updated: 2026-11-10
+authority: magic-outline > 1. Book magic
+
+== summary
+All magic starts from a spellbook and a stone held as a focus. A caster readies a few spells and the rest stay in the book. Every cast is aimed by hand, takes a visible moment to wind up, slows the caster, and breaks if they are hit. Bigger spells take longer. Fighters who never study magic can still buy it, as one-use spell slates.
+
+== facts
+0 | points it costs to learn a spell
+one-use | spell slates, for fighters who never study magic
+off hand | where the stone focus is held
+
+== detail
+| | |
+|---|---|
+| **The developer's own choices** | This is how magic is normally done, and it is a weak progression. Aimed, never tab-targeted. A cast is a readable wind-up: gesture and glow, the caster slowed, a hit breaks it, bigger spells take longer. No hitscan for low or easy spells. The focus is a stone, and better stones help. |
+| **Filled in and accepted with the outline** | The focus is held in the off hand and the book is carried. A few spells are readied at rest; the rest stay in the book until re-readied. Spells are found, bought or copied into the book. Learning a spell costs no points; being *able* to cast it depends on the casting abilities. Mages can inscribe **spell slates**: one-use spells anyone can break to cast, weakly. |
+
+Spells learned stay recorded as knowledge through any change of path.
+
+== words
+Nov 10, 2026 | "I like this, put it in." | accepting the outline as a whole

@@ -1,0 +1,53 @@
+title: Changing attributes with town trainers
+icon: 🎓
+status: decided
+note: not in the game: today you change attributes by editing your character
+order: 130
+updated: 2026-11-09
+authority: growth > 2. Changing attributes
+authority: growth > 4. Restoring remembered skill
+authority: progression-decisions > Progression
+
+== summary
+Your attributes do not grow by doing things; you shift them with trainers in town. Each trainer raises only their own attribute, one point an hour even while you are logged out, and takes the points from one you have marked to go down. A week away can rebuild a character.
+
+== facts
+1 an hour | point shifted by a trainer, even logged out
+10 | the lowest an attribute can be lowered to
+10 an hour | skill points won back from a trainer
+10 hours | to win back a fully lowered skill of 100
+
+== detail
+**Trainers**
+
+| Attribute | Where |
+|---|---|
+| Strength | Training yard |
+| Dexterity | Fencing hall |
+| Constitution | Gym |
+| Intelligence | Library |
+| Wisdom | Church |
+| Psyche | Hermit's hut |
+
+- Talk to the trainer and accept.
+- **One point an hour, with no limit** on how many. Each raises the trainer's attribute by 1 and lowers one marked − by 1, never below 10. Nothing fades by itself.
+- **The clock runs** while your character stays in that trainer's town area, logged in or out. Logging out never stops it.
+- **It stops** when you leave the area, apply the change on your character screen, or the attribute reaches its limit or nothing marked − is left above 10. Hours that cannot be used are not saved up.
+- **Points not yet applied** stay with you when you leave. Starting with a different trainer loses them.
+- **Marks:** + , − or \* beside each attribute, all starting on \* (held), so nothing falls unless you choose it.
+- **Pool:** unspent points show below the attributes as "Pool (0)", so nearly everyone reads 0, and anyone whose points were wrongly handed out would see it.
+- **Applying** works out all your other numbers at once. Health above the new maximum is trimmed, never harmed, nothing is taken off, and the load rules apply if anything is now over capacity. The same checks as at creation apply.
+- Existing characters keep what they chose, all marked \*, and train the same way.
+
+**Winning back skills.** You can spend trainer time on skills you lowered, in place of attributes, at a trainer for one of the skill's attributes (Blocking, tied to Strength and Dexterity, works at either). The character remembers the highest point a book ever took each skill, and trainer time brings it back toward that mark at **10 skill points an hour**: a fully lowered skill of 100 takes 10 hours. A new book is still the faster way ([[stats/skill-books]]).
+
+**In the installed game** (going by its code): there are no trainers. You change attributes by choosing "Edit character" and spending the pool again, with no lockout. See [[peoples/creator]].
+
+== words
+Nov 9, 2026 | "real time actions have been used in games, and most players seem to agree. It's just a stupid chore they manage while they play. We will steer away from that." | on growing attributes by doing things
+Nov 9, 2026 | "More touching grass in real life, less touching grass in game." | on training with no limit while away
+Nov 9, 2026 | "Yes, 10 an hour" | on winning back lowered skill with trainer time
+Nov 9, 2026 | "yes, as long as we're adopting the system I did decided on" | on switching off growth by use and building town trainers and skill books
+
+== history
+- **Nov 8, replaced Nov 9:** attributes would grow as you used them and shrink if you allowed it, with lists of actions and rates.

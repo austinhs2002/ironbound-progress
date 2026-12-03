@@ -1,0 +1,31 @@
+title: What a character works toward
+icon: 🧭
+status: decided
+note: a direction, not numbers; not in the game as a system
+order: 180
+updated: 2026-11-23
+authority: gameplay-decisions > 2026-11-23: mechanics review answers
+
+== summary
+A new character is a grown person who has always lived in this world, with full attribute potential from the start. Progress is meant to be about settling in, getting into places and learning where things lie, much more than about filling a purse. A player who is poor at fighting still has a full game.
+
+== facts
+full | attribute potential from the start
+no | starting trade for a new character
+week 2 | a house is fine
+1,000 | action points, after which progress is about setting up
+
+== detail
+- **Full attributes at creation.** A character has its whole attribute potential when made. That does not count anything gear might add later; gear may raise attributes mildly on top. This is the main change from Mortal Online 2 that the developer named.
+- **No starting trade.** A new character has no professions and finds them by adventuring; the rest of the skills stay as designed ([[stats/skills]]).
+- **A house in the second week is fine.** Houses are not held back behind standing or time.
+- **After the 1,000 action points,** progress is about setting up (a house, production, a working system of your own), getting access (to institutions and characters who open up) and knowledge (where fortunes, dragons and adventure lie, from friends or characters the game runs). The trades are meant as light simulators that work together, such as farming and fishing. It is not a rising income. This paragraph is how the developer's words below were read.
+
+== words
+Nov 23, 2026 | "3 months in, I'm hoping they're filling very confident even after finding out they are the worst combat player in the game, and the game gave them room to set up house, production, and system, to bring good back." | on a player three months in
+Nov 23, 2026 | "It should be far less coin growth accelerated for a player, and more about unlocking access, institution, NPC (eventually decision AI driven) things, gaining player friends who may tell them, or NPC who may tell them where fortunes, dragons, and adventure lay."
+Nov 23, 2026 | "My ideas is that a week 2 player should feel like they're a character in the setting (presumably an adult) that was always in the world." | on whether a house so early is a problem
+Nov 23, 2026 | "The major deviation here I am making from Mortal Online 2 is that full attribute point is met upon creation (without like gear or jewelery or weird character point bonuses pages)"
+
+== history
+- An earlier planning line had creation give about 95% of eventual attributes, with small gains later.

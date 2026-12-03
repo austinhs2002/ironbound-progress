@@ -1,0 +1,89 @@
+title: Dragon gear
+icon: 🐉
+status: decided
+note: not in the game yet
+order: 90
+updated: 2026-11-11
+authority: materials > Agreed
+authority: dragons-proposal > D1. What each part makes
+authority: dragons-proposal > D2. Numbers
+authority: dragons-proposal > D3. How the dragons differ
+authority: dragons-proposal > D4. Getting an elemental dragon home
+authority: dragons-proposal > D8. Haul and repair
+
+== summary
+Gear made from the coloured dragons is among the very best, sitting between steel and mythril, and it needs no padding underneath. All six colours are equally strong, and each wards its own element while its teeth carry that element into a hit. Dragon gear can be looted like any other gear.
+
+== facts
+58 / 42 / 54 | dragon scale protection: slashing, blunt, piercing
+about 13 kg | a full set of dragon scale, against 25 kg for steel
+1.10 | a dragon tooth's edge quality, against steel's 1.00
+about 6 | armour sets from one elemental dragon
+42 | sections cut from a 5,000 kg dragon
+
+== detail
+What each kind of dragon gives, shed scales and their weekly limit, and the curse are in [[creatures/dragon-rewards]]. This page is about the gear.
+
+**What each part makes**
+
+| Part | Makes | Real basis |
+|---|---|---|
+| Scales | Scale armour and shields | Real scale armour was overlapping plates on a backing |
+| Hide (belly and joint skin) | The best leather: soft armour, and quiet boot and glove parts that keep their benefits | Crocodile belly leather, the toughest real leather that still flexes |
+| Bone | Bows and weapon hafts, not armour | Real composite bows are horn, sinew and wood |
+| Teeth and claws | Daggers, spearheads, arrowheads, and one-handed swords from the largest fangs | Real shark-tooth swords |
+
+**Numbers** (slashing / blunt / piercing protection)
+
+| Material | Protection | Hardness | Full set | Needs padding? |
+|---|---|---:|---:|---|
+| Leather | 20 / 10 / 15 | 2.5 | 6 kg | no |
+| Elemental dragon hide | 32 / 16 / 26 | 5 | 7 kg | no |
+| Steel | 43 / 35 / 40 | 10 | 25 kg | yes |
+| Elemental dragon scale | 58 / 42 / 54 | 12 | about 13 kg | no |
+| Divine shed scale | 58 / 42 / 54 | 12 | about 13 kg | no |
+| Mythril | 80 / 60 / 78 | 16 | 15 kg | yes |
+
+| Weapon edge | Edge quality | Weight | Hardness |
+|---|---:|---:|---:|
+| Steel | 1.00 | 1.0 times | 10 |
+| Elemental dragon tooth | 1.10 | 0.85 times | 12 |
+
+**The six colours** share the same numbers and differ only by element:
+
+| Dragon | Armour wards | A tooth weapon's hit |
+|---|---|---|
+| Red (fire) | fire | burns: a little damage over a few seconds |
+| Blue (water) | water magic; the wearer holds their breath longer | soaks: the target's stamina refills slower for a short while |
+| Green (forest, venom) | poison | venom: damage over time |
+| White (frost) | cold | chills: the target is slowed for a short while |
+| Black (rot) | rot and disease | rot: the target heals slower for a short while |
+| Yellow (storm) | lightning | shock: interrupts a spell being cast |
+
+The wards wait until magic has kinds of elemental damage. Until then elemental armour is plain peak scale, and the tooth effects are the part that can work.
+
+**Divine shed scales** cannot be smelted into their metal, so they never become coin. Each keeps one property from its dragon: Iron lasts one and a half times as long; Copper mends itself out of combat; Silver wards against the undead and necromancy; Gold never weakens from water or weather and wards against Enchantment and Illusion; Platinum has a small ward against every school of magic; Mythril gives no casting penalty for a helm or gloves. A full set can mix them piece by piece. These properties were put forward with the shared colour numbers and were not objected to; they have not been confirmed one by one.
+
+**Getting an elemental dragon home** (decided Nov 11): after it is cut into sections of up to 120 kg (about 60 seconds each, with a saw or axe), each section is either skinned in the lair, about 20 seconds more for half its share in pieces light enough for a pack, or hauled whole to a butcher's table for its full share by dragging, mount or wagon. For a 5,000 kg dragon, which makes 42 sections:
+
+| Who is cutting | Cutting all 42 | Cutting and skinning all 42 |
+|---|---|---|
+| 1 player with a saw | 42 minutes | 56 minutes |
+| 4 players | about 11 minutes | 14 minutes |
+| 8 players | about 5 minutes | 7 minutes |
+
+By the design's arithmetic, four players who stay 5 minutes cut and skin about 15 sections and leave with about a sixth of the full worth. A group that holds the lair and runs a caravan takes it all.
+
+**Haul and repair** (decided Nov 11):
+
+- With every section at a table, one elemental dragon gives scales for about 6 armour sets, hide for about 4, teeth for about 8 edges and bone for about 4 bows, spread evenly over its sections.
+- With only the coloured dragons giving parts, that is a few dozen full sets a week across the whole world at the most.
+- Elemental gear is repaired only with more material from a dragon of the same colour.
+- Shed-scale gear is repaired by visiting a divine dragon of that kind that will receive you, as a small free favour. Copper pieces also mend themselves.
+
+== words
+Nov 11, 2026 | "Equal to elemental" | on how strong divine shed scale is
+
+== history
+- Nov 11: a first version had the coloured dragons give attack and the metal dragons defence. Later the same day the coloured dragons became the source of the peak dragon gear.
+- Nov 11: shed scale was first proposed a step below elemental scale, at 52 / 38 / 48. A stronger Platinum scale was also withdrawn.

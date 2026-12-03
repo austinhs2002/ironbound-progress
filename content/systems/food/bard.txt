@@ -1,0 +1,27 @@
+title: The bard's slot
+icon: 🎻
+status: ingame
+note: going by the installed code; how players make music is not designed yet
+order: 160
+updated: 2026-11-12
+authority: food > Settled (continued)
+authority: food-decisions > Food and drink
+
+== summary
+Every tavern has a bard who comes to play in the evening, but a player who gets there first can take the stage. If a player starts playing in the window before the bard arrives, the bard stays away that evening.
+
+== facts
+19:00 to 23:00 | when the bard plays
+from 17:00 | when a player can claim the slot
+
+== detail
+- Each tavern has an evening NPC bard.
+- In a window before the bard arrives, a player can step in and start playing. Then the NPC bard does not come that evening.
+
+**In the installed game** (going by its code): the bard plays from 19:00 to 23:00 in-game time, and a player can claim the slot from 17:00.
+
+== words
+Nov 12, 2026 | "Every Tavern has an NPC that comes to be the bard, but a reasonable window (presuming an ingame day happens more rapidly than an IRL day) a player can step in and begin that before the NPC comes, prohibiting the NPC from coming in to play bard."
+
+== open
+How players make music themselves: instruments and tunes. | Still to be designed.

@@ -1,0 +1,25 @@
+title: Mashi
+icon: ⛩️
+status: decided
+note: partly in the game: can be created; their land is not built
+order: 70
+updated: 2026-10-13
+authority: spec-peoples
+
+== summary
+The Mashi are a sea-going human people of the Mashan Empire, whose capital Guojing stands by the ocean near the lively fishing town of Gohyang. Their older city, also called Mashi, is built tight against the mountains facing the sea. They have since spread toward the steppes. You can play one today, though their land is not built yet.
+
+== facts
+Mashan Empire | their state
+Guojing | the capital, by the ocean
+Gohyang | lively fishing town near the capital
+Mashi | older city, built tight against the mountains
+Yes | you can play one today, though their land is not built
+
+== detail
+- **State:** the Mashan Empire. **Capital:** Guojing. **Sister town:** Gohyang. **Older cultural city:** Mashi.
+- **Old Mashi** is densely built against mountains, facing the ocean. It is where the people's culture comes from today, even if older origins lie elsewhere. The creation card in the installed game says the Mashi began as fisherfolk of that mountain coast.
+- **Guojing and Gohyang** were settled later. Both reach the ocean and are fairly close together, with open land linking them. Mashi lies farther off on the same land, with a long journey between the settlements. Guojing's wider surrounding land helped it become the capital.
+- **Roads:** travel is substantial; roads can end and then resume.
+- **History** (as the card tells it): far from the great human contests, they helped the Yurtan expand when the old order broke.
+- **In the installed game** (going by its code): Mashi can be created. Their homeland is not in the game.

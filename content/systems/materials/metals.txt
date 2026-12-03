@@ -1,0 +1,47 @@
+title: Metals and alloys
+icon: 🔩
+status: proposed
+note: the ore sources are decided, but this list and its mixes are not confirmed
+order: 70
+updated: 2026-11-23
+authority: materials > P3. Metals and alloys
+authority: materials > P7. What the first proposal left out
+
+== summary
+The metals are copper, tin, bronze, iron, steel, silver and gold, with tungsteel, chromium steel and mythril beyond them. Steel is the common level of gear and probably near the top. A metal is the same material whether it is a coin, an ingot, a ring or a sword.
+
+== facts
+proposed | not decided yet
+9 to 1 | copper to tin in bronze
+5% | tungsten in tungsteel
+6 / 8 / 10 / 16 | hardness of bronze, iron, steel, mythril
+
+== detail
+| Metal | From | Real basis | Where it fits |
+|---|---|---|---|
+| Copper | Malachite (Basalt) | The first metal people smelted | bronze, coin |
+| Tin | Tinstone (Granite) | Bronze's rare ingredient | bronze |
+| **Bronze** | 9 copper to 1 tin | Close to the real classic mix | bronze gear (hardness 6) |
+| Iron | Hematite (Granite), charcoal, limestone | Early bloomery iron | iron gear (hardness 8) |
+| **Steel** | iron and charcoal, worked longer | Carbon from charcoal hardens iron | the common top (hardness 10) |
+| [[materials/tungsteel\|Tungsteel]] | steel with 5% tungsten (Waterstone) | Real tool steels carry a few percent tungsten | the next step up |
+| Chromium steel | steel and chromium (Chromite, from Soapstone) | An ancient "stainless" idea | later, with no numbers yet |
+| Silver | Galena (Limestone) | Most real silver came from galena | coin, jewellery |
+| Gold | nuggets in Granite | Gold in quartz veins | coin, jewellery |
+| [[materials/mythril\|Mythril]] | not decided | The one metal that is not real | top armour (hardness 16) |
+
+The settled gear materials are bone, bronze, iron, steel and mythril, with steel the common level. Flake (knapped stone) was named for gear too, and has since been dropped as armour.
+
+**Coin and metal** (intended): the metal in a coin is the same metal as in gear, and coin can be melted down, at a loss. How the coins work is in [[inventory/money]].
+
+**Gold against silver (proposed):** as first worked out, an hour of mining gives 0.18 kg of gold or 0.36 kg of silver, so silver is only twice as plentiful, where history ran ten to fifteen times. The suggestion is to raise silver to 0.25 kg from each kg of galena (1.8 kg an hour, ten times the gold) rather than make gold rarer.
+
+**Regional variants** (a richer pocket of some rock) are left until there are regions beyond Tarania. Tiers and variants are meant to create preferences and trade, with no single one that everybody must have.
+
+**In the installed game** (going by its code): iron, tin, silver and steel can be made; copper and bronze cannot.
+
+How armour of each metal looks and which form suits it is in [[armour/materials-forms]].
+
+== open
+Is silver ten times as plentiful as gold? | Yes.
+Does tungsten ore keep the name "Waterstone"? A real waterstone is a sharpening stone, which is close to slate's job. | Keep it; it is the developer's name. "Wolfram" is the alternative.

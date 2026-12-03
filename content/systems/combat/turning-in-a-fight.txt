@@ -1,0 +1,45 @@
+title: Turning in a fight: the body commits, the head stays free
+icon: 🔄
+status: ingame
+note: going by the installed code; all values are starting points, quick to tune
+order: 30
+updated: 2026-11-03
+authority: gameplay-decisions > Combat
+
+== summary
+While you attack, your body can only turn so fast, but your head is free to look around. The strike goes where your body faces, not where you are looking. A swing cannot be reversed by whipping the camera the other way.
+
+== facts
+about ±70° | how far your head can look from your torso
+3600°/s | turn limit when not attacking
+about 150°/s | turn limit holding a full strike
+about 45°/s | turn limit swinging against the turn
+about 0.3 s | for turning to return to normal after a swing
+
+== detail
+**Rules (decided Nov 3):**
+
+1. While attacking, the head looks freely within about ±70° of the torso; the strike goes where the torso faces.
+2. A released swing's arc is locked to the torso: turning the torso bends it slightly, turning the camera does not.
+3. The torso's turn limit eases by phase, as below.
+4. During the swing the limit depends on direction.
+5. The look of the windup comes from the body, each attack with its own pose; looking up or down adds only about ±20° of aim.
+6. Each weapon has its own turn-weight multiplier, so a heavier weapon can turn more slowly.
+
+| When | Turn limit |
+|---|---:|
+| Not attacking | 3600°/s (effectively free) |
+| Early in the windup | about 360°/s |
+| As the charge commits (about half charge) | down to about 180°/s |
+| Holding a full strike, and in a parry bind | about 150°/s |
+| Swinging, turning with the swing | about 120°/s |
+| Swinging, turning against it | about 45°/s |
+| After the swing | back to normal over about 0.3 s |
+
+**In the installed game** (going by its code): these limits and the free head within 70°. The per-weapon multiplier is built, and all six weapon families are set to 1.
+
+Carried weight caps turning too, and the lower of the two limits applies; see [[armour/turning-swimming]]. Turning costs no stamina and does not depend on your people or any skill. A mount's turning is in [[creatures/riding]].
+
+== words
+Nov 3, 2026 | "we can retain our turn rate, generally, but limit it when swinging, and limit it when holding" | the starting point
+Nov 3, 2026 | "Let's make that the goal" | on the design where the body commits and the head stays free

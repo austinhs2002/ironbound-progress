@@ -1,0 +1,34 @@
+title: The title screen and getting in
+icon: 🚪
+status: decided
+note: partly in the game: the title screen and the choices before entering. Some smaller points and the creator's step order were not checked
+order: 20
+updated: 2026-11-15
+authority: ui-decisions > 2026-11-15
+authority: ui-decisions > Play-tests, UI and bundles
+
+== summary
+The game opens on a title menu with Play, Settings, Credits and Quit, and the opening menu's look is to be kept. Before entering the world a player creates a character, edits the one they have, or plays without one. A character can be taken back into the creator and changed, with no lockout for now.
+
+== facts
+1 | character per account for now
+no | lockout on changing your character
+Back left | with Next on the right in the creator
+
+== detail
+**In the installed game** (going by its code): Play, Settings, Credits and Quit with the small line "Early development build", then sign-in, then "Create your character", "Edit character" or "Play without a character", and "Enter River Yard". One account has one character for now. Editing keeps your belongings and your place in the world.
+
+**Asked for on Nov 15:**
+
+- Keep the opening menu's look.
+- Fix the clipped game title.
+- Remove the message saying the Epic quality was selected; the quality itself is unchanged.
+- Keep the small development-build text.
+- Windows stay movable and independent on this screen too.
+
+**The creator's screens** (Nov 9): the steps are ordered so that no later choice silently changes an earlier one: people, then face and look, then age and body, then attributes, then name and a final summary. A summary page comes before creating, and Back reaches every step. Back sits on the left and Next on the right. This order was the default taken on the developer's complaint about it, and whether the installed creator follows it exactly was not checked.
+
+== words
+Nov 15, 2026 | "The opening menu UI is amazing looking"
+Nov 9, 2026 | "Next should be after back. I keep veering my cursor toward (back) when I want to go next."
+Nov 9, 2026 | "developer, me, and also initial steam build should have this creator still available to re-enter like prior builds. No lockout. We're going to keep it for a while."

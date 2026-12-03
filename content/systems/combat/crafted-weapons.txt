@@ -1,0 +1,77 @@
+title: Weapon weight, material and Strength ratings
+icon: 🔨
+status: decided
+note: partly in the game: using a weapon below its Strength rating costs more stamina, but players only hold the one longsword. Weapons cannot be crafted yet
+order: 90
+also-in: stats, materials
+updated: 2026-11-09
+authority: stat-formulas > Crafted weapons
+authority: stat-formulas > Smaller rules
+authority: armour-decisions > Armour, weapons and items
+
+== summary
+The metal or stone a smith puts into a weapon sets its weight, and the weight sets how hard it is to use, how much stamina it costs and how fast it swings. More weight means more blunt force, while a better material mostly sharpens the cuts and thrusts. Each weapon has a Strength rating: below it you can still swing, but every use of that weapon costs far more stamina. Axes swing and recover more slowly than swords, and hammers more slowly still.
+
+== facts
+80% | of the smith's material ends up in the blade or head
+75% to 130% | the amount of material a smith can use
+25 × | swing weight gives the Strength rating
+63 | Strength rating of a standard steel longsword
+x2 to x5 | stamina costs when you are below the rating
+
+== detail
+1. **Material to weight.** 80% of what the smith puts in ends up in the blade or head, plus the family's fixed grip, guard or haft. A slider lets the smith use 75% to 130% of the family's usual amount.
+2. **Swing weight** = weight × balance. Balance is how far the weight sits from the hands: 1.0 for daggers and swords, 0.9 for the spear, 1.25 for the axe, 1.4 for the hammer.
+3. **Strength rating** = 25 × swing weight, rounded. **Stamina a swing** = 4 + 2.4 × swing weight, before any shortfall ([[stats/strength-rating]]).
+4. **Speed:** swing time × the square root of (weight ÷ the family's usual steel weight). On top, axes take ×1.15 and hammers ×1.30 on the wind-up, the swing and the recovery.
+5. **Weight gives blunt; material gives slash and pierce.** Blunt = the family's blunt × (weight ÷ usual weight), whatever it is made of. Slash and pierce = the family's figure × the material's edge × the square root of (weight ÷ usual weight).
+6. **Materials.** Steel is the common top.
+
+| Material | Edge | Weight |
+|---|---:|---:|
+| Steel | 1.00 | 1.0× |
+| Iron | 0.92 | 1.05× |
+| Bronze | 0.82 | 1.1× |
+| Stone | 0.65 | 1.25× |
+| Bone | 0.70 | 0.8× |
+
+A note, not a rule yet: rarer materials, such as an ancient stainless steel, could have a better edge than steel, or weigh less for the same edge.
+
+**Standard steel weapons:**
+
+| Weapon | Steel put in | Weight | Strength rating | Stamina a swing | Swing time |
+|---|---:|---:|---:|---:|---:|
+| Dagger | 0.37 kg | 0.4 kg | 10 | 5.0 | ×1.00 |
+| Shortsword | 1.25 kg | 1.2 kg | 30 | 6.9 | ×1.00 |
+| Spear | 0.75 kg | 2.0 kg | 45 | 8.3 | ×1.00 |
+| Longsword | 2.75 kg | 2.5 kg | 63 | 10.0 | ×1.00 |
+| Two-handed axe | 2.00 kg | 2.4 kg | 75 | 11.2 | ×1.15 |
+| Warhammer | 2.00 kg | 2.4 kg | 84 | 12.1 | ×1.30 |
+
+Against the longsword's 0.55 s wind-up and 0.50 s swing at the time of the design, the axe winds up in 0.63 s and swings in 0.57 s, and the hammer in 0.72 s and 0.65 s; recovery stretches the same way.
+
+**The longsword in different makes:**
+
+| Version | Weight | Rating | Stamina | Swing time | Cut: slash + blunt | Thrust | Cut on armour |
+|---|---:|---:|---:|---:|---|---:|---:|
+| Bone, standard | 2.06 kg | 52 | 8.9 | ×0.91 | 34 + 4.9 = 39 | 34 | 28 |
+| Stone, standard | 3.05 kg | 76 | 11.3 | ×1.10 | 39 + 7.3 = 46 | 39 | 33 |
+| Bronze, standard | 2.72 kg | 68 | 10.5 | ×1.04 | 46 + 6.5 = 53 | 46 | 38 |
+| Iron, standard | 2.61 kg | 65 | 10.3 | ×1.02 | 51 + 6.3 = 57 | 51 | 41 |
+| Steel, standard | 2.50 kg | 63 | 10.0 | ×1.00 | 54 + 6.0 = 60 | 54 | 43 |
+| Steel, 75% material | 1.95 kg | 49 | 8.7 | ×0.88 | 48 + 4.7 = 52 | 48 | 37 |
+| Steel, 130% material | 3.16 kg | 79 | 11.6 | ×1.12 | 61 + 7.6 = 68 | 61 | 49 |
+
+(On Nov 9 swords were set to start at bronze, so the bone and stone rows show the rule rather than swords that will be made.)
+
+**Hammers follow weight, not material:** a stone hammer is heavier, so it hits harder (75 blunt against steel's 64), but it asks for 98 Strength and swings ×1.40. A steel smith using 130% material gets about the same. What sets them apart is how long they last and what they cost.
+
+**Below the Strength rating** every stamina cost of the weapon rises, from double to five times; see [[stats/strength-rating]].
+
+== words
+Nov 7, 2026 | "axes should swing slower and recover slower, hammers even slower and recover slower. stamina draw should be related to weapon strength, and also both directly related to how heavy the weapon is, and that relates to how much material is input to make the weapon at a crafting table"
+Nov 7, 2026 | "we can accept Steel as the common level, and probably near the top"
+Nov 7, 2026 | "let's tie weight to how much blunt we get… whereas slash and pierce really experience more gains through material type"
+Nov 7, 2026 | "Just a note, not a rule to gain yet" | on rarer materials that could beat steel
+Nov 7, 2026 | "start the penalty high. directly at x2 1 strength under, up to x5. This makes the weapons unusable at those ratings, and is what we want"
+Nov 7, 2026 | "every stamina cost. They have to hold it up to charg swing feint stuff"

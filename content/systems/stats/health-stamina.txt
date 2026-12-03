@@ -1,0 +1,25 @@
+title: Health and stamina
+icon: ❤️
+status: ingame
+order: 20
+updated: 2026-11-07
+authority: stat-formulas > Agreed
+
+== summary
+Constitution gives you most of your health and stamina, and Strength and Dexterity add to stamina. Height and build change your health too. Left unharmed for ten seconds, your health starts to come back, while stamina returns at a steady pace for everyone.
+
+== facts
+10 seconds | unharmed before health starts to return
+0.5% | of greatest health back each second
+9 a second | stamina coming back, flat for everyone
+110 | stamina of the reference character
+
+== detail
+- **Health** = `80 + 0.8 × (CON + two thirds of h) + build health`, where h is (height in cm − 150) ÷ 2. Build health is in [[peoples/height-and-build]].
+- **Stamina** = `50 + 0.3 × (CON + STR/2 + DEX/2)`. The reference character has 110.
+- **Health coming back:** 0.5% of your greatest health each second, after 10 seconds without taking damage.
+- **Stamina coming back:** a flat 9 a second.
+- **In the installed game** (going by its code): these formulas apply to a created character. Stamina starts coming back after 0.75 seconds. Food and hard work also move your health and stamina ceilings.
+
+== words
+Nov 7, 2026 | "agreed." | to the health formula, the stamina formula and health regeneration, each asked in turn

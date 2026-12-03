@@ -1,0 +1,28 @@
+title: Food in the pack
+icon: 🍞
+status: decided
+note: partly in the game: spoiling, the slower rate in storage and the hint
+order: 80
+updated: 2026-11-12
+authority: food
+
+== summary
+All food goes off over real days, and a bank, cellar or cold place slows that a lot. Food you are carrying pauses when you log out and has the same time left when you return. In your pack, food shows only a hint of how good it is; eating it tells you.
+
+== facts
+doubled | how long food lasts in storage
+3/4 | of its life gone: a food smells a little off
+2 | slots per kg of food
+
+== detail
+**In the installed game** (going by its code): food spoils on real days, and storage doubles the time it lasts. Past three quarters of its life, the hint on a food in your hand turns to "smells a little off". **Not checked:** the pause while you are logged out. See the food chapter for cooking and shelf lives.
+
+- **Everything spoils, slower in storage:** all food goes off over real days; a bank, cellar or cold place slows it a lot. A reading still to confirm with numbers: preserved foods (salted, smoked, dried, bread, cheese, ale) still spoil, only more slowly.
+- **Pack food pauses with you:** food in your pack or on your mount leaves the world with you. Food in a bank, chest or on the ground keeps spoiling.
+- **Quality is sensed in hand:** a menu or broker shows the quality word (plain, good, fine, masterwork) with the maker; in the pack the item shows only a hinting description ("a rich, fragrant stew" against "a thin stew").
+- Food takes room at the flesh tier, 2 slots per kg. See [[inventory/slots]].
+
+== words
+Nov 12, 2026 | "Spoils, but slower in storage" | chosen over a default where preserved food keeps
+Nov 12, 2026 | "Pack food pauses with you (Recommended)"
+Nov 12, 2026 | "Shown on menu, sensed in hand (Recommended)"

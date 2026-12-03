@@ -1,0 +1,28 @@
+title: Brewing
+icon: 🍺
+status: decided
+note: partly in the game: brewing at a barrel and a still, with real waiting
+order: 100
+updated: 2026-11-12
+authority: food > Settled (continued)
+authority: food-decisions > Food and drink
+
+== summary
+Brewing is its own skill, learned from books, and good drink takes real time to make. You need grain, honey or grapes, water, a barrel or vat, and patience: ale ferments over hours, wine over days, and spirits need a still. Better skill and ingredients make stronger, finer drink that sells for more.
+
+== facts
+3 hours | for ale to ferment
+12 hours | for mead to ferment
+48 hours | for wine to ferment
+real hours | fermenting goes on while you are offline
+
+== detail
+- A profession skill from books, apart from [[food/cooking|cooking]].
+- **Needs:** grain, honey or grapes, water, a barrel or vat, and time.
+- **Time:** ale over real hours, wine over days; spirits need a still.
+- **Better skill and ingredients** make stronger, finer drink that sells higher.
+
+**In the installed game** (going by its code): you brew ale, mead, kumis (fermented mare's milk), wine and spirits at a barrel and a still. Fermenting runs in real hours whether you are online or not: ale 3 hours, mead 12 hours, wine 48 hours. Whether skill and ingredients make a finer drink was not checked.
+
+== words
+Nov 12, 2026 | "Separate Brewing skill, real waiting (Recommended)"

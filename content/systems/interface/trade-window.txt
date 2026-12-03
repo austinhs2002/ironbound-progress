@@ -1,0 +1,21 @@
+title: The trade window
+icon: 🤝
+status: proposed
+note: trading between players is in the game; the seals and notices are a proposal and were not confirmed in it
+order: 100
+updated: 2026-11-09
+authority: ui-design > 6. Layout system
+
+== summary
+Trading with another player opens a window, and the swap happens only when both of you confirm. In the proposed look, each side gets a wax seal that stays empty until that side confirms. A banner would say when the other person changed the offer, so that both confirm again.
+
+== facts
+proposed | not decided yet
+2 | wax seals in the proposed look, one per side
+amber | the banner when an offer changes
+cancels | what closing the panel does to a trade
+
+== detail
+**In the installed game** (going by its code): look at a player and press the use key to offer a trade. The swap happens only when both confirm, and closing the panel cancels it.
+
+**Proposed** (same rules and buttons): two seals, an amber banner when an offer changes, and a result line that says what was traded.

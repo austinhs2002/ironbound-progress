@@ -1,0 +1,32 @@
+title: Light, darkness, haze and night
+icon: 🌙
+status: decided
+note: build state not checked; the amount of haze and the night mood are still to be worked out
+order: 290
+updated: 2026-11-20
+authority: world-look > 2026-11-16: less haze
+authority: world-look > 2026-11-15
+authority: world-look > 2026-11-20: a night mood
+
+== summary
+Going under a tree or indoors should not make your whole view go darker; instead the eye should adapt, with the inside looking normal and the outdoors, seen through a doorway, looking brighter. You should be able to see far, with less haze. A night mood of torchlight, fog and smoke is wanted eventually.
+
+== facts
+no | darkening of your view under trees or indoors
+to be picked | how much haze there is
+
+== detail
+- **No darkening of your view** under a canopy, indoors or under cover, anywhere in the game.
+- **The darker shading under tree crowns** is removed. The warmer ground colour under trees is a separate effect and stays unless said otherwise.
+- **Haze:** the view should reach farther. The haze was judged under a fixed midday sun and reads too dense under a low or missing sun.
+- **Night:** torchlit streets, lit windows, night fog and smoke. A look goal, not yet designed; it must fit the no-darkening rule and the haze.
+
+== words
+Nov 18, 2026 | "generally darkening seems unimmersive. I've never seen a dark room, gone into it, and in real life, saw things become darker in general. It's counter intuitive because in fact outside generally becomes brighter from the visual perspective. And in fact, the outside appears to dim in the effect" | darkening indoors and under cover
+Nov 16, 2026 | "Let's increase range of view (so less haze)." | haze
+Nov 16, 2026 | "I suspect the 'below canopy' darkening is unimmersive. It would be too intensive to figure out when it is appropriate and when it is not. It seems to just pop in and out of existence in wild places. Let's remove it from the game" | the shading under trees
+Nov 20, 2026 | "we really want to eventually emerge the effect from the night torch stuff" | a night mood
+
+== open
+How much haze | To be picked
+How the night mood looks | Comes back as a look choice when taken up

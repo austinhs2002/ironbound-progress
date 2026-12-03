@@ -1,0 +1,21 @@
+title: The conversation window
+icon: 🗨️
+status: proposed
+note: not in the game; meant for when characters speak
+order: 30
+updated: 2026-11-09
+authority: ui-design > 6. Layout system
+
+== summary
+For when characters speak, the proposal is a band across the bottom of the screen that leaves the world in view. It shows the speaker's name, what they say in a book-like style, and numbered answers. You pick an answer with a number key, or press Esc to leave.
+
+== facts
+proposed | not decided yet
+1 to 4 | numbered answers
+Esc | leaves the conversation
+none | conversation window today; shops open directly
+
+== detail
+- Answers are numbered 1 to 4.
+- Today there is no conversation window: using a shopkeeper opens a shop or storage window directly.
+- How numbered answers fit with typing freely to a character is not settled; see [[npcs/talking]].

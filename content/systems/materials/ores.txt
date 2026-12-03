@@ -1,0 +1,59 @@
+title: Where metal comes from
+icon: 🪨
+status: decided
+note: partly in the game: Granite and Limestone can be crushed to ore; there is no Basalt to mine, so no copper
+order: 50
+updated: 2026-11-23
+authority: materials > Agreed
+authority: materials > P2. What each rock gives at the extractor
+
+== summary
+Metal comes out of common rock: Granite, Basalt and Limestone each hold different ores. Because bronze needs copper from Basalt and tin from Granite, it is the first reason to haul and trade. Which rock you find where depends on the region.
+
+== facts
+10 kg | hematite from 100 kg of Granite (proposed)
+8 kg | malachite from 100 kg of Basalt (proposed)
+0.05 kg | gold from 100 kg of Granite (proposed)
+no | ore taken from Sandstone, Slate, Pumice or Obsidian
+no | job for lead, so it is not an item
+
+== detail
+**Decided** (Nov 23):
+
+| Rock | Gives |
+|---|---|
+| Granite | iron ore, tin ore, a little tungsten ore and a little gold |
+| Basalt | copper ore |
+| Limestone | flint and silver ore; a little Limestone also goes into every iron smelt |
+
+- Where each rock occurs is set by the region. It is not strictly "coast" or "hills", and plains often have scattered rocks too.
+- Bronze therefore needs two rock types.
+- The shares are tuned after play.
+
+**Shares (proposed),** in kg of finds from each 100 kg of rock. They are far above real ore grades on purpose:
+
+| Rock | Finds | Real basis |
+|---|---|---|
+| Granite | Hematite 10, Tinstone 2, Waterstone 1, Gold 0.05 | Tin and tungsten veins really form around granite, and gold in its quartz veins. Iron ore in granite is a chosen simplification |
+| Limestone | Flint 10, Galena 2 | Flint nodules form in chalk; galena, a lead ore that carries silver, is found in limestone |
+| Basalt | Malachite 8 | Copper really comes with basalt |
+| Soapstone | Chromite 3, later (the path to chromium steel) | Chromite sits in the same zones as soapstone and jade |
+| Sandstone, Slate, Pumice, Obsidian | nothing extracted; used whole | None holds useful metal |
+
+**The ore names:** Hematite ("blood ore", for its red streak), Tinstone (the old miners' name), Waterstone (the developer's name for tungsten ore), Malachite, Galena, Chromite and Gold (nuggets, already metal).
+
+**Lead is waste.** Real galena is mostly lead, and lead has no job, so it is not an item.
+
+**In the installed game** (going by its code): one batch of 10 Granite gives 10 hematite, 2 tinstone, 1 waterstone and 2 flint, in pieces of 100 g, and 1 gold nugget of 5 g. Limestone gives flint and galena. Basalt has a recipe that gives copper ore, but there is no Basalt to be had.
+
+The gravel left over is scenery, not an item. What the ores become is in [[materials/metals]].
+
+== words
+Nov 23, 2026 | "As recommended, but generally defined by the region and stuff, rather than being specifically a coast or hills. Often plains will have random rocks too." | on which rock holds which metal
+
+== open
+Are the shares of each find right? | As listed, tuned after the per-hour numbers are seen.
+Does Granite give flint as well as Limestone? | See the question under finds inside the rock.
+
+== history
+- Nov 23: putting a little of every ore in Granite, and giving metals their own ore veins in the world, were both offered and not chosen.

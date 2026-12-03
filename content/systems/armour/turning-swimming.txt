@@ -1,0 +1,52 @@
+title: Weight slows your turn and can sink you
+icon: 🌊
+status: ingame
+note: counts what you carry today; no armour can be worn yet. Numbers to tune in play
+order: 60
+updated: 2026-11-12
+also-in: inventory
+authority: armour-plan > 3.1 Carried weight
+authority: armour-decisions
+
+== summary
+The weight you carry slows your turning and swimming, and it is the same for every character however strong. Past about 20 kg you turn more slowly. In deep water a loaded character swims slower, and from 28 kg carried everyone sinks, with a short supply of breath. Armour will count too once it can be worn: in full steel you will feel it, and heavy armour will go to the bottom.
+
+== facts
+20 kg | carried before turning slows
+180°/s | slowest turn, at 80 kg and over
+12 kg | carried before swimming slows
+28 kg | carried and everyone sinks
+30 s | of breath, then 5% of health a second
+
+== detail
+**Turning, by total kilograms carried** (straight lines between the rows; in a swing, the lower of this and the combat turn limits applies):
+
+| Total carried | Turn limit | Half-turn takes |
+|---|---:|---:|
+| up to 20 kg | 3600°/s (effectively free) | instant |
+| 25 kg | 720°/s | 0.25 s |
+| 45 kg | 360°/s | 0.5 s |
+| 80 kg and over | 180°/s | 1 s |
+
+**Swimming:**
+
+| Total carried | In deep water |
+|---|---|
+| up to 12 kg | swims normally (2 m/s) |
+| 12 to 28 kg | swims slower, down to half speed at 28 kg |
+| 28 kg and over | sinks, for everyone |
+
+- 30 seconds of breath, then 5% of health a second.
+- At the 28 kg line: light and medium kits swim; mythril heavy with a longsword (about 26 kg) barely swims; every bronze, iron or steel heavy kit (35 kg and up) sinks.
+
+**In the installed game** (going by its code): the turn limits, slower swimming, sinking from 28 kg, breath and drowning, and a walk along the bottom at 1 m/s. What counts is rock, the pack, weapon and armour worn, and animal parts or a dragged body (at half its weight).
+
+**Wanted, and not checked** (the plan's suggestions): walking out up any walkable bank; floating up when you drop or take off weight; a walkable way out along the bed of every deep river or pool, and a ford or bridge an armoured player can use, so the water never becomes a trap.
+
+== words
+Nov 9, 2026 | "let's institute a turn rate cap based on total carry weight that starts around a sensible number for, say, slightly below a steel set, so any particular character in a steel plate set would feel it noticably. And this would hold true for anyone holding a lot on them."
+Nov 9, 2026 | "a kg is found in carry weight where it makes no sense that you're swimming at all, ever, for anyone. So you sink like a rock. And perhaps in things like some lightweight materials construed into a plate may barely work, and mostly this is just something someone can do in a leather, maybe with a chain shirt."
+Nov 9, 2026 | "Yes, use them" | to the turn cap and swimming tables as starting numbers
+
+== history
+- **Nov 9, replaced Nov 12:** the sink line was 23 kg, with half speed reached at 23 kg. It moved to 28 kg with the lighter gambeson and mail.

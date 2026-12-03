@@ -1,0 +1,25 @@
+title: Inventory
+icon: 🎒
+order: 70
+line: What you can carry, in what, and what it costs you. One rock in one slot is the measure of everything.
+home: none | it is spread across the stats, creatures, food, armour and interface designs
+
+== summary
+Carrying things is meant to be a real decision. Space is measured in slots, where one slot is the room a fist-sized rock takes, and weight is counted separately. Bigger packs hold more and weigh more. What will not fit in a pack goes on a cart, on an animal, or is dragged.
+
+== detail
+**No design file of its own.** Inventory has no single home and no one file is its authority. Its rules were decided in several places as other systems needed them, and each concept below names the file where *that* rule is kept:
+
+| Part | Kept in |
+|---|---|
+| Slots, packs, density, carts | the stat formulas, section "Inventory, packs and carried volume" |
+| Carry capacity and load | the stat formulas; a rework with armour capacity is paused |
+| Bodies, dragging, pack animals | the creatures design |
+| Food in the pack | the food design |
+| Turning and swimming under weight | the armour plan |
+| The pack screen | the interface decisions |
+| Today's pack, the bank and the chest | the gameplay decisions |
+
+Nothing on this page is designed here. Where two files disagree, the page shows both with their dates and does not pick, except that a newer decision by the developer wins over an older one.
+
+**Standing.** Much of this is in the installed game: carried weight and its load rules, turning and swimming under weight, one rock to a slot, four slots with no pack, a small sack from the storekeeper and a frame pack to buy, the bank and the road chest, and horses, donkeys, carts and hauling a hunted animal. Not there: three of the five packs cannot be obtained, the pack sizes decided Nov 30 are not in, and the newer coinage is not built. A concept marked as partly in the game says which part.

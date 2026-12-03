@@ -1,0 +1,55 @@
+title: The elves
+icon: 🌳
+status: decided
+note: not playable in the game yet
+order: 80
+updated: 2026-11-22
+authority: spec-elves
+authority: dommer-decisions
+
+== summary
+There are three elf peoples: the tall, orderly Keldren, the shorter and nimble Saelren, and the cave-city Verathi. Their land is forested and mythical, with jungles and extraordinary mushroom country. They are about as different from one another as the human peoples, and they can have children together.
+
+== facts
+3 | elf peoples
+about twice | how long the Keldren may live compared with humans
+Keldren | highest Wisdom of any people
+Saelren | shorter and more agile than the Keldren
+Verathi | live in shallow cave cities
+
+== detail
+**Their land** is a peninsula that comes close to the Nubian and Taranian coasts across water. In the first placement, the Keldren have the grand cities facing the coast, the Saelren the inland forests, and the Verathi shallow cave cities in the uplands. That placement is a filled-in default.
+
+**Keldren**
+
+- A little taller than most humans, about like the taller Nubians, Taranians and Skaldan.
+- Organized builders of grand cities, with an engaging, tightly ordered society.
+- They may live about twice as long as humans. That does not give them an automatic great lead in learned skill.
+- Highest Wisdom of any people, with lower Dexterity than the other elves; stronger than them. High Wisdom supports flexible builds despite low Intelligence.
+- Favour melee and casting backed by Wisdom, and move through wooded country on mounts in a more noble style.
+
+**Saelren**
+
+- Shorter and like wood elves, but builders of impressive cities who take up technology.
+- More agile than the Keldren, better at withstanding harsh surroundings, and less strong.
+- Also long-lived.
+- The first aim is the fast mage, while fast melee, archery on foot and mounted archery stay good choices.
+
+**Verathi**
+
+- Live in shallow cave cities, not the extreme depths where the Iwami dwarves live.
+- Skin runs from pale peach through ash and dark gray to pitch black. A gothic peach look and a fully black look are both possible. This range belongs to them and is not copied to other peoples.
+- Withstand harsh surroundings about as well as the Saelren, and are also less strong than the Keldren.
+- The first aim is nimble dagger fighting, while magic builds stay close to the Saelren.
+
+These are directions, not fixed classes. Their attribute limits are in [[peoples/potential]].
+
+**History:** all the elves, the cave-dwelling Verathi included, suffered terribly when the [[peoples/spartoi|Spartoi]] expanded. The peoples that are sovereign again need not all think themselves superior.
+
+**Their own look:** a gothic style of many pointed spires, high above the fog, is kept for the elves.
+
+== words
+Nov 20, 2026 | "But we really want to preserve the high above the fog, multi pointed castle gothic look for Elves." | on which style of building belongs to whom
+
+== open
+Capital names, further settlements and the finer terrain of the elf lands. | To be written within these directions.

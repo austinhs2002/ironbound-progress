@@ -1,0 +1,65 @@
+title: Aptitudes
+icon: 🌟
+status: decided
+note: partly in the game: picked and shown; nothing in the world tests them yet
+order: 160
+updated: 2026-11-10
+authority: aptitudes > The user's change
+authority: dice-checks > 3. The third tree
+authority: progression-decisions > Progression
+
+== summary
+Aptitudes are the knacks you use outside fighting and trade work, such as noticing hidden things, knowing history or reading plants. When you make a character you pick the ones you are good at, which gives a lasting bonus to those. You can later swap a pick for another, but never add more.
+
+== facts
+4 | picks at creation
+3 + 1 | your own picks, plus one from your people
++4 | flat bonus on a picked aptitude
+swap only | you can never add more picks
+
+== detail
+| Attribute | Aptitude | What it is for |
+|---|---|---|
+| Strength | **Force** | Stuck doors, crates, rubble and heavy lifts in the world; never other players' property |
+| Dexterity | **Stealth** | Moving without being noticed |
+| Constitution | **Endurance** | Holding up against cold, bad food, drink and other strain from your surroundings |
+| Intelligence | **History** | Places, ruins, peoples and events: an extra line of lore when you find or examine something |
+| Intelligence | **Religion** | Churches, priests, rites and burial customs. Shrines stay tied to no religion, and a check never invents a god, symbol or figure. |
+| Intelligence | **Arcana** | Magic: knowing spells and their signs, the magic in gems, traces of necromancy |
+| Intelligence | **Appraise** | What an item is worth, and whether a trader the game runs is charging you fairly |
+| Wisdom | **Insight** | Reading people: a lie or hidden motive, once such characters can talk |
+| Wisdom | **Survival** | Tracks, weather, direction, and a chance of an extra or rarer find when foraging (the usual take never changes) |
+| Wisdom | **Nature** | Plants and animals: what they are, what they are good for, which parts are worth taking |
+| Psyche | **Perception** | Sensing what you cannot see, and noticing a creature before it notices you |
+| Psyche | **Search** | Finding hidden things, such as a cache, a lever or a faint trail, shown to you alone |
+
+None of these repeats an action skill or a profession. Anything done against another player's control or property, such as picking pockets, was left out on purpose; so was lockpicking, until it is wanted.
+
+- **At creation: 3 picks, plus 1 from your people** (decided Nov 10), 4 in all.
+- A picked aptitude gets a flat **+4**. How checks work is in [[stats/dice-checks]].
+- **Swapping:** a book or a person in the world can drop one of your picks so you train another. The number never grows. There is no expert level from rare books.
+
+**The pick from your people.** These were written Nov 9 as defaults, one fixed per people, and were not asked one by one:
+
+| People | Aptitude |
+|---|---|
+| Keldren | Religion |
+| Saelren | Arcana |
+| Verathi | Perception |
+| Khazan | Appraise |
+| Frioden | Endurance |
+| Iwami | History |
+| Titanids | Force |
+| Any human people | any one more |
+
+A mixed character takes the pick of its largest share. No default is written for Mawkin.
+
+**In the installed game** (going by its code): you pick four aptitudes at creation and they are shown. Because every people you can create is human, all four are free choices. Nothing in the world calls for a check yet, and there is no way to swap.
+
+== words
+Nov 10, 2026 | "Make it so they are picked like in DnD character creation, and always have a value rather than untrained. Book or NPC interaction deletes one as selected to train in favor of another. And it's always just a proficiency bonus of +4, +ability modifier +d20 to roll against the difficulty."
+Nov 8, 2026 | "They will be their own third tree that scales more similar to DnD skills." | on where these skills live
+
+== history
+- **Nov 8, replaced Nov 10:** three levels (untrained +0, trained +3, expert +6), taught by teachers or books, with expert earned by use and no limit on how many.
+- **Nov 9, replaced Nov 10:** a first draft of 4 picks plus 1 from your people.

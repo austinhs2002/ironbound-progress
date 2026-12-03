@@ -1,0 +1,35 @@
+title: Mining runs on its own
+icon: ⛏️
+status: decided
+note: partly in the game: mining Granite runs on its own at one outcrop
+order: 40
+updated: 2026-11-09
+authority: ui-decisions > Play-tests, UI and bundles
+authority: materials > Where this starts from
+
+== summary
+You walk up to a mining spot, press the use key once, and rock keeps coming while you stay there. You get one rock about every ten seconds until your pack is full. Moving away from the job ends it.
+
+== facts
+360 kg | of rock an hour
+half a metre | how far you can move before the job stops
+1 | rock arrives at once on the first press
+no | mining animation yet
+
+== detail
+**Decided** (Nov 9):
+
+- At a mining spot, one press gives a rock at once and then one every 10 seconds, for as long as you do not leave the gathering area, until the pack is full.
+- The character stands still for now; there is no mining animation yet.
+- Moving more than half a metre, or changing posture or movement mode, stops it.
+
+**The pace** (settled with the stat formulas, Nov 7): a running batch yields one rock every 10 seconds into your pack or a nearby container you are allowed to use. That is 360 kg an hour.
+
+**Where you can gather** (intended): every gathering spot must be a visible, solid, rock-like thing in the world.
+
+**In the installed game** (going by its code): Granite is gathered at the outcrop south of the River Yard sign. You press once, and one rock arrives every 10 seconds while you stand still. The job ends if you move, fight, are hit or leave. Filling a nearby container and getting the first rock at once were not checked.
+
+One rock fills one slot; see [[inventory/slots]]. Carrying it is what takes the time; see [[materials/extracting]].
+
+== words
+Nov 9, 2026 | "Go to mining spot, press E, you gain 1 instantly and every 10 seconds as long as you don't leave the gather area"

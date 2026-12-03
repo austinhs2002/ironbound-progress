@@ -1,0 +1,49 @@
+title: Mixed ancestry
+icon: 🧬
+status: decided
+note: partly in the game: mixtures of the six human peoples, but counted in sixteenths; the quarters rule is not built yet. How a mixture's limits are blended is still open
+order: 140
+updated: 2026-12-02
+authority: character-decisions > Mixed ancestry
+authority: spec-peoples
+authority: spec-elves
+authority: spec-dwarves
+authority: spec-orcs > Ancestry and build rules
+
+== summary
+A character can descend from up to four peoples of the same kind, in quarters: 25%, 50%, 75% or 100% of each. Humans mix with humans, elves with elves and dwarves with dwarves. The Mawkin are always exactly half Titanid and half human. The installed game still counts shares in sixteenths, so the quarters rule is not in it yet.
+
+== facts
+4 | peoples at most in one character
+25% | the step: 25, 50, 75 or 100% of each people
+3 | kinds that mix, only within their own: humans, elves, dwarves
+75% | of one people needed for homeland recognition
+50% / 50% | Mawkin: Titanid and human, always
+
+== detail
+- **Quarters** (decided Dec 2): a character may descend from more than one people, at 25%, 50%, 75% or 100% each, and from at most four peoples. This replaces the earlier steps of 6.25%.
+- **Mixing stays within a kind:**
+
+| Kind | Peoples that can mix |
+|---|---|
+| Humans | Taranian, Skaldan, Nubian, Wuri, Yurtan, Mashi |
+| Elves | Keldren, Saelren, Verathi |
+| Dwarves | Khazan, Frioden, Iwami |
+
+  There are no elf-human, dwarf-human or elf-dwarf mixtures. Titanids never mix with elves or dwarves.
+- **The Mawkin** are always exactly half Titanid and half human: one human people at 50%, or two at 25% each. This replaces the earlier range of 26% to 75% Titanid. See [[peoples/mawkin]].
+- **Homeland recognition** needs at least 75% of one people. The Mawkin never get it. Standing can still be earned; see [[world/standing]].
+- **The Spartoi** stay characters the game runs and are never mixed.
+- **Looks:** a mixed character may pick from the faces and skin shades of all its peoples.
+- A mixed character takes its fixed aptitude, where there is one, from its largest share ([[stats/aptitudes]]), and its comfort in heat and cold is a weighted average ([[peoples/heat-and-cold]]).
+
+**In the installed game** (going by its code): the six human peoples can be mixed, counted in sixteenths, and the creator shows the share of each. The quarters rule and the exactly-half Mawkin are for the next game bundle; the planner shows the older steps until then. The limits of a mixture are weighted by its shares, a default written while the specification still left the rule open.
+
+== words
+Dec 2, 2026 | "I accept your plan there, with a change: Giantkin is always half Titan. Also ensure we reflect this with the new names, rather than the old ones" | on simplifying ancestry to quarters (said before the renames)
+
+== open
+How the attribute limits, pool and height range of a mixture are blended. | The installed game weighs them by share; the specification and planner call that illustrative.
+
+== history
+- Until Dec 2, shares ran in sixteenths (6.25%), and a Mawkin could be anywhere from 26% to 75% Titanid.

@@ -1,0 +1,35 @@
+title: How fast you run and how high you jump
+icon: 🏃
+status: ingame
+order: 30
+updated: 2026-11-07
+authority: stat-formulas > Movement
+
+== summary
+Dexterity makes you run a little faster, and Strength makes you jump a little higher when your sword is sheathed. The differences are meant to be felt without leaving anyone far behind. How fast you turn depends on what you carry, not on your attributes.
+
+== facts
+5 m/s | run speed at Dexterity 100
+x 1.4 | sprint, on top of run speed
+1.25 m | jump at Strength 100, sword sheathed
+0.90 m | jump with the sword drawn
+
+== detail
+| What | Formula |
+|---|---|
+| Run speed | `5 × (1 + 0.00125 × (DEX − 100))` metres a second, held between 0.88 and 1.06 of 5 |
+| Sprint | run speed × 1.4 |
+| Jump with the sword sheathed | `1.25 + 0.0015 × (STR − 100)` metres, held between 0.90 and 1.40. Strength only. |
+| Jump with the sword drawn | stays 0.90 m |
+
+- Run speed examples: Dexterity 10 runs 4.44; 60 runs 4.75; 80 runs 4.88; 100 runs 5.00; 118 runs 5.11; 141 (an 18-year-old emaciated Verathi) runs 5.26. The bounds never bite for any score a player can have.
+- Jump examples: Strength 10 gives 1.12 m, 100 gives 1.25, 125 gives 1.29.
+- A Verathi elf at Dexterity 118 is 4.9% faster than a Khazan at 80, and gains 15 m in 63 seconds running or 45 sprinting. At 126 it is 5.9% faster (52 and 37 seconds); at 141, 7.8% (39 and 28).
+- General movement on foot was raised so mounts matter less, without letting runners catch a mount travelling at speed.
+- **Turning on foot** is limited by carried weight; see [[armour/turning-swimming]]. The limits of a fight apply on top. A mount's turning is in [[stats/mount-turning]].
+- Heavy loads slow you; see [[inventory/carry]].
+- **In the installed game** (going by its code): these run, sprint and jump formulas.
+
+== words
+Nov 7, 2026 | "I approve of the speed at 0.125%. that is the decision." | on how much Dexterity changes run speed
+Nov 7, 2026 | "To jump I approve." | on jumps using Strength only

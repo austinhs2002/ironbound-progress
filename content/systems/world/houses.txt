@@ -1,0 +1,31 @@
+title: Houses, doors and ladders
+icon: 🏠
+status: decided
+note: partly in the game: doors, climbs including ladders, a sealed room as a goal and a locked chest; the look choices below were not checked in the game
+order: 230
+updated: 2026-11-06
+authority: world-look > Houses and interiors
+authority: ui-decisions > Play-tests, UI and bundles
+
+== summary
+Houses should look like real, deliberately built buildings, with doors you can open and ladders you can climb. Their insides stand empty for now.
+
+== facts
+5 | doors that open and close
+5 | places to climb, attic ladders among them
+at least 4 | River Yard houses to get the ladder
+
+== detail
+**In the installed game, going by its code:** there are 5 doors that open and close, 5 places to climb (attic ladders among them), a sealed room set as a goal, and a locked chest only its owner can open. The chests are on [[inventory/bank]].
+
+**The design:**
+- The first houses were set aside as looking like a showcase of patterns more than a house. The replacement direction, with real windows, was accepted.
+- A walkable attic was to be tried on one house first, with a hatch in the inside roof and a ladder, proven in this order: ladder, attic floor, rafters, roof collision, dim light.
+- The ladder was then judged a success, to be given collision and put into the similar houses, at least the four at River Yard.
+- Interiors stand empty for now: wall furniture that is not part of the house itself comes out, the fireplace too. The storekeeper stays.
+- Player houses are decided but not made.
+
+== words
+Nov 5, 2026 | "the houses are a significant improvement. The architecture looks intentional, not just random" | the new houses
+Nov 5, 2026 | "Yes, one house" | trying a walkable attic
+Nov 6, 2026 | "Remove the fireplace." | the fireplace

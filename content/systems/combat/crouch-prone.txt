@@ -1,0 +1,45 @@
+title: Crouching and crawling
+icon: 🐾
+status: decided
+note: partly in the game: crouching, crawling and no fighting while low. The more natural crouch walk was not checked
+order: 310
+updated: 2026-11-10
+authority: spec-mobility > Low-posture combat exclusion
+authority: spec-mobility > Posture
+authority: ui-decisions
+
+== summary
+You can crouch or lie prone and crawl, but only with your weapon put away. While low you cannot attack, block or parry. You sheathe first before getting down, and you can draw again once you are fully standing.
+
+== facts
+1.15 m | crouched height
+0.46 m | prone height
+1.65 m/s | crouch speed
+0.8 m/s | crawl speed
+no | attacking, blocking or parrying while low
+
+== detail
+- No charging, striking, guarding or parrying while crouched, prone or changing posture.
+- You must finish sheathing before you go down; the game does not do it for you with the same press. If something forces you down, your weapon goes away without striking.
+- You only change posture where there is room.
+- The crouch walk is to look natural: a low walk in place of a deep duck-walk, with the parts of you that can be hit following the new pose.
+- The crawl keeps the belly low and the head up, with arms and legs working in turn.
+- Crouching or crawling lets you get closer to animals that flee; see [[creatures/behaviour]].
+
+**In the installed game** (going by its code): crouch on Ctrl and prone on V.
+
+| Design number | Value |
+|---|---:|
+| Standing height | 1.8 m |
+| Crouched height | 1.15 m |
+| Prone height | 0.46 m |
+| Crouch speed | 1.65 m/s |
+| Crawl speed | 0.8 m/s |
+
+== words
+Nov 9, 2026 | "we need to make that happen" | on moving crouch to the Ctrl key
+Nov 10, 2026 | "Make it natural" | on the crouch walk
+
+== history
+- Fighting while crouched or prone was once in; it was taken out, and that earlier work is kept as material.
+- Nov 9: crouch moved to Ctrl and prone to V. The movement specification still lists the older keys.

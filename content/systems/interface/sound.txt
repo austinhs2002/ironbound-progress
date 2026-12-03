@@ -1,0 +1,34 @@
+title: Sound
+icon: 🔊
+status: decided
+note: partly in the game: footsteps, sound that changes with the place, and fighting sounds. The individual sound choices were not checked one by one
+order: 130
+updated: 2026-11-08
+authority: ui-decisions > Play-tests, UI and bundles
+
+== summary
+You hear your footsteps, the sounds of fighting and the sound of the place around you, such as river, wind, birds and village life. Of animal sounds, only birds belong in the background. A cow or a dog should be heard only where one is really in the world.
+
+== facts
+50% | where the voices volume starts
+4 | volume sliders: master, effects, ambience, voices
+4 | kinds of ground with their own footsteps
+birds only | animal sounds in the ambience
+no | chime when you confirm in a menu
+
+== detail
+**In the installed game** (going by its code): footsteps that differ on stone, wood, grass and gravel; ambience that changes with open ground, woods, water, village and daylight; sounds for weapons, hits, dodging and gathering. Master, effects, ambience and voices have their own volume sliders (see [[interface/settings]]).
+
+**Sound choices** (Nov 8, defaults the developer accepted):
+
+- Grunts and hurt cries stay, with the Voices volume starting at 50%.
+- Landing is a dirt step plus a cloth thump.
+- Gathering is a pickaxe on rock plus plain rock hits.
+- No chime when you confirm something in a menu.
+
+**Animals:** only birds, including the skylark, are part of the ambience. Cow, sheep, hen and dog sounds wait until those animals exist where they are heard.
+
+== words
+Nov 8, 2026 | "we need sound changes fast"
+Nov 8, 2026 | "only cow sounds if there's cows around. I think we can only given this ambiance permission to birds"
+Nov 8, 2026 | "defaults" | to the sound choices

@@ -1,0 +1,53 @@
+title: Keys
+icon: ⌨️
+status: ingame
+order: 60
+updated: 2026-11-09
+authority: ui-decisions > Play-tests, UI and bundles
+authority: gameplay-decisions > Gameplay rules
+
+== summary
+The game is played on keyboard and mouse, with F to use things, Ctrl to crouch and V to go prone. Some keys, such as movement and use, can be changed in the settings, and others are fixed for now. The help page in the menu shows the current ones.
+
+== facts
+X | draw or sheathe your sword
+Z | dodge
+1 2 3 4 | choose a strike direction
+Tab | frees the cursor
+F2 | graphics settings
+
+== detail
+**Default keys in the installed game** (going by its code):
+
+| Key | Does |
+|---|---|
+| W A S D, mouse | Move and look |
+| F | Use: gather, deliver, talk, open, read, trade |
+| X | Draw or sheathe your sword |
+| Left mouse | Hold to charge, release to strike |
+| Right mouse | Guard; a tap feints |
+| 1 2 3 4 | Choose a strike direction |
+| R | Feint |
+| Z | Dodge |
+| Space | Jump, climb, vault |
+| G / K | The other way over or up / lower yourself |
+| Shift | Exert: run harder |
+| Caps Lock / Alt | Walk / go slowly while held |
+| Ctrl / V | Crouch / prone |
+| I, C, L, M, N | Pack, character, skills, map, emotes |
+| Tab | Free the cursor |
+| Esc | The menu |
+| / | Controls & help |
+| F2 | Graphics settings |
+| \ | Frame rate and ping |
+
+- **Slow walk stays on Alt** (Nov 9), and Windows is to be stopped from grabbing Alt+Space so you can jump while walking slowly. That last part was not checked.
+
+== words
+Nov 9, 2026 | "Most players are more familiar with interact F"
+Nov 9, 2026 | "we need to make that happen" | crouch on Ctrl
+Nov 9, 2026 | "keep alt" | slow walk
+
+== history
+- Nov 3: dodge was put on Z.
+- Nov 9: use moved to F, crouch to Ctrl and prone to V.

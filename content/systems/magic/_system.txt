@@ -1,0 +1,15 @@
+title: Magic
+icon: ✨
+order: 60
+line: Book magic for everyone, and a costly commitment for those who want to be a real mage.
+home: magic-outline
+
+== summary
+Everyone's magic is book magic: a spellbook, a stone held as a focus, a few readied spells, and a cast that takes time and can be broken by a hit. A little magic is open to any character. Real power asks for nearly everything a character has, and a mage caught alone at sword range goes down fast.
+
+== detail
+**Standing.** The outline (second draft, Nov 10, 2026) was accepted as a whole: "I like this, put it in." Lines that were the developer's own choices and lines that were filled in around them were accepted together, with one correction (to what the dark practice costs). **All numbers are placeholders for testing. Nothing is built.**
+
+**Half open.** What is still undecided sits under each concept below and on the [open questions](open.html) page. On Nov 23 a second round of decisions set how a lone mage fares in a fight and how the biggest spells work; the outline has not been rewritten to match them yet. The spell list itself does not exist.
+
+**What it replaces.** The older list of schools as skills in the game's specification, and the provisional spell formulas, which have to meet the new casting abilities (kept with the stats).

@@ -1,0 +1,91 @@
+title: Fighting and movement skills
+icon: 📈
+status: decided
+note: partly in the game: Creature Control, Beast Mastery and Herding are on the skills sheet and rise by reading books. Weapon and movement skills are not in yet, and much of this tree is a proposal
+order: 140
+also-in: stats
+updated: 2026-11-09
+authority: spec-actions > Contracts
+authority: spec-actions > Physical combat
+authority: progression-decisions
+
+== summary
+Fighting skill is planned around one main Melee Combat skill, with each weapon family trained under it at no extra point cost. Everyone can already attack, parry, move and ride without any skill; skills only make you better at it. Skills are raised by reading books, not by repeating an action. Mounted fighting never asks for a second set of main skill points.
+
+== facts
+100 | the ceiling of Melee Combat
+1,000 | the action skill pool for now
+0 | where most skills start
+400 | points for an armoured melee example build
+
+== detail
+**Decided:**
+
+- Melee Combat is one main skill with a ceiling of 100; weapon proficiencies sit under it and cost no more main points.
+- Creature Control, Herding and Beast Mastery are main action skills; Beast Mastery's ability skills sit under it. Domination, a magic skill under Conjuration, cannot be used beyond your Taming.
+- Mounted fighting, archery and casting use the ordinary combat or magic skills. Any riding-specific skill costs no main points.
+- Lunging belongs to offensive movement, but a separate Lunging skill is only a candidate.
+- Stamina limits movement but does not define every movement skill.
+- The action skill pool is **1,000 for now** (Nov 9), to be felt out. There is no gain by use.
+- Skills start at 0 except a few common ones. The default list is ordinary melee, Blocking, swimming, riding and basic first aid.
+
+**The drafted tree.** "Decided" rows are settled; the rest are proposals, and every attribute pairing is a proposal.
+
+| Skill | Type | Attributes | Under | What it does |
+|---|---|---|---|---|
+| Melee Combat | main, decided | Strength | | Shared skill for ordinary melee weapons |
+| Swords, Axes, Blunt Weapons, Daggers, Spears and Polearms, Unarmed Combat | sub, proposed | Strength | Melee Combat | Training in each weapon family |
+| Blocking | main, proposed | Strength + Dexterity | | Better stopping power on a correct parry. It does not choose the direction for you |
+| Lunging | main, candidate | Strength + Dexterity | | Forward reach on committed attacks; no extra damage. Not a feature today |
+| Armor Training | main, proposed | Strength + Constitution | | Helps with how much armour you can carry |
+| Heavy Armor Training | main, proposed | Strength + Constitution | Armor Training | The heaviest armour; no blanket damage resistance |
+| Archery | main, proposed | Strength + Dexterity | | Skill with the bow; you aim yourself |
+| Aiming Technique | sub, proposed | Dexterity | Archery | Steadier handling; no target lock |
+| Athletics | main, proposed | Strength + Dexterity | | Getting over and through the land; no extra run speed |
+| Swimming | sub, proposed | Strength | Athletics | Better swimming; anyone can still swim |
+| Jumping and Landing | sub, proposed | Strength + Dexterity | Athletics | Traversal and landing; no jump damage bonus |
+| Diving | sub, proposed | Constitution | Swimming | Time underwater |
+| Balance | sub, proposed | Dexterity + Constitution | Athletics | Resisting being unsettled, once such effects exist |
+| First Aid | main, proposed | Dexterity + Wisdom | | Healing with bandages; damage can interrupt |
+| Veterinary | sub, proposed | Wisdom | First Aid | The same for your animals |
+| Potion Use | sub, proposed | | | Drinking potions needs no main points |
+| Riding | sub, proposed | | | Ordinary riding costs no main points |
+| Mounted Combat | sub, proposed | Strength + Dexterity | Riding | Physical fighting from a mount |
+| Mounted Melee Technique, Mounted Archery Technique | sub, proposed | Strength + Dexterity | Mounted Combat | Used together with the melee or archery skill |
+| Mounted Casting | sub, proposed | Intelligence + Psyche | Riding | Casting while riding |
+| Creature Control | main, decided | Psyche | | About the first three quarters of your control over creatures |
+| Herding | main, decided | Psyche | Creature Control | The last quarter, and handling several creatures |
+| Beast Mastery | main, decided | Psyche | Herding | The animal's fighting abilities |
+| Creature Family Handling, Creature Abilities | sub, proposed | Psyche | Beast Mastery | Training for kinds of creatures and their abilities |
+| Conjuration | main, proposed | Intelligence + Wisdom | | The first ordinary spell school |
+| Domination | sub, decided | Intelligence | Conjuration | Limited by Taming |
+| Necromancy | main, proposed | Intelligence + Psyche | | Necromantic spells |
+| Necromantic Rituals | sub, proposed | Intelligence + Psyche | Necromancy | The rituals |
+| Mental Discipline | main, proposed | Intelligence + Psyche | | Concentration and mana recovery |
+| Concentration, Meditation | sub, proposed | Psyche, Wisdom | Mental Discipline | Holding a cast; recovery while still |
+
+The magic rows come from this older skill draft; the magic design itself is in the magic chapter, starting at [[magic/paths]].
+
+**Example builds** (main skills at full, before attribute discounts; examples only):
+
+| Build | Points |
+|---|---:|
+| Armoured melee base | 400 |
+| The same with Lunging | 500 |
+| Foot archer with melee and defence | 400 |
+| Conjurer base | 200 |
+| Armoured conjurer | 600 |
+| One companion, as the chain stands | 300 |
+| One companion, if the chain branches | 200 |
+
+**Proposed improvement:** let Creature Control branch into Herding and into Beast Mastery, so that a player with one companion need not learn to handle many. Today's decided chain stays until that is chosen.
+
+**Left out of this draft:** stance skills, a separate sprinting skill, a mounted charge attack, and other magic schools (for later).
+
+**In the installed game** (going by its code): under Action skills, only Creature Control, Beast Mastery and Herding (a pool of 1,000, each up to 100, each set to learn, lower or lock).
+
+== words
+Nov 9, 2026 | "a clean 1000 sounds good today" | on the action skill pool
+
+== open
+The final list of skills, how high a parent must be, detailed effects, learning speeds, changing your mind, and Lunging. | None selected.

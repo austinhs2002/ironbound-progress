@@ -1,0 +1,46 @@
+title: Getting and keeping a horse or donkey
+icon: 🫏
+status: decided
+note: partly in the game: donkeys, taming horses and the stable broker
+order: 80
+updated: 2026-11-12
+authority: creatures > 5. Mounts
+
+== summary
+Your first mount is a cheap donkey bought near the start, and horses have to be tamed in the wild. Players can list a tamed horse with a stable broker for others to buy. A mount needs feeding, can graze for itself on grass, and if it dies it is gone for good.
+
+== facts
+100 silver | the price of a donkey
+10% | listing fee at the stable broker
+7 days | a stable broker listing runs
+about 30 minutes | for a horse to graze from hungry to full
+about 20 hours | played unfed before a mount dies
+
+== detail
+**In the installed game** (going by its code): a donkey costs 100 silver, and there are wild donkeys too. Horses are not sold new: you tame a wild one (three graze by River Yard) or buy one another player has listed at the stable broker. A listing costs 10% and runs 7 days. An unfed animal slows after 6 hours of play and dies after 20. **Not checked:** grazing, and what a dead mount leaves.
+
+**The donkey** (decided Nov 10) is sold in the starting area for very little: 1 gold, which was said as 100 silver. See [[inventory/money]] for the coins decided since. **Horses are not sold new.** You tame wild ones.
+
+**The stable broker** (decided Nov 10) does not buy at a set price. You list a tamed horse at your own price and pay a fee of 10% of it when you list, rounded to the nearest silver and at least 1. If it sells you get the full price; if not, the fee is gone. A listing runs 7 real days. An unsold horse waits at that stable for you, and the broker feeds it while it is listed. This is the first trial of the general broker.
+
+**Hunger** (decided Nov 10) runs only while you are playing. Unfed, a horse slows after about 6 hours played and dies after about 20. Feeding resets it. There is no thirst, and time away from the game never kills it. A hurt horse heals slowly, faster with food.
+
+**Grazing** (decided Nov 12): left on grass, a horse or donkey slowly eats its fill, about **30 minutes** from hungry to full, where hay or oats fill it at once. Deserts, snow and forests still need feed you bring.
+
+**Death** (decided Nov 10): a dead mount is gone for good and leaves a body that can be skinned, with its saddlebags open to be looted like any body. You buy a donkey or tame another horse.
+
+**Loads:** a horse is ridden or loaded, not both. The figures are in [[inventory/hauling]].
+
+**First mounts:** only horses and the donkey come before the game opens more widely. The fantasy mounts come later.
+
+== words
+Nov 10, 2026 | "They list it for a 10% fee. This will be the basis for the normal broker. But testing it for pet sales. 10% rounded" | on the stable broker
+Nov 10, 2026 | "penalize bad sale practices so we don't have people offloading their inventory into brokers. So pay to list. Lose the listing fee if it doesn't sell?" | on when the fee is paid
+Nov 10, 2026 | "Almost Light, but with death possible. no thirst really." | on caring for a horse
+Nov 12, 2026 | "Grazing feeds it, slowly" | on grazing
+
+== open
+Which ground counts as grass | Wherever the map shows grass or meadow
+
+== history
+- Nov 10, same day: a fee taken out of the sale, with listing free, was replaced by paying to list.

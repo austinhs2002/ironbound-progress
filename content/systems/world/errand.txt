@@ -1,0 +1,25 @@
+title: The Granite errand
+icon: 📜
+status: ingame
+order: 200
+also-in: materials
+updated: 2026-11-30
+authority: none | this describes what the installed game does; no design file covers it
+
+== summary
+In River Yard you can carry Granite to the workshop stack and earn standing for it. Deliveries count toward a shared stack with a goal of its own.
+
+== facts
+12 | Granite in one load
+10 | standing for your first load
+2 | standing for each load after
+50 | the most standing this errand gives
+120 | the shared stack's goal
+
+== detail
+**In the installed game, going by its code:**
+- A load is 12 Granite.
+- Standing rises by 10 for your first load and by 2 for each one after, up to 50 from this errand.
+- The shared stack's goal is 120.
+
+The standing is with the Taranians; see [[world/standing]]. The rock itself comes from [[materials/mining]].

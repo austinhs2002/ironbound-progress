@@ -1,0 +1,25 @@
+title: Text chat and voice chat
+icon: 💬
+status: proposed
+note: not in the game; voice chat is on hold by decision
+order: 140
+updated: 2026-11-10
+authority: npc-report > 3. Architecture
+authority: ui-decisions > Play-tests, UI and bundles
+
+== summary
+There is no text chat or voice chat in the game today. A proposal would add voice chat in which you hear people according to how near they are. That work is on hold, together with talking characters.
+
+== facts
+proposed | not decided yet
+no | text or voice chat in the game today
+every 2 sec | how often voice would need everyone's position
+
+== detail
+- **The research's picture of voice chat:** voice runs apart from the game's own server and needs only everyone's position about every two seconds, so that near voices can be heard and far ones fade.
+- **Not settled:** which voice system to use. It would need a trial with the game first.
+- **Text chat** has no design.
+- See also [[npcs/talking]].
+
+== words
+Nov 10, 2026 | "So we can hold this plan off until we get those." | on talking characters and voice chat

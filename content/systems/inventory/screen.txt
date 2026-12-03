@@ -1,0 +1,28 @@
+title: The pack screen
+icon: 🧍
+status: decided
+note: partly in the game: both screens, with the figure; there is no armour to put on it yet
+order: 100
+updated: 2026-11-10
+authority: ui-decisions
+authority: stat-formulas > Inventory, packs and carried volume
+
+== summary
+The I key opens the pack and nothing else, with the most you can carry shown on it. Armour and attributes have their own screen on C, where worn armour is laid out roughly in the shape of a person. The game has both screens and the figure today, with nothing yet to wear on it.
+
+== facts
+I | opens the pack and nothing else
+C | opens armour and attributes
+L | opens skills
+no | armour to put on the figure yet
+
+== detail
+**In the installed game** (going by its code): I opens the pack and C the character screen, which shows a still picture of your own figure with a card for each part of the body. Every card reads "nothing worn", because no armour exists yet. L opens skills.
+
+- **I opens the pack only,** with the max carry weight shown. No skills or attributes on it.
+- **C opens the character screen:** armour and attributes. The armour slots sit in "a little design spot on the UI that roughly resembles a person".
+- **An earlier line in the stats file** (Nov 7) has I open one screen with the worn armour slots, the sheath, and the pack. The play-test decisions above are newer.
+- How a very large item is drawn is open; see [[inventory/slots]].
+
+== words
+Nov 10, 2026 | "put them in a little design spot on the UI that roughly resembles a person … This doesn't need to be a strong design. Maybe have it even put in the middle of this screen a 'baked in still' of the player character as it looks with the armor." | on the armour slots

@@ -1,0 +1,53 @@
+title: Standing with a people
+icon: 🤝
+status: decided
+note: partly in the game: your starting standing by birth is shown and one errand raises it; nothing else reads it yet
+order: 190
+also-in: combat
+updated: 2026-12-02
+authority: spec-geography > Standing
+authority: spec-geography > Ancestry and permanent recognition
+
+== summary
+Standing is your reputation with a people, from 0 to 1,000, and it decides how guards treat you. A Red needs far more of it than an ordinary visitor, and it does not protect a Red or an outsider from other players. You start higher among your own people than abroad, and errands can raise it. Where your ancestry does not make you native to a people, you are treated as an outsider there for life, however much standing you earn.
+
+== facts
+500 | your start with your own people
+200 | your start with any other people
+75% | of one people that makes you a native for life
+100 | below this guards attack a lawful player on sight
+900 | below this guards attack a Red on sight
+
+== detail
+**In the installed game, going by its code:** you start at 500 with your own people (if at least 12 of your 16 ancestry shares are theirs) and 200 elsewhere, out of 1,000. The character creator shows it, and only [[world/errand|the Granite errand]] changes or uses it.
+
+**The design, from the specification:**
+- Standing runs from 0 to 1,000. A recognised native begins at 500 at home and 200 elsewhere.
+- In ordinary civilised country, guards attack a lawful (Blue) player on sight below 100 standing, and a Red below 900. Red towns and [[combat/frontier-camps|camps]] are exceptions.
+- The example loss for a crime by a native is 10; the exact cost of each offence is still to be tuned.
+- **Recognition is permanent:** at least 75% of one people makes you a native of it. A mix with no people at 75% is treated as an outsider everywhere, for life. Earned standing still changes how guards respond.
+- Mawkin, who are always exactly half Titanid and half human, never get homeland recognition and have their own penalty category. Being without a homeland matters little for lawful play and more for Reds. Having none does not make a Mawkin Red or Purple.
+- Quests can raise standing. Whether it fades by itself is not specified.
+- Earned standing changes how guards react, never whether you count as a native.
+- **A default filled in by AI:** a visitor in the opposite side's land needs the same 900 standing as a Red.
+
+**How foreign you are** sets the size of the penalty on crimes abroad:
+
+| Between | Share of the foreign penalty |
+|---|---:|
+| A recognised native in their own homeland | ordinary native cost |
+| Wuri and Nubian; Taranian and Skaldan; Yurtan and Mashi | a quarter |
+| Any other two human peoples | a half |
+| Saelren and Verathi | a quarter |
+| Keldren and either Saelren or Verathi | a half |
+| Spartoi and Titanids | a half |
+| Any two different dwarf peoples | a quarter |
+| Across humans, Orcs, dwarves, elves and Mawkin | the full penalty |
+
+The arithmetic that adds the foreign penalty to a crime is a recommendation, not settled.
+
+== open
+The exact cost of each offence | An example native loss of 10
+How the foreign penalty is added up | A proposed addition on top, not confirmed
+Whether standing fades with time | Not specified
+How characters with no 75% heritage are treated | A provisional default in the specification

@@ -1,0 +1,67 @@
+title: Age
+icon: ⏳
+status: decided
+note: partly in the game: ages 18 to 85 can be chosen; the curves are starting figures
+order: 160
+updated: 2026-11-07
+authority: spec-attributes > Age and attribute potential
+authority: character-decisions > Characters: bodies and looks
+
+== summary
+A character can be any age from 18 to 85, and age changes how high each attribute can be bought. The young are quicker and the old wiser. Age also narrows the height you can choose. Characters do not grow older just by being played.
+
+== facts
+18 to 85 | ages you can choose
+67 | age Wisdom and Psyche reach their best
+8 cm | lower height range at ages 76 to 85
+10 | lowest an attribute limit can fall
+
+== detail
+**What age changes:** only the most you can buy in an attribute. It does not change your current score, your pool or what you have already put in. Higher limits still have to be paid for, and age never charges you at the floor of 10.
+
+| Attribute | The decided direction |
+|---|---|
+| Strength | High at 18, best at 30, then falls to 80 |
+| Dexterity | Best at 18, then falls to 80 |
+| Constitution | High at 18, best at 30, then falls to 80 |
+| Intelligence | High at 18, best from 25 to 67, then falls to 80 |
+| Wisdom | Quite low at 18, rises to 67, then holds |
+| Psyche | Very low at 18, rises to 67, then holds |
+
+**Change to the limit** (the sizes are filled-in starting figures; ages between are worked in a straight line):
+
+| Attribute | 18 | 25 | 30 | 67 | 80 |
+|---|---:|---:|---:|---:|---:|
+| Strength | -4 | between | 0 | -10 | -18 |
+| Dexterity | +3 | between | 0 | -8 | -12 |
+| Constitution | -3 | between | 0 | -6 | -12 |
+| Intelligence | -3 | 0 | 0 | 0 | -6 |
+| Wisdom | -10 | between | 0 | +12 | +12 |
+| Psyche | -16 | between | 0 | +16 | +16 |
+
+The result is rounded to a whole point, halves upward, and a limit is never below 10. Weight is applied after this. Ages 81 to 85 keep the figures for 80 (a filled-in default).
+
+**Height with age** (filled-in default). Both ends of the people's range move together:
+
+| Age | Height range |
+|---|---|
+| 18 to 21 | 4 cm lower |
+| 22 to 25 | 2 cm lower |
+| 26 to 60 | full |
+| 61 to 65 | 2 cm lower |
+| 66 to 70 | 4 cm lower |
+| 71 to 75 | 6 cm lower |
+| 76 to 85 | 8 cm lower |
+
+Taranians can be 164 to 202 cm at 18 to 21, 168 to 206 at 26 to 60, and 160 to 198 at 76 and over. Titanids: 180 to 218, 184 to 222 and 176 to 214 at the same ages. The height cost is paid once, on the height you pick; a changed range gives no refund.
+
+These are curves for balancing characters. They do not set how long any people lives, and no points are ever taken from you because time has passed. The same age figures are used for every playable people.
+
+**In the installed game** (going by its code): ages 18 to 85 can be chosen.
+
+== words
+Nov 7, 2026 | "agreed. 55." | on elderly faces being for ages 55 to 85
+
+== open
+How ages should be read for long-lived peoples. | Left open.
+What happens to points already spent if a character's limit later falls, or if age or ancestry change and the height no longer fits. | Points are not to be silently lost or refunded twice.

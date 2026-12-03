@@ -1,0 +1,65 @@
+title: What the layers do in a fight
+icon: 🛡️
+status: decided
+note: not in the game; the direction is set, the damage numbers are not
+order: 20
+updated: 2026-11-30
+authority: armour-decisions > 2026-11-23
+authority: armour-plan > 2.3 What each layer adds
+
+== summary
+What you wear on a body part combines into one protection value for that part, for each kind of hit: slashing, piercing and blunt. A gambeson alone is worth wearing. Mail over a gambeson is better. All three layers are the best there is, at a weight nobody wants for ordinary travel. There are no small weak spots to aim for: each body part stays one target.
+
+== facts
+3 | kinds of hit: slashing, piercing and blunt
+0 to 10 | guide scale for how kits rank, not the damage numbers
+5 / 3 / 4 | gambeson alone: slash, pierce, blunt
+10 / 10 / 8 | all three layers: slash, pierce, blunt
+no | separate hit boxes for gaps or open parts
+
+== detail
+**The reference table** (approved Nov 23 as a guide to how the kits rank against each other, on a 0 to 10 scale; *not* the numbers that enter the damage calculation, which are still to be set and should keep this shape):
+
+| Kit | Slash | Pierce | Blunt |
+|---|---:|---:|---:|
+| Gambeson | 5 | 3 | 4 |
+| Mail alone | 8 | 4 | 1 |
+| Mail and gambeson | 9 | 6 | 5 |
+| Plate and gambeson | 10 | 8 | 7 |
+| All three | 10 | 10 | 8 |
+| Plate alone; plate and mail with no gambeson | cannot be worn | | |
+
+What each kit weighs is in [[armour/weights]].
+
+- Armour is balanced by its **burden** (coin, weight, stamina, heat, sinking, casting), not by leaving it weak against one kind of hit. Shown with the chart, not separately confirmed.
+- **No separate hit boxes** for gaps or open parts. The value is baked onto the body part's existing hit box.
+- The feel asked for on Nov 23: gambeson alone rewarding; mail with gambeson rewarding; all three very rewarding but prohibitive for normal adventuring. The approved table moves from that on two points, both seen before approval: all three is a small step over plate and gambeson, not a large one; plate alone is absent, not merely discouraged.
+
+**The older rule, still in the plan** (Nov 9, kept Nov 12; marked for an update): for each kind of damage the *best* layer worn in the hit region counts and nothing is added together, so no kit ever passes a material's settled row. Worked examples from the plan (slash / blunt / pierce, %):
+
+| Worn in the region | Counts as |
+|---|---|
+| Padding only | 15 / 25 / 10 |
+| Leather over nothing | 20 / 10 / 15 |
+| Leather over padding | 20 / 25 / 15 |
+| Iron mail over padding | 38 / 25 / 25 |
+| Steel plate over padding, with or without mail | 43 / 35 / 40 |
+| Mythril plate over anything | 80 / 60 / 78 |
+
+- **Mail's own numbers** (Nov 10, "agreed", to tune): mail of a material keeps that material's cut value, with blunt at 0.4 times and thrusts at 0.75 times. Iron mail: 38 / 10 / 25.
+- **Wear and breaking** (the plan): only the top layer in the hit region wears. When it breaks, the layer beneath shows and protects.
+
+== words
+Nov 23, 2026 | "Yes, layers is meant where your piece protection becomes a baked value. thanks for catching that. So if you just put on plate, you'd mostly just have piercing defense and hardly any slashing or blunt. But if you put on chain + plate, you'd be well covered by slashiing and pierce, with elevated but likely insufficient bult. If you do all 3, the defense value on that box is at the best potential." | asked whether gambeson and mail under plate should matter in a fight
+Nov 23, 2026 | "No separate boxes. We don't want to complicate hit boxes. That can complicate server authority."
+Nov 23, 2026 | "Figure out a way to do it so that mail + gambison feels reward, gambison alone feels reward, but all 3 in plate is very rewarding, but prohibitive for normal adventuring, and heavy disincentive to only do plate alone, with mild possibility for plate mail alone."
+Nov 23, 2026 | "I approve this as general scaling table to hold the figured, but not as the say "values that do propagate in game" for the damage calculation, if that makes sense." | on the reference table
+
+== open
+The numbers that enter the damage calculation, per kind of hit, for each combination of layers. They belong to the stats and the armour plan together.
+How the plan's "best layer counts" rule and mail's own numbers stand once the layers combine into one value. The plan has not been rewritten for Nov 23.
+
+== history
+- **Nov 23, first proposal (kept as a failed attempt):** each layer's values add: gambeson 3/1/4, mail 5/2/1, plate 1/6/2 (slash / pierce / blunt, 0 to 10), with +2 blunt for a gambeson under any metal. It had plate's slash and blunt backwards against the history ("I thought full plate alone was worse for blunt than slash"), and was redone on "challenge all my biases alone and redo that chart".
+- **Turned down in the plan (Nov 9):** adding the layers' protection together as some games do. It would have pushed mythril past 88% against a cut and made "wear everything" the only answer.
+- **Not taken (Nov 23):** mail covering the open parts as its own hit box.

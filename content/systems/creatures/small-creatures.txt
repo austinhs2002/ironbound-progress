@@ -1,0 +1,40 @@
+title: Small creatures, from fairies to frogs
+icon: 🐸
+status: proposed
+note: not in the game yet; which creature lives where is a proposal
+order: 150
+updated: 2026-11-12
+authority: small-creatures > 2. Land by land
+
+== summary
+The world is also meant to be full of small life: tiny fairies, frogs, turtles, birds, fish and insects, in every land. The wish is decided, and a land-by-land list of which creature goes where is waiting to be gone through.
+
+== facts
+proposed | not decided yet
+11 | lands in the proposed list
+very little | small life proposed for Frioden
+
+== detail
+**Proposed, by land.** Real ranges come first, then the fantasy layer.
+
+| Land | Proposed small life |
+|---|---|
+| Elven Land | Tiny fairies at dusk, hawk moths, big butterflies, fireflies and snails in the mushroom groves; songbirds, fox, beetles, spiders, toads and squirrels on the old forest floor; tree frogs, geckos, hummingbirds, snakes and bats in the jungle; frogs, turtles, dragonflies, trout and kingfishers in pools; pale newts and cave spiders in the caves; gulls, crabs and sea turtles on the coasts |
+| Tarania | Songbirds, crows, fox, squirrel, hedgehog, badger and owl in the woods; rabbits, mice, sparrows, doves, butterflies, bees and grasshoppers in the fields; frogs, newts, grass snakes, swans, geese, ducks, herons, trout and otters on water; lizards, cicadas and scorpions in the south; Apollo butterflies and ravens high on Hochtaran; rats and pigeons in towns |
+| Skaldan | Ravens, seabirds, arctic fox, hares, summer moths, trout and salmon, swans and geese. No reptiles |
+| Frioden | Very little: ravens, arctic fox, hares and seabirds. That is part of the cold |
+| Yurtan | Lizards, a steppe tortoise, snakes, hares, grasshoppers, larks, raptors and crows on the steppe; as Tarania's woods in the frontier forest; gulls, crabs and sea turtles on the shore |
+| Dornhald's Spine | Ravens, crows, raptors, alpine lizards, butterflies; bats and cave spiders in Khazan halls |
+| Mashi | Tree frogs, fire-bellied newts, pond turtles, striped snakes, cicadas, freshwater crabs, snails, carp and salmon, fireflies, dragonflies, kingfishers and herons |
+| The Wasteland | Spiny lizards, scorpions, snakes, carrion birds near kills, rats near camps |
+| Nubia | River frogs, snapping turtles, lizards, snakes, scorpions, butterflies, dragonflies, sunbirds, weaver birds, carp and catfish |
+| The desert | Lizards, snakes, scorpions, a desert fox, a tortoise |
+| Wuri | Tree frogs, geckos, iguanas, vipers, birdwing butterflies, sunbirds, dragonflies, bats, spiders, snapping turtles |
+
+One body can serve several kinds with a new colour or size, so a robin, a sparrow and a finch share one songbird.
+
+== words
+Nov 12, 2026 | "find some tiny fairies n crap to fill in various areas, including that one. Maybe some frogs n turtles for that area and a lot of other areas of the map" | after dropping a creature from the Elven Land
+
+== open
+Which small creatures live where | The list above

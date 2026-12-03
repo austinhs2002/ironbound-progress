@@ -1,0 +1,60 @@
+title: Taming
+icon: 🤝
+status: decided
+note: partly in the game: taming the animals placed so far
+order: 60
+updated: 2026-12-02
+authority: creatures > 4. Rules for players
+authority: creatures-decisions > Creatures and animals
+
+== summary
+Every animal can be tamed except exceptionally powerful creatures, and your Taming skill decides which ones you can manage. You approach slowly, offer food and hold still until it trusts you. Higher-level animals need more skill, and a few, such as the giant sloth and dragons, are exceptionally hard.
+
+== facts
+about a minute | holding still near a wild horse until it trusts you
+0 to 20 | Taming needed for a donkey, level 1 to 100
+10 to 50 | Taming needed for a horse, level 1 to 100
+55 to 100 | Taming needed for a hippo, the highest listed
+80 to 150 | an example range for the Drake and Wyvern
+
+== detail
+**In the installed game** (going by its code): you approach slowly, offer food and hold still for about a minute, and the animal can bolt. How hard it is depends on the kind and its level. It works on the animals placed in the world today. The ranges in the table below were not checked against the game.
+
+**What can be tamed** (decided Nov 17): all of them. The limit is exceptionally powerful creatures. Some are exceptionally difficult, such as the giant sloth or a dragon.
+
+**Dragons** (said Dec 2): the Wyvern and the Drake, the winged dragon we have, can both be tamed, but the skill needed starts below 100 and ends above 100, for example 80 to 150, which makes taming them a low chance without some future mechanic. The 80 to 150 is an example, not a final number. The chromatic and metallic dragons, basically "gods" at least 4 times the Drake's size, can never be tamed. They are the twelve lair dragons (said Dec 2), which can never be tamed (said Nov 10, and again Dec 2). See [[creatures/dragons]] and [[creatures/wyvern-drake]].
+
+**A wild horse** (decided Nov 10): approach slowly, offer food, and hold still close by until it trusts you, about a minute. Running or drawing a weapon near it spooks it, and it can bolt so the attempt fails. Food types and exact times can be tuned.
+
+**What taming looks like:** the animal grows wary as you approach, takes food from your hand, refuses or accepts, waits, and can be petted. Small animals take food at their own head height, so you crouch to feed them or hold your palm low.
+
+**Young or grown** (decided Nov 10): a pup or cub needs much less skill but has to be raised. A grown wolf or bear can be tamed at once, with high Taming, and may attack if the attempt fails.
+
+**Levels and the skill needed** (accepted Nov 10): the skill needed rises evenly from an animal's level 1 to level 100.
+
+| Animal | Taming needed, level 1 to level 100 |
+|---|---|
+| Donkey | 0 to 20 |
+| Horse | 10 to 50 |
+| Walrus | 25 to 60 |
+| Wolf | 30 to 75 |
+| Bear | 45 to 90 |
+| Rhino | 50 to 95 |
+| Hippo | 55 to 100 |
+| Drake and Wyvern | starts below 100 and ends above 100, for example 80 to 150 (an example) |
+
+Other kinds have no range yet. A tamed grown animal keeps the level it had in the wild.
+
+**Which skill does what:** Taming is a profession skill. Skills that make an animal fight better are Action skills. That Taming decides what you can tame and Action skills decide how well it fights is the design's reading.
+
+== words
+Nov 10, 2026 | "yes recommended and also any animal tamed like a horse, but it's dependent on the profession skill taming. While all the skills in action about animal fighting improvement are in Action." | on companions
+Dec 2, 2026 | "No, the lair dragons can never be tamed" | on whether the lair dragons can be tamed
+Dec 2, 2026 | "Yes, they are" | asked "Are the twelve lair dragons the chromatic and metallic ones?"
+Dec 2, 2026 | "yeah, so there's like 4 types of dragons. Wyvern, Drake, chromatic, metallic. Wyvern and Drake (the one we have), can be tamed. chromatic and metallic should be x4 or more bigger dimensionally, and are basically \"gods\" and cannot be tamed." | on the four kinds of dragon
+Dec 2, 2026 | "the unmade wingless wyvern and the made Winged dragon can all be tamed. But their skill requirement (where you can start successfully to where you are 100% successful) begins below 100, and ends after 100. Say, like 80 to 150. This means taming them is inherently low chance without some future mechanic or something." | on taming dragons
+Nov 17, 2026 | "All are taming. Taming limitations are exceptionally power creatures. None exist on this yard yet. Some are exceptionally difficult such as giant sloth or dragon." | on which animals can be tamed
+
+== open
+The real taming range for dragons, and the mechanic that could raise a player past it | 80 to 150 as an example only
+Taming ranges for the other kinds | Not yet set

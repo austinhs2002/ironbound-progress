@@ -1,0 +1,19 @@
+title: The discovery map and selling its notes
+icon: 🗺️
+status: ingame
+order: 210
+updated: 2026-11-30
+authority: none | this describes what the installed game does; no design file read for this page covers it
+
+== summary
+Walking into a named place adds it to your discovery map, and you can sell your note about it. You open the map with M and sell the notes to the River Yard provisioner.
+
+== facts
+3 | places to chart
+3 silver | what each note sells for
+M | the key that opens the map
+
+== detail
+**In the installed game, going by its code:**
+- There are three places to chart: River Yard, the hay terrace and store, and the Shoulder Turn.
+- Each place's note sells for 3 silver.

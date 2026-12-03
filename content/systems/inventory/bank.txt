@@ -1,0 +1,30 @@
+title: The bank and the road chest
+icon: 🏦
+status: ingame
+note: going by the installed code
+order: 70
+updated: 2026-11-07
+authority: gameplay-decisions
+
+== summary
+What you do not want to carry goes in the bank: one personal list that the game sorts for you by kind and shows as icons, with room for ten thousand items. Near the village there is also a chest that everyone shares.
+
+== facts
+10,000 | items the bank holds
+200 | slots in the shared road chest
+4 | slots in the locked chest only its owner opens
+
+== detail
+- **The bank:** the house storage keeper became a bank. One list the game sorts by purpose and type (Resources such as "Rocks: 5", Weapons, Armour), shown as icons, with "11/10,000" at the bottom. The cap is 10,000 items, it is personal, and it opens with the interact key. Coins do not count toward the cap.
+- **The shared road chest:** 200 slots, one 1 kg rock per slot. There is also a locked chest of 4 slots that only its owner can open.
+- **Checked in the installed code:** the sizes above. The lines below are the decisions and were not checked there. A chest over 200 keeps everything withdrawable and refuses deposits until it is under 200.
+- **Local to its settlement** (a working default in the specification): banks and broker sales stay in the settlement where the goods are; goods are not teleported.
+- **Moving belongings mid-fight** (pack, chest, bank) stays allowed (Nov 23).
+- Food in a bank or chest keeps spoiling, at the slower storage rate. See [[inventory/food-in-the-pack]].
+
+== words
+Nov 7, 2026 | "a list of properly organized all types of items… an arbitrary cap on how many items can go in there. Let's say 10,000 total items… "Rocks: 5"… displayed in icons, not words. and at the bottom it says 11/10,000"
+Nov 7, 2026 | "200 slots for a chst"
+
+== history
+- **Nov 3, replaced Nov 7:** the storage keeper and the chest held 120 slots each.

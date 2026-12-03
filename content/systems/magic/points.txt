@@ -1,0 +1,40 @@
+title: What magic points buy, and the commitment
+icon: 🔮
+status: decided
+note: placeholder numbers
+order: 30
+updated: 2026-11-10
+authority: magic-outline > 3. What the points buy
+authority: magic-outline > 4. The commitment
+
+== summary
+A few points of magic buy only handy spells; real power needs a commitment that leaves little room for anything else. A few points give a fighter or crafter light, a spark, dry clothes or a way to find north, and nothing that decides a fight. More makes a hedge mage with useful support. At about 500 points a character may commit to one path. The path costs nothing itself, but the bond only holds safely at 800 points, which leaves too little for real armour or tamed animals. Below 800, every powerful path spell risks breaking the bond. If it breaks, the path is gone for a day and ordinary book magic remains.
+
+== facts
+1 to 249 | points: a fighter or crafter with a few spells
+250 to 499 | points: a hedge mage
+about 500 | points where you may commit to one path
+800 | points where the bond holds safely
+24 hours | with no path after a bond breaks
+
+== detail
+| Points in magery | What the character is | What they can do |
+|---|---|---|
+| 1 to 249 | A fighter, crafter or handler with a few spells | First circle: light, spark, dry clothes, find north, sense water, a slow mend at rest. Nothing that decides a fight. |
+| 250 to 499 | A hedge mage | Second and third circle: useful support, modest combat casting. Good value stops rising well before 500. |
+| 500, uncommitted | Rare, and a poor build on purpose | Same as above. 500 is a door, not a reward. |
+| 500 to 799, committed | An apprentice on a path | The path's powerful spells are open, but each one cast risks breaking the bond. |
+| 800 to 1,000, committed | A mage | Fourth and fifth circle, the path's full benefits, a safe bond. 200 points or fewer for everything else. |
+
+**The commitment**
+
+- At about 500, a character may commit to one path. They keep book magic whichever they pick.
+- The path costs no points of its own. What keeps the bond is having 800 points in magery.
+- Under 800, every powerful path spell cast has a chance to break the bond. It will happen sooner or later. When it breaks, the path is gone and ordinary book magic stays.
+- A broken bond is treated the same as forsaking a path on purpose: "24 away from any commitment" before choosing again, read as 24 hours with no path.
+- *Filled in and accepted with the outline:* the chance is higher the further under 800 the caster is, and the game shows the risk before the cast. Dropping under 500 ends the path at once.
+
+== words
+Nov 10, 2026 | Going to 500 almost never makes sense by itself as a build. | the outline's line, marked as the developer's own choice
+Nov 10, 2026 | The path makes sense at about 800, where the pool left over makes tamed pets or armour "rather nonsense". | the outline's line, marked as the developer's own choice
+Nov 23, 2026 | "I think mages should go down fairly quickly, which is why we do the "full commit to be useful" rule for mage builds. It's cool and interesting to imagine an all powerful sorcerer who is also a special operation full plate combatant, but it never follows the trope, and never is balanced."

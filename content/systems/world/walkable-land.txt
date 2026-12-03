@@ -1,0 +1,25 @@
+title: River Yard and the land you can walk today
+icon: 🚶
+status: ingame
+order: 150
+updated: 2026-11-30
+authority: none | this describes the installed game; the plan for the whole land is on the page about Tarania
+
+== summary
+In the installed game you can walk the village of River Yard by its river, the land south of it and a stretch downstream. There are rivers and water you can wade, swim and drown in. The rest of the world is still a plan.
+
+== facts
+about 3.07 km | each side of the playable square
+1.8 of 9.4 km² | the part of the square that is finished
+3.5 m/s | wading speed
+2 m/s | swimming speed
+1.15 m | depth from which water counts as deep
+
+== detail
+**In the installed game, going by its code:**
+- The playable world is a square about 3.07 km on a side. The finished parts cover only part of it, about 1.8 of its 9.4 km².
+- Besides the village there is the land south of it, with Slate Fold, river meadows, a hay terrace and store and a watchtower rest spot, and a stretch downstream.
+- Three rivers or bodies of water can be waded, swum and drowned in. Wading is 3.5 m/s, swimming 2 m/s, and water counts as deep from 1.15 m. Weight and breath are on [[armour/turning-swimming]].
+- Animals are tougher away from town; see [[creatures/where-they-live]].
+
+The wider plan is on [[world/tarania]].

@@ -1,0 +1,29 @@
+title: How a fighting body looks
+icon: 🧍
+status: decided
+note: build state not checked
+order: 70
+updated: 2026-11-10
+authority: ui-decisions
+authority: character-decisions
+authority: spec-mobility > Native two-handed sword stepping experiment
+
+== summary
+Other fighters should move the way a real body could, through the whole of each motion. A held cut should wind up and recover tightly, and a held thrust should keep the front foot on the ground. Where a better-looking motion puts the drawn body a little off the spot where hits are counted, the better look is kept.
+
+== facts
+7 cm | how far the front foot used to hover in a held thrust
+1.30 s | a longsword thrust released while sprinting forward
+
+== detail
+- **Poses** must be physically possible through the whole motion: the arms come back to ready without breaking (decided Oct 27).
+- **Held cuts** get a more economical wind-up and recovery. This changes the blade's path, reach and contact timing, so it is a combat change (decided Nov 10).
+- **Held thrust:** the front foot is planted, where it used to hover about 7 cm; the parts of the leg that can be hit follow it (decided Nov 10).
+- **Drawn body against hit shapes:** some jump, flinch and jog motions look better even though the drawn body sits a little off where hits are counted. Hits land where the game counts them (decided Nov 10).
+- **Hands:** in first person you see your hands grip the hilt with the weapon out.
+- **A design default, not a developer decision:** a longsword thrust released while already sprinting forward uses a longer lunging motion (1.30 s). It adds no movement of its own.
+
+== words
+Nov 10, 2026 | "Keep the better look" | on drawn bodies sitting a little off the hit shapes
+Nov 10, 2026 | "Tighten it" | on the follow-through of held cuts
+Nov 10, 2026 | "Fix it" | on the front foot in a held thrust

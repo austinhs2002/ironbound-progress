@@ -1,0 +1,40 @@
+title: Real animals first
+icon: 🦌
+status: decided
+note: partly in the game: how the animals placed so far behave
+order: 10
+updated: 2026-11-13
+authority: creatures > 2. Real-life baseline
+authority: creatures-decisions > Creatures and animals
+
+== summary
+Animals behave as real animals do, with fantasy and game rules added on top. Deer and rabbits flee, boar fight back, wolves hunt in packs and bears live alone. Predators are mostly wary of you, and wild horses stay calm as you walk up, bolting only if you strike them.
+
+== facts
+no | attributes for animals; fixed values by kind and level
+not yet | boar, or turning a mount by its rider's Dexterity
+
+== detail
+**In the installed game** (going by its code): prey animals flee, and crouching or going prone lets you get closer. Horses ignore you until struck. Bears warn before they charge, bison charge if you crowd or strike them, giant beetles stand and fight, wolves shadow a lone traveller and keep away from groups, and giant spiders follow at a distance. Animals have fixed values for their kind and level, with no attributes. **Not in the game:** boar, and turning a mount by the rider's Dexterity.
+
+**The organising idea:** animal decisions layer on top of what you expect in real life. Herds, prey and predators, seasons, where each animal lives and how it moves are the baseline. A fantasy creature or a game rule is written as what it adds or changes, so an animal needs no entry of its own unless a rule changes it.
+
+**Predators and the player** (decided Nov 10): predators are mostly wary.
+
+- **Wolves** shadow a lone traveller and attack if you are hurt, alone at night, or near their kill. They avoid groups.
+- **A bear** warns first, standing and huffing, and charges if you come closer or surprise it near cubs or food. Backing away usually works.
+
+**Prey:** deer and rabbits flee and boar fight back. The summary of these four habits was the design's own wording of the real-life baseline and was not decided separately.
+
+**Horses** do not run from a player who walks up (decided Nov 13). They bolt only once struck, which also suits taming them.
+
+**How animals decide:** by plain rules the game checks (hunger, numbers on each side, whether you are hurt, night, distance to a kill or to cubs). Talking characters may one day use a decision AI; animals never need it.
+
+**Animals have no attributes** the way players do (decided Nov 24). Their toughness, resistances, turning and combat are fixed values for each kind and level, never driven by Strength or Dexterity. A mount's turning will come from its rider's Dexterity; that is not in the installed game.
+
+== words
+Nov 10, 2026 | "there are giant crickets and beetles, mobs for people to farm like deers n shit. I know we have no animals in yet, but this will be like the direction. giant crickets, giant mantises, giant beetles, etc. fantasy, and real animals and stuff" | the first direction for animals
+Nov 13, 2026 | "One note, the horses running away is dumb. They should only run away if attacked." | after seeing wild horses flee
+
+== history
+- Until Nov 13, wild horses fled from an approaching player.

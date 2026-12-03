@@ -1,0 +1,21 @@
+title: The spell list
+icon: 📜
+status: idea
+order: 120
+authority: none | the spell list is not written yet; when it is, it belongs in the magic outline
+
+== summary
+The list of actual spells has not been written. A few are named as examples of the smallest magic (light, a spark, drying clothes, finding north, sensing water, a slow mend at rest) and a few of the largest are named as directions. Everything between is still to come.
+
+== facts
+idea | only a thought so far
+first to fifth | the circles of spells
+none | of the named spells has numbers yet
+
+== detail
+Named so far, as examples only, across the outline and the decisions:
+
+- **First circle:** light, spark, dry clothes, find north, sense water, a slow mend at rest.
+- **Spoken of for a single caster or a circle:** a one-target death spell (see [[magic/big-magic|death spells]]); an area death such as a "wail of the banshee"; portals; a shared-casting catastrophe.
+
+The circles run first to fifth (see [[magic/abilities]]). No spell has numbers.

@@ -1,0 +1,60 @@
+title: Five packs, small sack to great frame pack
+icon: 🎒
+status: decided
+note: partly in the game: the small sack and the frame pack can be had. The newer sizes are not in yet
+order: 30
+updated: 2026-11-30
+authority: stat-formulas > Inventory, packs and carried volume
+authority: armour-decisions
+
+== summary
+There are five packs, from a small sack to a great frame pack. A pack's space is added to your four bare slots, and its own weight counts toward what you carry. A bigger pack holds more and weighs more, and a full one can be more than its wearer can run with: an ordinary character with a full frame pack of rock can no longer sprint. So far you can get the small sack and the frame pack.
+
+== facts
+4 | bare slots with no pack
+73 | slots in all with a frame pack, as decided
+146 | slots in all with a great frame pack, as decided
+20 silver | a vendor's price for a frame pack
+16 kg | what the great frame pack weighs
+
+== detail
+**Decided Nov 30:** a pack's slots **add** to the 4 bare ones, and the pack's own weight counts toward carried weight, so a big pack full of dense things slows its owner. **Sizes, decided Nov 30,** as totals with the 4 bare slots: small sack 8, backpack 24, frame pack 73, great frame pack 146. The satchel's 12 was confirmed later that day, on the condition that it must not crowd out another pack. Checked then: every total is different, and the slots a pack adds for each kilogram it weighs never fall as packs grow (4, 4, 5, about 8.6 and about 8.9), so no pack makes another pointless. The new sizes are not built: the installed game still gives a backpack 28, a frame pack 77 and a great frame pack 150.
+
+**The five packs** (the installed game is read from its code):
+
+| Pack | Slots in all | In the game today | Can you get it? | Weight | The pack adds |
+|---|---:|---:|---|---:|---:|
+| None | 4 | 4 | | | |
+| Small sack | 8 | 8 | yes: the storekeeper gives one, once | 1 kg | 4 |
+| Satchel | 12 | 12 | not yet | 2 kg | 8 |
+| Backpack | 24 | 28 | not yet | 4 kg | 20 |
+| Frame pack | 73 | 77 | yes: a vendor sells it for 20 silver | 8 kg | 69 |
+| Great frame pack | 146 | 150 | not yet | 16 kg | 142 |
+
+"Slots in all" is the decided total and counts the 4 bare slots.
+
+**Loads at the new totals:** every slot full of rock, plus the pack's weight. Common leather sets the weights; rarer leathers carry a named quality and run slightly lighter or heavier. The percentages are a full pack of rock against what that character can carry.
+
+| Pack | Weight | Slots in all | Full of rock | 50 kg carrier | Ordinary character, 72 kg | About 100 kg carrier |
+|---|---:|---:|---:|---:|---:|---:|
+| None | | 4 | 4 kg | 8% | 6% | 4% |
+| Small sack | 1 kg | 8 | 9 kg | 18% | 13% | 9% |
+| Satchel | 2 kg | 12 | 14 kg | 28% | 19% | 14% |
+| Backpack | 4 kg | 24 | 28 kg | 56% | 39% | 28% |
+| Frame pack | 8 kg | 73 | 81 kg | 162%: walk only | 113%: no sprint, slower | 81% |
+| Great frame pack | 16 kg | 146 | 162 kg | stuck | 225%: stuck | 162%: walk only |
+
+- At about 6 rocks a minute, a backpack fills in about 4 minutes and a frame pack in about 12.
+- The great frame pack keeps the frame pack's ratio (1.46 slots per kg of carry), so it overfills a 100 kg carrier the way the frame pack overfills a 50 kg one.
+- A small doe just fits a frame pack; a grown doe fills a great frame pack. See [[inventory/hauling]].
+- **How they read at a glance** (from the search for models, Nov 12): a hand-sized pouch on a cord; a flap bag on one strap; a leather rucksack; a wooden frame with bundles lashed to it; a tall leather pack with a blanket roll on top and a bedroll below. The great frame pack keeps its name and no longer has to be a porter's frame.
+
+== words
+Nov 30, 2026 | "lets go with your method where we say 'add'" | on packs adding to the four bare slots
+Nov 30, 2026 | "Yes, that" | asked whether each pack should lose 4 slots so totals match the old targets, with the small sack kept at 8
+Nov 30, 2026 | "Yeah we can do 12 for satchel, but we'll need to really ensure this doesn't infringe on another pack" | on the satchel's size
+Nov 7, 2026 | "I like your continuation into great frame pack. And good numbers."
+Nov 12, 2026 | "it can retain the name and we can just look for an 'even larger one'" | on the great frame pack's look
+
+== history
+- **Until Nov 30, in the stats file:** a pack's slots replaced the bare ones: 4, 8, 24, 73 and 146, with 2 bare.

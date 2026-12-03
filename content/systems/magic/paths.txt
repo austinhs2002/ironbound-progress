@@ -1,0 +1,26 @@
+title: Three paths: Wizard, Sorcerer, Divine
+icon: 🔱
+status: decided
+note: the Divine vows are not designed
+order: 50
+updated: 2026-11-10
+authority: magic-outline > 5. The three paths
+
+== summary
+A committed mage follows one of three paths. The Wizard deepens the book and readies the widest range of spells. The Sorcerer does without the book and pours everything into a few spells that become part of them. The Divine keeps the book and takes vows to a church or power, which may be good or evil. No path owns a kind of magic: a Wizard can heal and a Divine can burn.
+
+== facts
+100 points | a Sorcerer frees by skipping Memory
+not designed | the Divine path's vows
+
+== detail
+| Path | The book | What it is about | How it plays (filled in, accepted with the outline) |
+|---|---|---|---|
+| **Wizard** | Deepens it | The universalist: preparation and range | Memory counts for more, so they ready the most spells across every school, and can swap one in the field, slowly. Losing the book hurts most. |
+| **Sorcerer** | Does without it | Sustained focus on a few spells | A small fixed set that is part of them: no book to carry or lose, and no need for Memory, which frees 100 points for Potency, Gesture or Meditation. Those few spells are cheaper, quicker and can be kept up longest. Changing the set is slow. |
+| **Divine** | Keeps it | Devotion and observance | Vows to a church or power, each a real limit on play (no edged weapons, never loot the fallen, a fast), each giving its benefit while kept. A broken vow shuts off until atonement at a shrine. The church may be good or evil. |
+
+The first three columns are the developer's own choices.
+
+== open
+What the Divine path's vows are, and what each one gives.

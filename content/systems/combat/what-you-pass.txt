@@ -1,0 +1,27 @@
+title: Walking through brush and over low rocks
+icon: 🌿
+status: decided
+note: build state not checked
+order: 350
+also-in: world
+updated: 2026-11-05
+authority: gameplay-decisions > Gameplay rules
+
+== summary
+Brush, bushes, flowers, hedges and undergrowth do not block you at all, while tree trunks do. Low rocks can be walked over without jumping.
+
+== facts
+0.33 m | step-up near small rocks
+none | blocking from brush, bushes and hedges
+blocks | tree trunks and upright root plates
+
+== detail
+- **Passable:** all brush, bushes, flowers, hedges and undergrowth.
+- **Trees** simply block you. You cannot catch a ledge, step up or pull yourself up onto plants or trees. Upright root plates block like trunks. Tree crowns do not block your sight.
+- **Low rocks:** you step up about **0.33 m** near small rocks. Crates, benches and walls still block.
+- Anything much taller than the village's rocks waits for a climbing or jumping move.
+
+== words
+Nov 2, 2026 | "like thin air" | on walking through undergrowth
+Nov 5, 2026 | "When a steepness is so shallow, it shouldn't stop me from just walk over it"
+Nov 5, 2026 | "these rocks absolute heights are a good starting ground"

@@ -1,0 +1,44 @@
+title: Drink, drunkenness and hangovers
+icon: 🍷
+status: decided
+note: partly in the game: drink dulls pain and sways your aim, and there are hangovers
+order: 110
+updated: 2026-11-12
+authority: food > Settled (continued)
+authority: food-decisions > Food and drink
+
+== summary
+A little drink dulls pain slightly but spoils your aim and balance, and a lot of it sways your view and makes you stagger where others can see. Heavy drinking is followed by a short hangover that only counts while you are playing. Drink is legal everywhere, and being drunk is never a crime by itself.
+
+== facts
+95% | of a hit's damage you take when mildly drunk
+90% | of a hit's damage you take when heavily drunk
+8 minutes | a hangover lasts
+no | land bans drink
+
+== detail
+**Real effects, both ways** (decided Nov 12):
+
+| Drink | What it does |
+|---|---|
+| Mild | A little less loss from hits; worse aim and balance |
+| Heavy | The view sways, steps wobble, swings drift, and others see you stagger |
+
+It wears off over real minutes.
+
+**Hangover:** after heavy drinking wears off, some real minutes of play with slower stamina recovery and a dull edge to your view. It counts only while you are logged in. Water, a hearty meal or a good Endurance roll shortens it.
+
+**How much you can hold** depends on body weight and Constitution. There are no food or drink rules by people, so a heavy orc or a sturdy dwarf holds more than a slight elf, and a tough human can match them.
+
+**No land bans drink.** Lands differ only in which drinks are normal there, and their tavern menus show it. What you do while drunk is judged by local law.
+
+**In the installed game** (going by its code): drink dulls pain a little (hits do 95% when you are mildly drunk and 90% when heavily drunk) and sways your aim. A hangover lasts 8 minutes. Wobbling steps, drifting swings, others seeing you stagger, and what shortens a hangover were not checked.
+
+== words
+Nov 12, 2026 | "Real effects, both ways (Recommended)"
+Nov 12, 2026 | "Short hangover, play time only (Recommended)"
+Nov 12, 2026 | "Body size and Constitution decide (Recommended)" | on who holds their drink
+Nov 12, 2026 | "let's roll this back. no ban drinking anywhere. Just different customs on what drinks seem normal, rather."
+
+== history
+- Nov 12: some lands were going to ban drink. The same evening that was rolled back.

@@ -1,0 +1,32 @@
+title: Eating
+icon: 🍖
+status: decided
+note: partly in the game: meals refill by quality and you get full
+order: 20
+updated: 2026-11-12
+authority: food > Settled (continued)
+authority: food-decisions > Food and drink
+
+== summary
+The better the food, the fuller and faster it refills you, and your stomach only holds so much. You can eat during a fight, but it takes a few seconds with your weapon away, and a hit stops you. About one big meal or a couple of small ones fills you up.
+
+== facts
+100 | how much your stomach holds
+75 | how much of that a stew fills
+a few seconds | to eat in a fight, with your weapon away
+
+== detail
+- **Better food, fuller refill:** plain food such as an apple or dry bread refills a little, slowly. Cooked meals refill much more and faster. A cook's meal of several ingredients is best. There are no magic bonuses, so cooks have a real market.
+- **Eating mid-fight** is allowed but slow: a few seconds with the weapon away, and a hit interrupts it. Possible in a lull, risky in the thick of it.
+- **You get full:** the stomach holds about one big meal or a couple of small ones. After that you cannot eat until some is used or time passes. The refill you have stored up never goes beyond what you are missing, so stuffing yourself does nothing.
+- **Food is lootable like anything:** food and drink stay on your body for anyone to take. A refill stored in your stomach is lost when you die.
+
+**In the installed game** (going by its code): the stomach holds 100, and a stew fills 75 of it. How slow eating is in a fight, and what death does to a stored refill, were not checked.
+
+Death has no cost in today's game; see [[inventory/losing-it]].
+
+== words
+Nov 12, 2026 | "Better food, fuller refill (Recommended)"
+Nov 12, 2026 | "Yes, but it takes time (Recommended)" | to eating during a fight
+Nov 12, 2026 | "You get full (Recommended)"
+Nov 12, 2026 | "Lootable like anything (Recommended)" | on food when you die

@@ -1,0 +1,63 @@
+title: Materials, their best forms, and the look
+icon: ⛓️
+status: decided
+note: not in the game yet
+order: 80
+updated: 2026-11-23
+authority: armour-decisions
+authority: armour-plan > 6. Questions for the user
+authority: armour-plan > 5. The earlier report
+
+== summary
+Armour looks real and used, and any material can be made into any form, though some have a form that suits them best. The shapes are truly medieval, with worn metal, dull leather and nothing ornate; a closed helm hides the face and an open one shows it. Bronze is at its best in its ancient shapes and weighs a little more in any other. Mythril is at its best as fine elven mail, where it weighs a little less. Between leather and bronze sit boiled heavy leather and shell. Knapped stone is not an armour material, and nothing silly like armour made of teeth will appear.
+
+== facts
++10% | weight of bronze outside its ancient forms
+-10% | weight of mythril as fine elven mail
+about 5.4 kg | a full set of fine mythril mail
+2 | steps between leather and bronze: boiled heavy leather and shell
+no | knapped stone as an armour material
+
+== detail
+- **Preferred forms, at 10%** (Nov 10):
+  - **Bronze** in its ancient forms keeps its settled protection and weight. Any other bronze form weighs 10% more for the same protection.
+  - **Mythril** as fine elven mail weighs 10% less than its settled weight. Its other forms stay as settled. With mail at 40% of the plate set, fine mythril mail is 36% of the mythril set: about 5.4 kg.
+  - Materials with no preferred form are unchanged.
+- **The tier between leather and bronze** (Nov 23): boiled heavy leather, and shell.
+- **Dropped** (Nov 9): flake (knapped stone) as an armour material; stone stays for weapons. No "teeth armour" or anything that ridiculous.
+- **The first set to be made** (Nov 9): leather plus iron mail, male and female together. Under the layers it comes with its gambeson, since mail was then not wearable without one.
+
+**Which material sits in which layer:**
+
+| Layer | Materials |
+|---|---|
+| Padding | padded cloth |
+| Mail | iron, steel, mythril (bronze mail barely existed) |
+| Shell | plate in bronze, iron, steel, mythril; brigandine and coat of plates in iron or steel; lamellar and scale in bone, leather, bronze, iron; hardened leather |
+
+**The look**
+
+**Decided:** grounded and worn, not ornate fantasy (Nov 9). A closed face piece hides the face (Nov 12, with the helm families).
+
+**The plan's own defaults, kept when it re-judged them against real armour. Not asked one by one:**
+
+| Default | Why it was kept |
+|---|---|
+| A woman's cuirass is the realistic shape, with no sculpted cups | A real breastplate is a rounded dome that stands off the chest over padding, so it already has room |
+| Iron, steel and mythril plate share shapes and differ by finish | Iron and steel plate were the same shapes; rough and dark from the hammer, or polished bright |
+| Mythril: pale silver, a cool sheen, no glow | No glow fits the grounded look; it is the one metal that stays bright and never rusts |
+| Hit bodies are unchanged by armour | Real armour stands 1 to 3 cm off the body, less than the difference between two builds |
+| Cloaks, surcoats and tabards come last | A fourth, cosmetic layer; a closed helm hides the man, so the over-garment is what shows who someone is |
+
+== words
+Nov 10, 2026 | "No, we like variety, but we can construe it to be most optimal in these preferred forms." | to bronze plate only in its own ancient shapes
+Nov 10, 2026 | "We can construe it to be most optimal in the fine elven forms." | on mythril's first form being fine mail
+Nov 10, 2026 | "Low technology metals (bronze) best for avoiding penalties, high tech mythril are best to gain advantage in a form. let's do that, 10% is good."
+Nov 9, 2026 | "Flake armor is stopped. It's nonsense"
+Nov 23, 2026 | "The gap does matter, boiled heavy leather is a good step. and yeah shells are good (since we're not trying to do dumb shit like "teeth armor")"
+Nov 9, 2026 | "I agree, grounded worn. yes. Not ornate."
+Nov 12, 2026 | "Yes, per family" | to helm face pieces limited to each helm's own family; a closed one hides the face
+
+== history
+- **The plan's default, changed by the answer (Nov 10):** bronze plate *only* in its own ancient forms, since bronze on medieval shapes would read as golden fantasy plate. The answer kept variety and made the ancient forms the best ones instead.
+- **Nov 10, replaced Nov 12:** fine mythril mail at about 63% of the mythril plate set (about 9.5 kg), from mail at 70% of plate.

@@ -1,0 +1,44 @@
+title: How the land is held and guarded
+icon: ⚖️
+status: decided
+note: not in the game; the installed game has no guards or law, and any player can strike any other
+order: 110
+also-in: combat
+updated: 2026-11-23
+authority: world-plan > 8. How the land is held
+authority: world-outline > 7. Names
+authority: dommer-decisions > The whole world
+
+== summary
+Land is not something players capture and rule: they may fight over a rare mining spot for a while, and houses are not meant to wall a resource off. Guards answer only inside and very near settlements and at road towers, but in much of the civilised world you can report a murder and lay a reputation penalty even where no guard is present. How far that reach goes differs from land to land, from wide in Tarania to nearly lawless in open Yurtan and the Wasteland.
+
+== facts
+3 | reaches of law: wide, milder and near outlaw
+no | guard needed to report a murder
+no | player-run territory control
+2 km | the last stretch before the eastern border where reach thins
+
+== detail
+| Reach of the law | Lands | What it means |
+|---|---|---|
+| Wide | Tarania, Nubia, Mashi (stretched along its coast), Keldren country | murder reporting and the reputation penalty reach across nearly the whole land; guards answer in and very near settlements and at road towers |
+| Milder | Saelren and Verathi country, the Khazan, Frioden, the Iwami depths, Wuri, Skaldan | the same rules over a smaller share of the land, centred on settlements and main roads |
+| Near outlaw | Yurtan, the Wasteland, the country between lands | open country is close to lawless; settlements are still generally protected |
+
+- **Reporting a murder and the reputation penalty are two separate things,** and both work with no guard present.
+- **In Tarania,** guards answer inside and very near the capital, the towns, the villages and the hamlets, and at the watch towers. Reporting and the penalty work anywhere except the upper mountain, thinning over the last 2 km before the eastern border.
+- **No territory control:** the game deliberately steps away from Mortal Online 2's player-driven territory.
+- **Houses** are to be kept from directly walling off any resource.
+
+**Watch towers abroad** follow the law: lands with wide law get towers like Tarania's, lands with milder law get them only near towns, and Yurtan, the Wasteland and the country between lands get none, apart from Yurtan's own guarded stops. See [[world/watch-towers]].
+
+How a player's reputation is counted is on [[world/standing]].
+
+== words
+Nov 10, 2026 | "We're going to sort of deviate away from Mo2's territory player driven drive" | holding land
+Nov 10, 2026 | "fight over mining in a rare spot temporarily." | what players will fight over
+Nov 10, 2026 | "We will try our best to prevent houses from directly walling off any resource." | houses and resources
+Nov 10, 2026 | "Only inside and very near towns and cities are they guarded." | where guards are
+Nov 10, 2026 | "if no guard is there to respond to you on the open field, you still get to report the murder and apply the reputation penalty (two separate mechanics)." | law with no guard present
+Nov 10, 2026 | "I agree, with similar rules for Nubia, Mashi (elognated to fit their region), and Keldren. Milder for the other 2 elves, the dwarves, Wuri, Hladan. And much closer to outlaw area for Yurtan, orc, and between areas, which settlements still protected generally." | the other lands (said before the renames)
+Nov 10, 2026 | "Follow the law" | on watch towers in other lands

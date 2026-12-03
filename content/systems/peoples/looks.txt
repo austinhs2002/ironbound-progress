@@ -1,0 +1,33 @@
+title: Faces, skin, hair and bodies
+icon: 🎭
+status: decided
+note: partly in the game: sex, faces by people, beard, hair colour and skin shade
+order: 190
+updated: 2026-11-07
+authority: character-decisions > Characters: rules
+authority: character-decisions > Characters: bodies and looks
+
+== summary
+Your looks never change how you play; they are yours to choose within what suits your people. Each people has its own set of faces with a default, beards are shared by all, and each people offers its own skin shades with a fine slider. More choices of clothing, hair and beards are to come before the public sees the game.
+
+== facts
+none | effect of your looks on how you play
+about 3 | skin shades for each people, with a fine slider
+55 to 85 | ages for faces that look elderly
+1.6 mm | the largest a piercing can be
+
+== detail
+- **Faces:** every people has its own set, with a default for men and for women. Some faces appear in more than one people's set.
+- **Age:** faces that look elderly are only for ages 55 to 85. Every other face is meant to be ageable: greying hair, beard and brows, an older skin, and small changes to the face's shape. That ageing was not checked in the game.
+- **Beards:** one shared list, plus none, usable on any male face. A face starts on its own beard.
+- **Skin:** about three shades for each people with a fine slider. A mixed character gets the shades of all its peoples. Each people starts on its middle shade. Characters already made keep the skin they had. Beyond that, the sliders are there so players can vary how their people look.
+- **Female characters** have chest sliders for size and shape. They never change the [[peoples/hit-body|hit body]]. Not checked in the game.
+- **Piercings** are small, 1.6 mm at most, and there are never gauges, plugs, tunnels or stretched lobes.
+- **Mouths:** moving the jaw to talk is left out for now; a small movement may come when talking characters are built.
+- **In the installed game** (going by its code): sex, a face from your people's set, beard, hair colour and skin shade can be chosen.
+
+== words
+Nov 7, 2026 | "We just need like 3 shades with sliders I think." | on skin choices for each people
+Nov 7, 2026 | "where they can all use all the beards" | on beards
+Nov 7, 2026 | "Elderly presets are restricted to elderly ages, but the others can be aged up" | on faces and age
+Nov 8, 2026 | "We will get to that before anyone public sees it" | on clothing, hair and beard options

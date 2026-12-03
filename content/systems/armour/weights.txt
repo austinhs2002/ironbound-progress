@@ -1,0 +1,50 @@
+title: What a full kit weighs
+icon: ⚖️
+status: decided
+note: starting numbers; no armour can be worn yet
+order: 50
+updated: 2026-11-30
+authority: armour-plan > Newest direction
+authority: armour-decisions
+
+== summary
+The weights follow real armour: all three layers in steel, with iron mail, come to about 38 kg, the weight of a real fifteenth-century harness. Mail over a gambeson is about 13 kg, and a gambeson alone is 3 kg. Mythril is the light exception: about 23 kg for all three layers. Steel plate over just a gambeson weighs 28 kg, enough to sink you, and that is intended; mythril plate worn the same way can still swim.
+
+== facts
+22 to 25 kg | bronze, iron and steel plate sets
+15 kg | mythril plate set, the lightest
+40% | mail's weight against the same metal's plate set
+6 kg | the leather set
+28 kg | steel plate and gambeson, where everyone sinks
+
+== detail
+- **Plate sets:** bronze 22 kg, iron 24, steel 25, mythril 15. These already sit inside the 20 to 25 kg of a real plate harness.
+- **Gambeson:** 3 kg a full set.
+- **Mail:** 40% of the same metal's plate set. Iron mail is about 9.6 kg a full set, so the shirt alone is about 6 kg. Fine mythril mail, 10% lighter again, is about 5.4 kg.
+- Padding's weight counts on top of the set weights (Nov 10: "counts on top").
+
+| Kit | Total |
+|---|---:|
+| Light: leather set | 6 kg |
+| Light: gambeson alone | 3 kg |
+| Medium: iron mail over gambeson | about 12.6 kg |
+| Heavy: mythril plate and gambeson | 18 kg |
+| Heavy: bronze plate and gambeson | 25 kg |
+| Heavy: iron plate and gambeson | 27 kg |
+| Heavy: steel plate and gambeson | 28 kg |
+| All three: bronze plate, iron mail, gambeson | about 34.6 kg |
+| All three: iron plate, iron mail, gambeson | about 36.6 kg |
+| All three: steel plate, iron mail, gambeson | about 37.6 kg |
+| All three: mythril plate, fine mythril mail, gambeson | about 23.4 kg |
+
+**Plate and swimming** (confirmed Nov 30): everyone sinks from 28 kg carried. Steel plate over a gambeson is at that line by design, before anything else is carried. Iron, at 27 kg, sinks once about a kilogram more is carried. Mythril plate and a gambeson still swim with a light load. See [[armour/turning-swimming]].
+
+**The honest cost** (the plan's own note): a real full mail set weighed about 15 kg or more, and the real 35 kg kits had only mail patches. When these weights were set, plate required full mail under it, so mail was made lighter than life for the total to come out right. Mail's protection is unchanged.
+
+== words
+Nov 30, 2026 | "oh for swimming, yes." | asked whether to keep the Nov 12 weights, so that steel plate with a gambeson sinks
+Nov 12, 2026 | "I suggest we try to conform to this with adjusting individual weights." | on research showing real full kits at about 35 kg, give or take 5
+Nov 12, 2026 | "Yes, use them" | to "Use the proposed weights (gambeson 3 kg, mail 40% of plate, sink line 28 kg)?"
+
+== history
+- **Nov 10, replaced Nov 12:** gambeson 4 kg a set and mail at 70% of the plate set (iron mail about 17 kg). Full steel came to about 46 kg, about 64% of everything an ordinary character can carry.

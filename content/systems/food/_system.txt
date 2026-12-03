@@ -1,0 +1,16 @@
+title: Food and drink
+icon: 🍲
+order: 90
+line: No hunger clock: better food refills more, and everything spoils.
+home: food
+home: food-decisions
+
+== summary
+There is no hunger clock, so food is never a chore: you eat to win back what hard fights and travel have worn away. Better cooking refills more, all food spoils in time, and cooking and brewing are trades of their own. Taverns are where players sell their dishes and drinks, and where an evening happens.
+
+== detail
+**Where it stands.** The food design was settled with the developer on Nov 12. Much of it is in the installed game, going by its code: no hunger clock, worn maximums, eating and resting, foraging and buying ingredients, cooking, brewing, drink, spoiling, recipe books and the tavern. Tavern brawls cannot happen yet. The game's amounts are working numbers, kept easy to change.
+
+**What it rests on** (intended): cooking follows plausible plants, grain, ingredients and tools, and a tool such as a spit improves the result. There is no magical superfood from absurd mixtures.
+
+**The animals' side** belongs to the creatures chapter: [[creatures/keeping-mounts|feeding a horse or donkey]], [[creatures/companions|feeding a companion]] and [[creatures/butchery|how much meat a body gives]]. Carried food is in [[inventory/food-in-the-pack]].

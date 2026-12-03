@@ -1,0 +1,61 @@
+title: Cold and heat waves
+icon: 🌡️
+status: decided
+note: not in the game yet; the shape is answered, but no sizes are set
+order: 180
+updated: 2026-11-19
+authority: creatures-decisions > Creatures and animals
+
+== summary
+Cold places and hot spells will wear on you: first by tiring you, with death only at the extreme. You read the danger from the world around you and one plain status word, with no thermometer. How much armour you wear matters both ways, since heavy armour is bad in heat and can hold off or even cancel cold.
+
+== facts
+3 | classes of people: cold, temperate and hot
+0 to 3 | the four levels of felt temperature
+one step | how far a cold or hot people's limit shifts
+no | thermometer, only one plain status word
+not set | the temperatures, steps and wear speed
+
+== detail
+- **Lethal?** It wears you down first and kills only at the extreme.
+- **Reading it:** cues in the world plus one plain status word. Visual distortion stays very mild until you are near death.
+- **In a fight:** it acts only through stamina, reserves and armour, never through hits or dice.
+- **Armour:** its weight is the one measure, with no extra rule. An open bronze set helps in heat only because it weighs less.
+- **Items:** certain things, such as furs and wraps in a cloak slot, help more against cold or heat than their weight alone. They are kept very plain so players can plan; they still count in the armour weight you carry.
+- **When and where:** cold comes from place (the north, height, night and getting wet). Heat waves are weather lasting several days in Nubia and the desert. No further real-life variation for now. Underground, in deep roads and cave cities, stays mild.
+
+**Peoples differ**, generalised into three classes:
+
+| Class | Peoples | Effect |
+|---|---|---|
+| Cold | Skaldan and all dwarves (Khazan, Frioden, Iwami) | everything starts at colder values |
+| Temperate | all elves, Taranian, Yurtan, Mashi | each limit stretches a little, about half as far |
+| Hot | Nubian, Wuri, Mawkin, Titanids | everything starts at hotter values |
+
+How the steps are laid out was placed on the developer's word to choose what works best: one comfort range per character, worked out once from heritage. A cold people's cold limit is one step lower, a hot people's heat limit one step higher, and a temperate one gets half a step at each end. Mixed heritage takes the weighted average. The felt temperature comes from place, height, time of day, wet, armour weight and item bonuses, and shows as one of four levels, 0 to 3.
+
+**Also decided:**
+- First-circle magic can serve as weather tools: making a spark, drying clothes, sensing water.
+- Camels shrug off heat; horses tire faster in a heat wave away from the river.
+- Northern mounts (walrus, reindeer, mammoth) ignore the cold. A walrus dive soaks a rider who has no water-shedding fur.
+- The Kandake river is a cool corridor during a heat wave.
+- Grazing rules only say where animals cannot graze; they add no rule about packing feed.
+
+Two divine dragons ease these in their own lands; see [[creatures/dragon-rewards]].
+
+== words
+Nov 12, 2026 | "But also a heat wave mechanic. Tie heat wave to nubia, and the cold bites less to Frioden." | approving cold and heat
+Nov 19, 2026 | "The visual distortion should be very mild until we are near death." | reading the danger
+Nov 19, 2026 | "weight of armor should be considered a generlization of too much armor, so bad for hot. Weight of armor on the opposite can oppose or outright negate cold, as a generalization. No extra rule creation. We just take the armor weight value directly. ... Armor weight alone suffices." | armour
+Nov 19, 2026 | "Specific things that more effectively aid against cold and heat ... Exceptions to the armor weight rule. Let's keep it very plain so players can plan properly." | cold and heat items
+Nov 19, 2026 | "Yes, they do. ... We will generalize here." | whether peoples differ
+Nov 19, 2026 | "Colds will have a lower cold value (meaning it all starts in colder values). Hot will have a higher hot value (meaning it all starts when it's hotter values). Temperates will expand both slightly, we can say half might be fair. ... Keep it balanced." | the three classes
+Nov 19, 2026 | "I prefer to keep the rule generalized to weight, which bronze is lighter, as is an open bronze set." | no special case for open bronze
+
+== open
+Every size: the temperatures, the steps, how fast it wears and what each item gives | Not set
+Which class the Spartoi fall in | They are not in the list; they are not a playable people
+
+== history
+- Nov 19: dragon gear as a special kit for hot lands was turned down.
+- Nov 19: open bronze as a special case in heat was turned down.

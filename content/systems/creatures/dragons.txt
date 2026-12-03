@@ -1,0 +1,69 @@
+title: The twelve lair dragons
+icon: 🐉
+status: decided
+note: not in the game yet
+order: 120
+updated: 2026-12-02
+authority: creatures > 3. Fantasy layer
+authority: creatures-decisions > Creatures and animals
+
+== summary
+Twelve named dragons live in twelve lairs: six coloured ones that tend to evil and six metal ones that tend to good. Killing one of the coloured dragons is a serious group undertaking, and killing a metal one is meant to be all but impossible. They are the god-like chromatic and metallic dragons, far bigger than the tameable Wyvern and Drake. A killed dragon's lair stays empty for a few days, somewhere between three and seven, before it returns.
+
+== facts
+at least 4 times | the Drake's size in every dimension
+never | can a lair dragon be tamed
+3 to 7 days | a killed dragon's lair stays empty
+
+== detail
+Our own two families: no names, lore or signature powers are taken from Dungeons and Dragons.
+
+| Dragon | Family | Nature (a proposal, except blue is water) | Lair |
+|---|---|---|---|
+| Red | Elemental | Fire | The crater of the Wasteland's central volcano |
+| Blue | Elemental | Water | Behind the giant waterfall on Dornhald's Spine, Mashi side |
+| Green | Elemental | Forest, venom | The oldest forest inside the Elven Land |
+| White | Elemental | Frost | The high fells of Skaldan above the fjords |
+| Black | Elemental | Rot, drowned dark | A flooded sinkhole in Wuri's jungle lowlands |
+| Yellow | Elemental | Storm, lightning | A lone crag on Yurtan's open steppe |
+| Gold | Divine | Sun, judgement | A buried ruin upriver of Meroe, where Nubia meets the desert |
+| Silver | Divine | Sky, protection | The summit of Hochtaran, above the snow |
+| Copper | Divine | Sea-worn stone, craft | Green-stained sea cliffs on the Dawn Ocean, south of Gohyang |
+| Iron | Divine | Forge, oath | A forge-hall high in Khazan country, west side of the Spine |
+| Mythril | Divine | Magic, the one invented metal | The cave country of the Verathi uplands |
+| Platinum | Divine | Eldest, the high cold | The Spine's highest peak, about 2,700 m, in Frioden's snows |
+
+All twelve lairs are decided. Exact places belong to the map.
+
+**Elemental dragons** are cunning. They talk, trade or demand tribute as well as fight. A bargain is risky and may be broken, but betrayal is not certain. Now and then one flies out over the land around its lair, taking livestock, game and sometimes a traveller. It never comes near a town's guards and can't be fought out there; an empty sky tells you it has been killed.
+
+**Divine dragons** tend to good. Some players they receive and speak with; others they warn off, and attack.
+
+**How hard** (decided Nov 11): an elemental dragon is a serious group commitment. A divine dragon is close to unkillable at today's limits, a fight players are not expected to win until those limits are raised. A lair needs fair ways in and out, with no spot from which the dragon can be hit without being able to answer.
+
+**Return:** a lair is empty for a varying time between 3 and 7 real days.
+
+**Four kinds of dragon** (said Dec 2): Wyvern, Drake, chromatic and metallic. The Wyvern and the Drake can be tamed. The chromatic and metallic dragons are basically "gods", at least 4 times bigger than the Drake in every dimension, and can never be tamed. **The twelve lair dragons are the chromatic and metallic dragons** (said Dec 2): the six coloured, elemental dragons are the chromatic ones and the six metal, divine dragons the metallic ones. So every lair dragon is god-like, at least 4 times the Drake's size, and never tameable, and the Wyvern and the Drake are never lair dragons.
+
+**Taming:** the twelve lair dragons can never be tamed (said Nov 10, and again Dec 2). The tameable dragons are the Drake, the winged dragon we have, and the wingless Wyvern (said Dec 2), with a skill requirement that starts below 100 and ends above 100, for example 80 to 150, so success is a low chance for now. See [[creatures/taming]].
+
+**Claw attacks** (decided Dec 2): a dragon strikes with its claws standing still, without lunging forward.
+
+== words
+Nov 11, 2026 | "Make it so the water dragon is a blue dragon. And we want to follow roughly DnD's chromatic/metallic split, but without infringing. We'd have elemental (colored) dragons, which tend to evil behavior. And divine (metal) dragons, which tend to be good." | on the two families
+Nov 11, 2026 | "We need Gold Silver Copper Iron Mythril Platinum on the divine side. Red Blue Green White Black Yellow on the color side. Let's find them places." | on the number of dragons
+Nov 11, 2026 | "Cunning, but let's not be absolute that it \"always turns on you\"" | on meeting an elemental dragon
+Dec 2, 2026 | "No, the lair dragons can never be tamed" | on whether the lair dragons can be tamed
+Dec 2, 2026 | "Yes, they are" | asked "Are the twelve lair dragons the chromatic and metallic ones?"
+Dec 2, 2026 | "yeah, so there's like 4 types of dragons. Wyvern, Drake, chromatic, metallic. Wyvern and Drake (the one we have), can be tamed. chromatic and metallic should be x4 or more bigger dimensionally, and are basically \"gods\" and cannot be tamed." | on the four kinds of dragon
+Dec 2, 2026 | "the unmade wingless wyvern and the made Winged dragon can all be tamed. But their skill requirement (where you can start successfully to where you are 100% successful) begins below 100, and ends after 100. Say, like 80 to 150. This means taming them is inherently low chance without some future mechanic or something." | on taming dragons
+Nov 11, 2026 | "The lair is empty for a variable time between 3 and 7 days." | on a killed dragon
+
+== open
+Whether a dragon can be ridden | Not yet answered
+What decides whether a bargain with an elemental dragon holds | The dragon's own interest, and what you offer
+How often elemental dragons fly out, how far, and whether divine ones are seen abroad | Not yet set
+
+== history
+- A Nov 17 line called dragons exceptionally hard to tame. On Dec 2 the developer made clear that the lair dragons can never be tamed, and that the hard skill range, for example 80 to 150, is for the Drake and the Wyvern. Later that day he named four kinds of dragon, and said the twelve lair dragons are the chromatic and metallic ones.
+- Until Nov 11 there were to be about five to seven dragons, one for each great land. Twelve replaced that the same day.

@@ -1,0 +1,40 @@
+title: Making a character
+icon: 🪞
+status: decided
+note: partly in the game: the creator, for the human peoples
+order: 130
+updated: 2026-11-10
+authority: character-decisions > Characters: bodies and looks
+authority: progression-decisions > Progression
+authority: spec-attributes > Purchased and effective scores
+authority: ui-decisions
+
+== summary
+You make a character by choosing a people, then a body and face, spending a pool of points on six attributes, and picking four things you are good at. Sliders start spread to suit your people, with small arrows for single points, and a live preview shows what your choices give you. You can come back and change the character later.
+
+== facts
+6 | attributes to spend points on
+4 | things you are good at to pick
+18 to 85 | ages you can choose
+500 | starting standing with your own people
+200 | starting standing elsewhere, out of 1,000
+
+== detail
+**In the installed game** (going by its code):
+
+- **People:** one of the six human peoples, or a mixture ([[peoples/mixed-ancestry]]). Each shows a card with a tagline, homeland, capital and three lines of history.
+- **Body:** sex, a face from your people's set, beard, hair colour and skin shade ([[peoples/looks]]); age 18 to 85 ([[peoples/age]]); height in 2 cm steps and a build from emaciated to obese ([[peoples/height-and-build]]).
+- **Attributes:** Strength, Dexterity, Constitution, Intelligence, Wisdom and Psyche, bought from your pool ([[peoples/potential]]), with sliders, one-point arrows and a reset. The starting spread is in proportion to your people's limits. A live preview shows health, stamina, carry, armour capacity, run, sprint and jump. Armour capacity has no effect yet.
+- **Aptitudes:** four picks ([[stats/aptitudes]]).
+- **Starting standing by birth** is shown: 500 with your own people if you are at least 12 sixteenths theirs (three quarters, the 75% the design asks for), and 200 elsewhere, out of 1,000. Little in the game uses it yet.
+- **Changing later:** "Edit character" opens the creator again, with no lockout. This is how attributes change today; the planned way is [[stats/town-training]].
+
+**How scores are meant to be shown** (decided; not checked in the game):
+
+- The score you will actually have is the big number on the right, with the sum that makes it (the base of 10 plus your points) in smaller text on the left, in the creator and on the character screen.
+- The specification also asks for the working score, the points paid in and the working maximum to be shown apart, with the maximum marked by the change from age and then from weight. While weight hides points you have paid for, it shows how many more it takes before the score rises.
+
+== words
+Nov 9, 2026 | "yeah sliders at proportional … Make little arrows for granular single digit changes" | on the starting spread of attributes
+Nov 9, 2026 | "Put the big number on the right what score you're getting, and show the 10 base + 90 math in smaller text on the left" | on how a score is shown
+Nov 9, 2026 | "No lockout. We're going to keep it for a while." | on going back into the creator with an existing character

@@ -1,0 +1,37 @@
+title: Selling your food at the tavern
+icon: 📜
+status: decided
+note: partly in the game: taverns sell food and take player listings
+order: 150
+updated: 2026-11-12
+authority: food > Settled (continued)
+authority: food-decisions > Food and drink
+
+== summary
+Cooks and brewers can list their own meals and drinks on the tavern menu at a price they choose, while the tavern's own plain food stays cheap. The menu shows who made each dish and how good it is. Once the food is in your hand, it never names its maker.
+
+== facts
+10% | listing fee, paid up front
+fixed | low prices for the tavern's own plain food
+
+== detail
+**Selling** (decided Nov 12): tavern sales follow the broker's rules. The cook sets the price, pays a 10% listing fee up front (lost if it does not sell), and collects the coin at that tavern. The tavern's own plain food is sold at fixed low prices. Food listed there keeps spoiling.
+
+**The maker's name** shows on the tavern menu and broker listing, never on the food itself. That way people can ask each other who made a dish.
+
+**Quality:** the menu and broker show the quality word (plain, good, fine, masterwork) with the maker. In your pack, food shows only a hint; see [[inventory/food-in-the-pack]].
+
+**In the installed game** (going by its code): the tavern menu sells food, and there are tavern listings. The maker's name and quality word on the menu were not checked.
+
+The newer free listings for cheap goods at a broker are in [[materials/broker]].
+
+== words
+Nov 12, 2026 | "Player sets price, broker rules (Recommended)"
+Nov 12, 2026 | "What's the immersion gained or loss by saying who made it? Wouldn't it be more fun if someone's asking "who made this?" rather than the food item says so. And players more direclty just see through the menu? Never who made it on the food item, but if it's being disbursed through a menu, it should say on the "broker" or "menu"."
+Nov 12, 2026 | "Shown on menu, sensed in hand (Recommended)"
+
+== open
+Does the Nov 23 rule of free broker listings under 1 gold also apply at a tavern? The tavern follows the broker's rules (Nov 12), and the broker's fee was narrowed later. | Not asked.
+
+== history
+- Nov 12: a maker's name on every dish was proposed and turned down.

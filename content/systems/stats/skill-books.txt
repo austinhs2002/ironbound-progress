@@ -1,0 +1,53 @@
+title: Learning from books
+icon: 📚
+status: decided
+note: partly in the game: the reading slot and books for eight trade and animal skills
+order: 150
+updated: 2026-11-09
+authority: growth > 3. Skills
+authority: progression-decisions > Progression
+
+== summary
+You learn a skill by putting its book in your reading slot, and it reads itself, anywhere, whether you are playing or not. Common books are quick and rare ones take much longer, and while you read, small tips teach you how the skill works. One book at a time, and a finished book is used up.
+
+== facts
+1 | book at a time in the reading slot
+about 10 minutes | a common book to 100
+about an hour | a moderate book to 100
+2 or more | volumes of a rarer book, an hour each
+10 | points a volume for a very rare book
+
+== detail
+- A book puts the skill into your character and raises it by itself, one point at a time, to what the book can reach. Using a skill never raises it.
+- **The reading slot** reads at all times, anywhere, online or offline.
+- A book in the slot stays yours even through death. A book still in your pack can be looted.
+- Only one book at a time: the next cannot go in until this one is finished.
+- A finished book is used up. Right-clicking the slot cancels the book and destroys it.
+- With a full pool, a book takes points from skills you marked −; otherwise it waits in the slot ([[stats/skills]]).
+
+**How long** (Nov 9, refining the same day's "most books take about an hour"):
+
+| Book | Time to 100 | Examples |
+|---|---|---|
+| Common | about 10 minutes | most common books |
+| Moderate | about an hour | one weapon skill such as swords, or medium armour |
+| Rarer | two or more volumes, an hour each | |
+| Very rare | 10 points a volume | travel between dimensions, world-shaking magic |
+
+The very rare books stay as their own top tier; that is how the newer line was read. How rare the books are is the main limit.
+
+- **Tips while reading:** small notes appear in a quiet spot on screen about how the skill works in play, such as swing, block, parry and feint for a weapon, or what armour does. Books of a kind give about the same tips. You can turn them off.
+- **Books also teach** secondary skills. For aptitudes, a book or a person can now only swap one pick for another ([[stats/aptitudes]]).
+- Spending trainer time can also win back skill you lowered ([[stats/town-training]]).
+
+**In the installed game** (going by its code): the reading slot reads online or off, one book at a time, with tips and common, moderate and rare books. Books exist for Cooking, Brewing, Butchery, Husbandry, Taming, Creature Control, Beast Mastery and Herding, sold for 15 or 25 silver. There are no weapon or armour books, and nothing grows by use in these skills.
+
+== words
+Nov 9, 2026 | "reading just works, at all times, anywehre. If you put the book in, it's yours to read even if you die. But then it's used up, and you can't put another book in until you finish. If you have one in the inventory, it can be looted."
+Nov 9, 2026 | "Most common books will get you to 100 in 10 minutes or so. And while it's reading, little text pops up in a discreet location for you to notice and get tips on how you operate this behavior in the game."
+Nov 9, 2026 | "moderate books, like say a individual weapon skill (swords) or a medium armor would take a whole hour. They'd all give roughly the same tips." | continuing the same answer
+Nov 9, 2026 | "And rarer books would take 2 or more volumes. 1 hour each"
+Nov 9, 2026 | "It goes into your character reading slot, right click deactivates it, deleting it." | on cancelling a book
+
+== history
+- **Nov 9, refined later that day:** most skills would take one book and about an hour.

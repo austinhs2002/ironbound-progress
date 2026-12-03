@@ -1,0 +1,60 @@
+title: From rock to finished gear, and how long it takes
+icon: 🏭
+status: decided
+note: partly in the game: an extractor, furnace and work table in River Yard; none you set up at the rock
+order: 60
+updated: 2026-11-23
+authority: materials > Agreed
+authority: materials > P1. The chain
+authority: materials > P7. What the first proposal left out
+
+== summary
+Making a full set of steel gear is meant to take one player about two to three hours of mining with a good pack. You can set up a small, slow extractor at the rock and carry home only the ore, standing exposed while it runs. Or you can haul the whole rock to a town's fast, safe extractor.
+
+== facts
+714 | Granite for a full steel set
+24 | rocks a backpack carries
+73 | rocks a frame pack carries
+about 2 hours | for a steel set with ore broken down at the rock
+36 | Granite for a steel one-handed sword
+
+== detail
+**Decided** (Nov 23):
+
+- About **2 to 3 hours** of one player's mining for a full steel set with a good pack, longer with a small one.
+- A small, slow extractor can be set up at the rock, so only ore is carried home, but you are exposed while it runs. A town's extractor is fast and safe.
+- The hours move with the final plate and mail weights.
+
+**The chain (proposed in this form):** mine a rock type; extract its finds at a structure by crushing and sorting; smelt ore into metal at a furnace, burning charcoal made from wood, with limestone added for iron; alloy metals; craft goods. Some rocks are used whole. This follows the real order from the Bronze Age to the Middle Ages. The one game simplification is that every ore sits inside a common rock at a fixed share.
+
+**Hauling decides the pace** (the design's arithmetic, on the settled plate-set weights; a full steel set takes 714 Granite):
+
+| Where the rock is broken down | Backpack (24 rocks) | Frame pack (73 rocks) |
+|---|---|---|
+| At the rock, carrying only ore | about 2 hours, 4 loads of ore | about 2 hours, 2 loads |
+| In town, 5 minutes there and back | 4.5 hours, 30 loads | 2.8 hours, 10 loads |
+| In town, 10 minutes there and back | 7 hours, 30 loads | 3.7 hours, 10 loads |
+
+| Other things | Rock needed |
+|---|---|
+| A steel one-handed sword | 36 Granite (6 minutes, 2 backpack loads) |
+| A flint one-handed sword | about 16 Limestone (3 minutes) |
+| Bronze and iron sets | about as long as steel |
+
+**What an hour buys** (the design's arithmetic, with no time lost to extraction, travel or death): an hour of Granite gives about 12.6 kg of iron, about ten steel one-handed swords or four and a half two-handed ones, or half a full steel set. A full bronze set takes about 1.4 hours of Basalt and half an hour of Granite.
+
+**Fuel and flux (proposed):** 1 kg of charcoal for each kg of ore smelted, 1 kg more for each kg of steel, 5 kg of wood for each kg of charcoal, and 1 kg of limestone for every 10 kg of hematite. A full steel set then burns 96 kg of charcoal (482 kg of wood) and 7 kg of limestone, about a minute of mining. Wood becomes steel's second big material, which gives woodcutters a steady customer. Using limestone this way is a simplification: early real furnaces mostly did without it.
+
+**In the installed game** (going by its code): an extractor, a charcoal furnace and a work table stand in River Yard. Iron, tin, silver and steel can be made. Copper and bronze cannot, because there is no Basalt. The game's amounts and times are working defaults.
+
+Pack sizes are in [[inventory/packs]].
+
+== words
+Nov 23, 2026 | "As proposed, 2-3 h (Recommended)" | to how long a suit of armour should take to mine
+
+== open
+Is steel made by burning charcoal from wood, about 480 kg of wood for a full set? | Yes, with the amounts tuned after play.
+
+== history
+- Nov 23: a faster pace (about an hour for a steel set) and a slower one (an evening for one player) were offered and not chosen.
+- Nov 16: an earlier line saying an hour of Granite made about five one-handed swords had used a two-handed sword's weight, and was corrected.

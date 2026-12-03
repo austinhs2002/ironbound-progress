@@ -1,0 +1,52 @@
+title: Companions and pet points
+icon: 🐕
+status: decided
+note: partly in the game: pet points, growing up, feeding, whistle, follow and stay
+order: 70
+updated: 2026-11-12
+authority: creatures > 4. Rules for players
+authority: creatures-decisions > Creatures and animals
+
+== summary
+How many animals can follow you is set by pet points, not a fixed number. Each animal costs points that grow with its level, your mount counts too, and every animal after the first shrinks the points you have, less so if you have learned Herding. A young animal grows up in about four hours spent out with you and fed.
+
+== facts
+50 | pet points from each of two skills at skill 100
+20 or 5 | points your cap drops per extra animal; 5 with Herding full
+1 hour | to grow up with Husbandry at 100
+about 20 hours | played without food before an animal dies
+
+== detail
+**In the installed game** (going by its code): for the animals placed today there are pet points, feeding, growing up from level 1 to 100 in 4 hours (1 hour at Husbandry 100), and whistle, follow and stay. An unfed animal slows after 6 hours of play and dies after 20. Creature Control, Beast Mastery, Herding and Husbandry are on the skills sheet. **Not checked:** how companions fight, and the meat amounts below.
+
+**Pet points** (decided Nov 10). Two creature-control Action skills, **Creature Control** and **Beast Mastery**, each give 50 points at skill 100, so 100 with both full.
+
+- An animal's cost rises with its level. A horse costs about 7 or 8 at low level and 20 at level 100. A level-100 wolf costs 40.
+- A mount counts like any other animal.
+- Each animal after the first lowers your cap by 20, or by only 5 with **Herding** full. The costs must fit under the lowered cap.
+- Example: a full-level horse and wolf cost 60 points, out of a cap of 80 without Herding or 95 with it full.
+- By the design's arithmetic, a third animal lowers the cap again: to 60 without Herding, where nothing more fits, or 90 with it full, leaving 30 points for a small extra helper.
+
+**Growing up and levelling are one clock** (decided Nov 10). A tamed animal goes from level 1 to 100 in about **4 hours** out and fed, with no fighting or riding needed. The profession skill **Husbandry** shortens that, evenly, to **1 hour** at skill 100. Feeding itself is not the trigger: going unfed is what holds an animal back. A higher level means considerably more health.
+
+**Wolves and bears** raised from a pup or cub become companions that follow you and fight. So can animals tamed grown.
+
+**Feeding a meat-eater** (decided Nov 12): a tamed wolf or bear runs on the same hunger clock as a horse. It weakens after about 6 hours played without food and dies at about 20. It can't graze, so you give it meat or let it eat from a body.
+
+| Companion | Meat to fill it from hungry |
+|---|---:|
+| Wolf | 1.5 kg |
+| Bear | 4 kg |
+| Jumping spider | under 1 kg |
+
+A part meal fills part-way, in proportion, so scraps and small game are worth feeding. A rabbit feeds a wolf.
+
+== words
+Nov 10, 2026 | "This is based on the action skill (rather than profession) you get total creature control  from 2 skills (up to 100). And every time you tame an animal past the first, the pet points decrease while the two creatures add. A skill called herding reduces this penalty." | on how many animals follow you
+Nov 10, 2026 | "I want it to be fairly quick. I don't want people raising cubs, and being too afraid to use them and lose them to griefers." | on raising young
+Nov 10, 2026 | "Out, and fed. Not (during feeding), but by not having the consequences of not being fed." | on how an animal levels
+Nov 12, 2026 | "Half that" | on how much meat fills a companion, against larger proposed amounts
+
+== open
+What other animals cost | Not yet set
+How Herding grows between none and full | Evenly, from 20 down to 5
