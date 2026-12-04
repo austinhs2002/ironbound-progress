@@ -1,11 +1,16 @@
 # The site's own words.
 name: Middlerealm
-tagline: A first-person fantasy world, built by one developer. These are its ideas, system by system.
+tagline: A first-person fantasy world, built by one developer.
 
 == intro
-Middlerealm is an online fantasy game in development. It is meant to be a persistent medieval world seen through your character's own eyes, with moderate, meaningful magic, varied lands, distinct kingdoms, exploration, crafting, trade and full-loot conflict between players. Duels come first: fights are aimed and readable, and everything else has to keep them that way.
+The current build starts around River Yard. Follow the river, take on the Granite errand or try your sword against the village sparring partner.
 
-Choose a chapter, then tap a concept to read its design and see how far along it is. **Full detail** opens every concept in the chapter.
+== update
+## Follow a land to its wildlife
+
+The homepage now opens on a riverbank from the game in development. Pick a land in the atlas to see what lives there, then return to the same land. Use Find from any chapter to jump straight to a place, animal or rule.
+
+[Explore the atlas](world.html#the-lands) · [Try Find](#finder-title)
 
 == detail
 **How to read the full detail.** Every concept names its authority: the design file where it is really kept. This site is a view of those files and never replaces them. A concept with no design file yet says so. Quoted words are the developer's own, with the date they were given. Numbers are working numbers until they are in the game.

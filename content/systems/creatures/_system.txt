@@ -1,7 +1,7 @@
 title: Animals and creatures
 icon: 🐾
 order: 100
-line: Find an animal by its homeland, learn how to keep a mount, or check how its shape, texture and movement are coming along.
+line: Track each animal’s shape, texture and movement, find its homeland, or learn how to keep a mount.
 home: creatures
 attached: animal-map | See the animal map
 == summary
@@ -20,11 +20,6 @@ See which animals belong to each land, from the Kandake river to the northern fj
 Start with the first animals around River Yard, or look up what it takes to keep a horse.
 
 [Hunting and taming](#route-hunting-and-taming) · [Keeping a mount](#keeping-mounts)
-
-## Check the artwork
-Compare shape, texture and movement, and see which animals are already in the game.
-
-[Open the animal board](#progress-board)
 
 == routes
 Habitats and wild creatures | Find a land, a familiar animal or one of the stranger inhabitants. | where-they-live behaviour giants small-creatures

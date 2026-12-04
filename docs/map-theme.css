@@ -7,5 +7,6 @@
 :root[data-theme="dark"] .chip:not([aria-pressed=true]){background:#2e312b}
 :root[data-theme="dark"] :is(.view,.tray){color-scheme:light;--paper:#e9dfc6;--ink:#2f241a;--pen:#3b2d21;--soft:#6a5946;--line:#b5a481}
 @media print{.theme-choice{display:none}}
-.map-nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.map-nav{position:sticky;z-index:80;top:0;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px;min-height:49px;margin-bottom:12px;padding:5px 0;background:var(--paper);border-bottom:1px solid var(--line)}
+#lands button{scroll-margin-top:57px}
 .map-nav a{color:var(--ink);font:600 14px system-ui,sans-serif;text-underline-offset:3px}

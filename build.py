@@ -387,7 +387,7 @@ def load_site():
     return {"name": one(head, "name", "Middlerealm"),
             "tagline": one(head, "tagline"),
             "never": load_never(),
-            "intro": sec.get("intro", ""), "detail": sec.get("detail", "")}
+            "intro": sec.get("intro", ""), "update": sec.get("update", ""), "detail": sec.get("detail", "")}
 
 
 def load_systems():
@@ -651,7 +651,16 @@ THEME_CONTROL = ('<label class="theme-choice" hidden>Theme '
                  '</select></label>')
 
 
-def page(site, systems, title, body, here="", up="", switch=True, desc=""):
+def finder_html(up="", inline=False):
+    return ('<section class="finder%s" id="finder" data-root="%s" aria-labelledby="finder-title" hidden>'
+            '<form role="search"><h2 id="finder-title"><label for="concept-query">Find in Middlerealm</label></h2>'
+            '<input type="search" id="concept-query" placeholder="Try Nubia, lioness or frame pack" '
+            'autocomplete="off" spellcheck="false" aria-controls="concept-results"></form>'
+            '<p class="search-count" role="status"></p><ul id="concept-results" aria-label="Search results" hidden></ul>'
+            '</section>' % (" finder-inline" if inline else "", esc(up)))
+
+
+def page(site, systems, title, body, here="", up="", switch=True, desc="", home=False):
     nav = []
     for s in systems:
         cls = []
@@ -674,16 +683,19 @@ def page(site, systems, title, body, here="", up="", switch=True, desc=""):
         "<title>%s</title>" % esc(title if title == site["name"] else "%s - %s" % (title, site["name"])),
         '<meta name="description" content="%s">' % esc(desc or site["tagline"]),
         favicon, '<script src="%stheme.js"></script>' % up,
-        '<link rel="stylesheet" href="%ssite.css">' % up, '<script defer src="%ssite.js"></script>' % up,
+        '<link rel="stylesheet" href="%ssite.css">' % up, '<script defer src="%ssearch-index.js"></script>' % up,
+        '<script defer src="%ssite.js"></script>' % up,
         "</head>", "<body>", '<a class="skip" href="#main">Skip to content</a>',
         '<input type="checkbox" id="full" class="viewsw" aria-label="Show full detail">' if switch else "",
         '<div class="wrap"><header class="top">',
         '<a class="brand" href="%sindex.html">%s</a>' % (up, brand),
         '<div class="mast-tools"><span class="mast-label">Design notes</span>' + THEME_CONTROL + '</div></header>',
-        '<div class="toolbar"><details class="chapters"><summary>Chapters</summary>'
+        '<div class="toolbar"><div class="reader-nav"><details class="chapters"><summary>Chapters</summary>'
         '<nav class="systems" aria-label="Chapters"><a href="%sindex.html">Contents</a>%s'
-        '<a href="%sopen.html">Open questions</a></nav></details>%s</div>' % (up, "".join(nav), up, sw),
-        '<main id="main">', body, "</main>",
+        '<a href="%sopen.html">Open questions</a></nav></details>'
+        '<button type="button" class="find-toggle" aria-controls="finder" aria-expanded="false" hidden>Find</button>'
+        '</div>%s</div>' % (up, "".join(nav), up, sw),
+        '<main id="main">', "" if home else finder_html(up), body, "</main>",
         '<footer><p>A view of the design, not the design itself: each system\'s own design file is the authority. '
         'Numbers are working numbers until they are in the game. What is marked as in the game comes from the installed game\'s code, not from a play-test.</p></footer>',
         "</div>", "</body>", "</html>", ""])
@@ -698,10 +710,16 @@ def build(check_only=False, review=False):
     sysmap = {s["id"]: s for s in systems}
     cmap = {(s["id"], c["id"]): c for s in systems for c in s["concepts"]}
     files = {}  # relative output path -> bytes
+    search_items = []
+    atlas_returns = {}
+
+    def search_item(title, label, href, lead="", text="", aliases=()):
+        search_items.append([title, label, href, lead, text, aliases])
 
     # Only these reviewed theme assets are packaged for the public site.
     theme = ROOT / "theme"
-    assets = ["aurochs.png", "giant-beetle.png", "barghest.png", "world-atlas.jpg", "armour-layers.jpg"]
+    assets = ["aurochs.png", "giant-beetle.png", "barghest.png", "world-atlas.jpg", "armour-layers.jpg",
+              "home-river-1280.jpg", "home-river-720.jpg", "home-rabbit.jpg"]
     assets.extend(["middlerealm-logo-cobalt-on-light.svg", "middlerealm-logo-one-colour-on-dark.svg",
                    "middlerealm.ico"])
     for name in ["site.css", "site.js", "theme.js", "map-theme.css", "map-lands.js"] + ["assets/" + name for name in assets]:
@@ -781,9 +799,9 @@ def build(check_only=False, review=False):
                 if sid == "animal-map" and name.endswith(".html"):
                     text = text.replace("</head>", '<link rel="stylesheet" href="../map-theme.css">'
                                         '<script src="../theme.js"></script></head>', 1)
-                    text = text.replace("<header>", '<header><div class="map-nav">'
-                                        '<a href="../creatures.html#where-they-live">Back to animal habitats</a>'
-                                        + THEME_CONTROL + '</div>', 1)
+                    text = text.replace("<header>", '<div class="map-nav">'
+                                        '<a id="map-return" href="../creatures.html#where-they-live">Back to animal habitats</a>'
+                                        + THEME_CONTROL + '</div><header>', 1)
                     text = text.replace("</body>", '<script src="../map-lands.js"></script></body>', 1)
                 found = PROJECT_PATH.search(text)
                 if found:
@@ -867,7 +885,7 @@ def build(check_only=False, review=False):
                 err("%s: '%s' shows machinery in the friend's view; say it plainly or move it to '== detail'"
                     % (where, m.group(0)))
 
-    friend_check("site.txt intro", site["intro"] + " " + site["tagline"])
+    friend_check("site.txt intro", " ".join(site[key] for key in ("intro", "tagline", "update")))
     for s in systems:
         friend_check(rel(s["file"]), " ".join([s["title"], s["line"], s["summary"], s["opening"], s["demo"]]))
         for c in s["concepts"]:
@@ -922,6 +940,7 @@ def build(check_only=False, review=False):
         stages = ("Shape", "Texture", "Movement", "Passed")
         words = {"yes": "Passed", "look": "In review", "work": "In progress", "pending": "Awaiting pass"}
         rows = []
+        row_ids = set()
         finished = coats = reviews = in_game = 0
         for r in split_rows(c["board"]):
             if len(r) < 7 or any(x not in ("yes", "look", "work") for x in r[3:6]) \
@@ -929,7 +948,14 @@ def build(check_only=False, review=False):
                 err("%s: invalid animal board row: %s" % (rel(c["file"]), " | ".join(r)))
                 continue
             icon, name = r[:2]
+            row_id = "%s-board-%s" % (c["id"], slug(name))
+            if row_id in row_ids:
+                err("%s: duplicate animal board ID '%s'" % (rel(c["file"]), row_id))
+                continue
+            row_ids.add(row_id)
             game = r[2] == "yes"
+            availability = "In the game" if game else "In development"
+            search_item(name, "Animal progress", "%s.html#%s" % (c["system"]["id"], row_id), availability)
             states = r[3:6] + ["yes" if r[6] == "yes" else "pending"]
             finished += r[6] == "yes"
             coats += r[3:5] == ["yes", "yes"]
@@ -944,11 +970,11 @@ def build(check_only=False, review=False):
             picture = ('<img class="portrait" src="%s" alt="" loading="lazy" width="144" height="94">' % portrait
                        if portrait in files else '<span class="bicon" aria-hidden="true">%s</span>' % esc(icon))
             note = Md(wikilink=wikilink).inline(r[7]) if len(r) > 7 else ""
-            rows.append('<li class="brow" data-game="%d" data-review="%d"><div class="animal">%s<div><h3>%s</h3>'
+            rows.append('<li class="brow" id="%s" data-game="%d" data-review="%d"><div class="animal">%s<div><h3>%s</h3>'
                         '<small class="bin%s">%s</small></div></div><div class="stages">%s</div>'
                         '<p class="bnote">%s</p></li>'
-                        % (game, "look" in states, picture, esc(name), " available" if game else "",
-                           "In the game" if game else "In development", "".join(cells), note))
+                        % (row_id, game, "look" in states, picture, esc(name), " available" if game else "",
+                           availability, "".join(cells), note))
         if not rows:
             return ""
         key = "".join('<span><i class="seg s-%s"></i>%s</span>' % (state, label)
@@ -1064,6 +1090,8 @@ def build(check_only=False, review=False):
                 err("%s: invalid atlas land, habitat or map position for %s" % (rel(c["file"]), name))
                 continue
             seen.add(land_id)
+            search_item(name, "World atlas", "%s.html#%s" % (c["system"]["id"], land_id),
+                        plain(split_sentence(terrain)[0]), plain(terrain + " " + places))
             x, y = (float(v) for v in coords)
             label_class = " align-end" if x > 80 else ""
             pins.append('<a class="land-pin%s" href="#%s" style="left:%g%%;top:%g%%" aria-label="%s">'
@@ -1071,9 +1099,13 @@ def build(check_only=False, review=False):
                         (label_class, land_id, x, y, esc(name), esc(name)))
             options.append('<option value="%s">%s</option>' % (land_id, esc(name)))
             chart = sources.get("animal-map", {}).get("href")
+            atlas_url = "%s.html#%s" % (c["system"]["id"], land_id)
+            if chart in attach_text:
+                atlas_returns[land_id] = [name, atlas_url]
+                chart += "?from=" + land_id
             link = ('<a class="wildlife-link" href="%s#land-%s">See wildlife on the map <span aria-hidden="true">→</span></a>'
                     % (esc(chart), esc(habitat))) if chart else ""
-            lands.append('<details class="land-card" id="%s"%s><summary>%s</summary>'
+            lands.append('<details class="land-card" id="%s" tabindex="-1"%s><summary>%s</summary>'
                          '<p class="terrain">%s</p><dl><dt>People</dt><dd>%s</dd>%s</dl>%s</details>' %
                          (land_id, " open" if not lands else "", esc(name), inline(terrain), inline(people),
                           '<dt>Places</dt><dd>%s</dd>' % inline(places) if places else "", link))
@@ -1081,7 +1113,8 @@ def build(check_only=False, review=False):
         return ('<section class="atlas" id="%s" aria-label="%s"><figure class="atlas-figure">'
                 '<figcaption>Planned world</figcaption><div class="atlas-sheet"><img src="assets/world-atlas.jpg" '
                 'alt="Map of the lands around the Middle Sea" width="2048" height="1755">'
-                '<nav aria-label="Lands on the map">%s</nav></div></figure>'
+                '<nav aria-label="Lands on the map">%s</nav></div>'
+                '<button type="button" class="atlas-jump" hidden></button></figure>'
                 '<div class="atlas-info"><label class="atlas-picker" hidden>Choose a land<select>%s</select></label>'
                 '<div class="land-cards">%s</div></div></section>'
                 '<details class="world-more world-background" id="%s--numbers"><summary>World size and design notes</summary>'
@@ -1201,7 +1234,8 @@ def build(check_only=False, review=False):
             parts.append(demo_html(s))
         if not parts:
             return ""
-        return '<div class="chapter-opening opening-%s">%s</div>' % (esc(key), "\n".join(parts))
+        anchor = ' id="creature-guides"' if key == "creatures" else ""
+        return '<div class="chapter-opening opening-%s"%s>%s</div>' % (esc(key), anchor, "\n".join(parts))
 
     def home_html(s):
         out = []
@@ -1233,7 +1267,7 @@ def build(check_only=False, review=False):
             plate = chapter_plate(s)
             art = '<img class="chapter-plate" src="%s" width="260" height="160" alt="">' % plate if plate else ""
             if s["opening"] or s["demo"]:
-                if s["demo"]:
+                if s["demo"] or s["id"] == "creatures":
                     art = ""
                 b = ['<article class="book feature-book"><header class="feature-head"><div><h1>%s</h1>'
                      '<p>%s</p></div>%s</header>' % (esc(s["title"]), Md().inline(s["line"]), art)]
@@ -1255,6 +1289,13 @@ def build(check_only=False, review=False):
                 chapter_notes.append('<p class="meta">Design file: %s.</p>' % home_html(s))
             chapter_notes.append('</details>')
         guide = bool(s["routes"])
+        boards = [c for c in s["concepts"] if c["board"]]
+        if guide and boards:
+            anchor = "creature-guides" if s["id"] == "creatures" else "chapter-concepts"
+            b.append('<a class="skip-board" href="#%s">Skip to habitats and guides</a>' % anchor)
+            for c in boards:
+                b.append('<details class="board-drawer" open><summary>Animal art progress</summary>%s</details>'
+                         % board_html(c))
         if s["opening"] or s["demo"]:
             b.append(chapter_opening(s))
         if not guide:
@@ -1263,11 +1304,8 @@ def build(check_only=False, review=False):
             b.append('<p class="attach">%s</p>' % attached_html(s))
         if not s["filled"]:
             b.append('<p class="stub">Not yet written. The design exists; this chapter has not been written from it yet.</p>')
-        boards = [c for c in s["concepts"] if c["board"]]
         if guide:
             b.append(grouped_chapter(s, borrowed))
-            for c in boards:
-                b.append('<details class="board-drawer"><summary>Animal art progress</summary>%s</details>' % board_html(c))
             b.extend(chapter_notes)
         else:
             if boards:
@@ -1297,38 +1335,57 @@ def build(check_only=False, review=False):
 
     # --- front page: the contents
     allc = [c for s in systems for c in s["concepts"]]
-    b = ['<header class="hero"><div><h1>Design notes</h1><p class="tagline">%s</p>'
-         '<div class="lede">%s</div></div><img class="cover-art" src="assets/aurochs.png" '
-         'alt="Ink illustration of an aurochs" width="480" height="320"></header>'
-         % (esc(site["tagline"]), md(site["intro"]))]
+    b = ['<header class="home-hero"><div class="home-lead"><h1>%s</h1>'
+         '<p class="home-tagline">%s</p><div class="lede">%s</div></div>'
+         '<figure class="landscape-frame"><div class="landscape-window"><img src="assets/home-river-1280.jpg" '
+         'srcset="assets/home-river-720.jpg 720w, assets/home-river-1280.jpg 1280w" '
+         'sizes="(max-width: 720px) 90vw, (max-width: 1300px) 55vw, 700px" width="1280" height="720" '
+         'alt="Sunlight falls across a wooded riverbank and reflects off the water" fetchpriority="high"></div>'
+         '<figcaption>Riverbank &middot; Landscape development capture</figcaption></figure>'
+         '<div class="home-start"><a class="home-primary" href="world.html#walkable-land">What’s in the game</a>'
+         '<a href="world.html#the-lands">Explore the world atlas</a></div></header>'
+         % (esc(site["name"]), esc(site["tagline"]), md(site["intro"]))]
     b.append('<div class="book">')
-    # Index only text from the public overview. Resolve concept links just as the entry renderer does.
-    search_items = []
+    b.append('<section class="home-wildlife" aria-labelledby="home-wildlife-title">'
+             '<figure><img src="assets/home-rabbit.jpg" alt="Close-up of Middlerealm’s rabbit model" '
+             'width="640" height="440" loading="lazy"><figcaption>Rabbit &middot; Model preview</figcaption></figure>'
+             '<div><h2 id="home-wildlife-title">Wildlife in Middlerealm</h2>'
+             '<p>Meet the animals around River Yard and see what lives in the lands beyond.</p>'
+             '<a href="creatures.html">Browse creatures <span aria-hidden="true">→</span></a></div></section>')
+    b.append(finder_html(inline=True))
+    # Use public summaries for discovery and give a few common questions direct answers.
+    aliases = {
+        ("world", "walkable-land"): ("what can i do today", "what is in the game", "playable area", "river yard"),
+        ("peoples", "creator"): ("build a character", "make a character", "character creation", "create a character"),
+        ("creatures", "where-they-live"): ("where do lions live", "animal habitats", "wildlife by land"),
+        ("creatures", "keeping-mounts"): ("taming horse", "tame a horse", "get a horse"),
+        ("creatures", "taming"): ("tame animals",),
+    }
+
     def visible(text):
         return html.unescape(re.sub("<[^>]+>", "", Md(wikilink=wikilink).inline(text)))
 
     for c in allc:
         chapter = c["system"]
+        key = (chapter["id"], c["id"])
         first = " ".join(re.split(r"\n\s*\n", c["summary"].strip())[0].splitlines())
         lead, _ = split_sentence(first)
-        search_items.append([c["title"], chapter["title"], chapter["id"] + ".html#" + c["id"],
-                             visible(lead), visible(c["summary"])])
-    payload = json.dumps(search_items, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
-    b.append('<section class="finder" aria-labelledby="finder-title" hidden><h2 id="finder-title">'
-             '<label for="concept-query">Find a concept</label></h2><input type="search" id="concept-query" '
-             'placeholder="Search concepts and chapters" autocomplete="off" aria-controls="concept-results">'
-             '<p class="search-count" role="status"></p><ul id="concept-results" hidden></ul></section>'
-             '<script type="application/json" id="concept-index">%s</script>' % payload)
+        search_item(c["title"], chapter["title"], "%s.html#%s" % key, visible(lead),
+                    visible(c["summary"]), aliases.get(key, ()))
+    for key, label, description, terms in (
+        ("planner", "Character planner", "Try a build in the planner.", ("build a character", "plan a character")),
+        ("animal-map", "Animal map", "See where wildlife lives across Middlerealm.", ("wildlife map", "habitat map")),
+    ):
+        tool = sources.get(key)
+        if tool and (href := tool.get("href")) and (href.startswith("https://") or href in files):
+            search_item(label, "Tool", href, description, aliases=terms)
+    files["search-index.js"] = "const siteSearchIndex = " + json.dumps(
+        search_items, ensure_ascii=False, separators=(",", ":")) + ";\n"
     recent = sorted((c for c in allc if c["updated"]), key=lambda c: c["updated"], reverse=True)[:12]
-    if recent:
-        b.append('<section class="latest"><h2>Latest decisions</h2><ul>')
-        for c in recent[:3]:
-            chapter = c["system"]
-            b.append('<li><a href="%s.html#%s"><strong>%s</strong><span>%s</span>'
-                     '<time datetime="%s">%s</time></a></li>'
-                     % (chapter["id"], c["id"], esc(c["title"]), esc(chapter["title"]),
-                        esc(c["updated"]), nice_date(c["updated"])))
-        b.append('</ul></section>')
+    if site["update"]:
+        b.append('<section class="site-update" aria-label="Site update">'
+                 '<p class="update-type">Site update</p><div>%s</div></section>'
+                 % md(site["update"], hshift=0, idprefix="update-"))
     b.append('<h2 class="contents">Contents</h2><ol class="toc">')
     for number, s in enumerate(systems, 1):
         unwritten = ' <small class="unwritten">Not yet written</small>' if not s["filled"] else ""
@@ -1353,9 +1410,9 @@ def build(check_only=False, review=False):
             sum(len(open_rows(c)) for c in s["concepts"])))
     d.append("</tbody></table></div>")
     d.append('<p><a href="open.html">All %d open questions</a></p>' % len(all_open))
-    if recent[3:]:
-        d.append('<h2 class="sec">More recent decisions</h2><ul class="recent">')
-        for c in recent[3:]:
+    if recent:
+        d.append('<h2 class="sec">Recent design decisions</h2><ul class="recent">')
+        for c in recent:
             d.append('<li><span class="when">%s</span> %s <a href="%s.html#%s">%s</a> <span class="in">%s</span></li>' % (
                 nice_date(c["updated"]), seal(mark_of(c), 14, KEY_LABEL[mark_of(c)]), c["system"]["id"], c["id"],
                 esc(c["title"]), esc(c["system"]["title"])))
@@ -1363,7 +1420,7 @@ def build(check_only=False, review=False):
     if site["detail"]:
         d.append(md(site["detail"]))
     b.append('<div class="dense frontdense">%s</div>' % "\n".join(d))
-    files["index.html"] = page(site, systems, site["name"], "\n".join(b))
+    files["index.html"] = page(site, systems, site["name"], "\n".join(b), home=True)
 
     # --- open questions
     b = ['<article class="book"><header class="chaphead"><h1>Open questions</h1>'
@@ -1396,6 +1453,15 @@ def build(check_only=False, review=False):
         files[s["href"]] = page(site, systems, s["title"],
                                 "".join(note) + '<article class="mirror">%s</article>' % body,
                                 up="../", switch=False)
+
+    # The animal map uses only public atlas destinations as return links.
+    chart = sources.get("animal-map", {}).get("href")
+    if atlas_returns and chart in attach_text:
+        payload = json.dumps(atlas_returns, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+        attach_text[chart] = attach_text[chart].replace(
+            '<script src="../map-lands.js">', '<script type="application/json" id="atlas-returns">%s</script>'
+            '<script src="../map-lands.js">' % payload, 1)
+        files[chart] = attach_text[chart].encode("utf-8")
 
     # --- never-list over everything written
     for path, data in files.items():

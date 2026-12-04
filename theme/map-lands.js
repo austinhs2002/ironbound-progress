@@ -10,3 +10,15 @@ function openLinkedLand() {
 }
 openLinkedLand();
 addEventListener('hashchange', openLinkedLand);
+
+const atlasData = document.getElementById('atlas-returns');
+const fromAtlas = new URLSearchParams(location.search).get('from');
+if (atlasData && fromAtlas) {
+  const lands = JSON.parse(atlasData.textContent);
+  if (Object.hasOwn(lands, fromAtlas)) {
+    const [name, destination] = lands[fromAtlas];
+    const link = document.getElementById('map-return');
+    link.textContent = 'Back to ' + name.replace(/^The /, 'the ') + ' in the atlas';
+    link.href = '../' + destination;
+  }
+}
