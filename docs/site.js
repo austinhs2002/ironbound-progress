@@ -256,3 +256,52 @@ function bindAtlas(atlas) {
   atlas.classList.add('interactive');
   return () => showLand(active);
 }
+
+// The Chronicle: the ribbon that follows the reader, and headings written in at first sight.
+(function () {
+  const root = document.documentElement;
+  if (!document.querySelector('.wrap')) return;
+  const ribbon = document.createElement('div');
+  ribbon.className = 'ribbon';
+  ribbon.setAttribute('aria-hidden', 'true');
+  ribbon.innerHTML = '<i></i>';
+  document.body.appendChild(ribbon);
+  let waiting = false;
+  const read = () => {
+    waiting = false;
+    const room = root.scrollHeight - innerHeight;
+    root.style.setProperty('--read', room > 0 ? Math.min(1, scrollY / room).toFixed(4) : '0');
+  };
+  addEventListener('scroll', () => { if (!waiting) { waiting = true; requestAnimationFrame(read); } }, {passive: true});
+  addEventListener('resize', read);
+  read();
+
+  // Nothing is ever hidden unless it can be shown again. A heading that is still unwritten
+  // has no visible area, so the browser's own "is it in view" watcher never reports it:
+  // measure where each one sits instead.
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  let unseen = [];
+  const mark = (selector, name) => {
+    for (const el of document.querySelectorAll(selector)) { el.classList.add(name); unseen.push(el); }
+  };
+  mark('.home-play > h2, .home-next > h2, .play-group, h2.contents, .world-guides > h2, .feature-head h1', 'write');
+  mark('.play-list li, .home-next li, .toc li', 'rise');
+  root.classList.add('inked');
+  let looking = false;
+  const look = () => {
+    looking = false;
+    const floor = innerHeight * 0.95;
+    let n = 0;
+    unseen = unseen.filter(el => {
+      const box = el.getBoundingClientRect();
+      if (box.top > floor || (box.width === 0 && box.height === 0)) return true;
+      el.style.setProperty('--d', (box.bottom < 0 ? 0 : n++ * 45) + 'ms');
+      el.classList.add('in');
+      return false;
+    });
+  };
+  const soon = () => { if (unseen.length && !looking) { looking = true; requestAnimationFrame(look); } };
+  for (const kind of ['scroll', 'resize', 'click', 'keyup', 'toggle']) addEventListener(kind, soon, {passive: true, capture: true});
+  addEventListener('load', soon);
+  look();
+})();
