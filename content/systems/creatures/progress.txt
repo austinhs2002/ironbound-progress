@@ -24,34 +24,34 @@ The board at the top of this chapter shows each animal as a four-part bar: shape
 # picture | name | in the game (yes/no) | shape | texture | movement | passed as a whole (yes/no) | what is being worked on
 # shape, texture, movement: yes = passed, look = a fix waits for a look, work = being worked on
 🪲 | Giant beetle | yes | yes | yes | yes | yes | finished
-🐂 | Aurochs | no | yes | work | work | no | its coat is fixed and waiting to be filmed; a stiff walk
-🐕 | Barghest | no | yes | yes | look | no | feet floating, with a fix to look at; its wary approach is waiting to be filmed
-🐻 | Bear, black | no | yes | yes | look | no | its death movement
-🐻 | Bear, brown | yes | yes | work | look | no | its fur; a death fix to look at
-🐻‍❄️ | Bear, polar | no | look | look | look | no | its second part is ready to look at: the paw, the run and slide fixes
+🐂 | Aurochs | no | yes | work | work | no | coat being redone; revised walk, turns and rest being checked
+🐕 | Barghest | no | yes | yes | look | no | ground placement ready for review; walk and run still being checked
+🐻 | Bear, black | no | yes | look | look | no | death movement and finer hair on the back ready for review
+🐻 | Bear, brown | yes | yes | look | look | no | reworked coat and death movement ready for review
+🐻‍❄️ | Bear, polar | no | look | look | look | no | first look approved; revised paw, run and slide fixes ready for review
 🦬 | Bison | yes | yes | yes | work | no | eyes, face and beard touch-ups, and floating
-🐪 | Camel, wild | no | yes | work | work | no | fur on the neck and back
+🐪 | Camel, wild | no | yes | look | work | no | neck and back hair ready for review; walk slide still being fixed
 🏹 | Centaur | no | yes | yes | look | no | movement fixes, several to look at
-🦗 | Cricket, giant | no | yes | yes | work | no | death, turns and distant detail are fixed and waiting to be filmed
+🦗 | Cricket, giant | no | yes | yes | look | no | turns ready for review; death movement still being fixed
 🐊 | Crocodile | no | yes | look | work | no | sharper skin to look at; floating a little
 🐦‍⬛ | Crow | no | yes | yes | look | no | movement fixes to look at
 🦌 | Doe | yes | yes | yes | work | no | movement
 🫏 | Donkey | yes | yes | yes | yes | no
-🐘 | Elephant | no | look | yes | look | no | death and lying down, and its shape at a distance; its gaits are waiting to be filmed
-🦊 | Fox | yes | yes | yes | work | no | its walk and stop are being fixed now
+🐘 | Elephant | no | look | yes | look | no | lower ear, death and rest fixes ready for review; ridden walk still being fixed
+🦊 | Fox | yes | yes | yes | look | no | walk speed and stops ready for review; eating still to do
 🦒 | Giraffe | no | yes | yes | work | no | movement
-🦍 | Gorilla | no | work | work | work | no | its coat is fixed and waiting to be filmed; head shape
+🦍 | Gorilla | no | work | work | work | no | coat needs another pass; revised head crest and resting motions being checked
 🦅 | Griffon | no | yes | yes | work | no | movement
 🦛 | Hippo | no | yes | yes | look | no | head resting on the ground
 🐎 | Horse | yes | yes | yes | work | no | the movements the game needs
 🐾 | Hyena, spotted | no | yes | work | work | no | fur
 🦎 | Komodo | no | yes | yes | work | no | walk and death; to be scaled up for riding
 🦁 | Lion | no | yes | yes | work | no | attack and death are fixed and waiting to be filmed
-🦁 | Lioness | no | yes | yes | look | no | feet on the ground; her walk and her taming, eating and riding movements are waiting to be filmed
+🦁 | Lioness | no | yes | yes | look | no | walk, turns, taming, eating and ridden movements ready for review
 🦗 | Mantis, giant | no | yes | yes | work | no | movement
-🐉 | Mountain dragon | no | yes | yes | look | no | standing, walking and eating; its wary approach is waiting to be filmed
+🐉 | Mountain dragon | no | yes | yes | look | no | revised standing, walking and cautious approach ready for review
 🐐 | Oryx | no | yes | yes | look | no | lying down and death
-🪶 | Ostrich | no | look | look | work | no | feathers at the base of the neck; a riding slide
+🪶 | Ostrich | no | look | look | work | no | neck feathers and ground placement ready for review; ridden lope still being fixed
 🐼 | Panda, giant | no | work | work | work | no | the face
 🐾 | Pangolin, giant | no | yes | yes | work | no | feet floating
 🪽 | Pegasus | no | work | work | work | no | to be rebuilt on the horse, after the others
@@ -60,7 +60,7 @@ The board at the top of this chapter shows each animal as a four-part bar: shape
 🦏 | Rhino | no | yes | yes | look | no | floating a little and death; its gaits are waiting to be filmed
 🦕 | Sauropelta | no | yes | yes | look | no | a last check to look at; its feet must stay planted
 🐏 | Skullram | no | yes | yes | work | no | feet hopping while it stands
-🦥 | Sloth, giant ground | no | yes | work | work | no | fur
+🦥 | Sloth, giant ground | no | yes | look | work | no | reworked coat ready for review; walk slide still being fixed
 🕷️ | Spider, giant jumping | yes | yes | yes | work | no | movement
 🦌 | Stag | yes | yes | yes | work | no | movement
 🐅 | Tiger, white and orange | no | yes | yes | work | no | attack and death are fixed and waiting to be filmed

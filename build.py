@@ -1463,6 +1463,23 @@ def build(check_only=False, review=False):
             '<script src="../map-lands.js">' % payload, 1)
         files[chart] = attach_text[chart].encode("utf-8")
 
+    # Match each page to its own stylesheet and script revisions after the
+    # search index is generated. Older cached assets can still serve older pages.
+    revisions = {name: sha(data.encode("utf-8")) for name, data in files.items()
+                 if "/" not in name and name.endswith((".css", ".js")) and isinstance(data, str)}
+    asset_ref = re.compile(r'\b(?:href|src)="(?:\.\./)?([\w.-]+\.(?:css|js))"')
+
+    def version_ref(match):
+        version = revisions.get(match[1])
+        return '%s?v=%s"' % (match[0][:-1], version) if version else match[0]
+
+    for path, data in files.items():
+        if path.endswith(".html") and isinstance(data, str):
+            files[path] = asset_ref.sub(version_ref, data)
+    if chart in attach_text:
+        attach_text[chart] = asset_ref.sub(version_ref, attach_text[chart])
+        files[chart] = attach_text[chart].encode("utf-8")
+
     # --- never-list over everything written
     for path, data in files.items():
         if isinstance(data, bytes):
