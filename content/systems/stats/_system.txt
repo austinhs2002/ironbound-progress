@@ -21,3 +21,9 @@ Rules written in other chapters are linked and not repeated: [[inventory/carry|c
 == opening
 ## Find a rule
 [How fast can I run?](#speed-jump--numbers) · [What does Strength do in a parry?](#parry-and-strength--numbers) · [What gives me more stamina?](#health-stamina--numbers) · [How do I learn from a book?](#skill-books)
+
+== routes
+Attributes and movement | See what the six attributes give you, how fast you run and how wide a mount turns. | attributes health-stamina speed-jump mount-turning
+Strength and weapons | Check the Strength a weapon asks for, what gets through a parry and how a hit’s damage is worked out. | strength-rating parry-and-strength combat-damage combat-crafted-weapons combat-wear-and-repair
+Magic numbers | See what Intelligence, Wisdom and Psyche give a spellcaster. | magic-attributes spell-numbers
+Skills and growth | Shift attributes with town trainers, learn skills from books and see what a character works toward. | town-training skills skill-books aptitudes dice-checks combat-combat-skills long-game

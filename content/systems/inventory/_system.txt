@@ -29,3 +29,8 @@ Nothing on this page is designed here. Where two files disagree, the page shows 
 Slot totals include the four you have without a pack. You can get the small sack and frame pack today. The game also holds slot counts for packs you can’t get yet.
 
 [Loads for different characters](#packs--numbers) · [Carrying limits](#carry--numbers)
+
+== routes
+Packs, space and weight | See what you carry today, how slots and packs work and what weight does to you. | today slots packs carry screen armour-turning-swimming
+Storing and hauling | Leave goods at the bank, move a hunted animal or keep food from going off. | bank hauling food-in-the-pack
+Coin, trade and loss | Carry your coin, trade with other players and see what dying is meant to cost. | money materials-player-trade materials-broker losing-it

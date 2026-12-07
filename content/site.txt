@@ -3,14 +3,31 @@ name: Middlerealm
 tagline: A first-person fantasy world, built by one developer.
 
 == intro
-The current build starts around River Yard. Follow the river, take on the Granite errand or try your sword against the village sparring partner.
+Middlerealm is an online fantasy game in the making. It is meant to be a persistent medieval world seen through your character’s own eyes, with moderate, meaningful magic, varied lands, distinct kingdoms, exploration, crafting, trade and full-loot conflict between players.
 
-== update
-## Follow a land to its wildlife
+== play
+# What a player does, one line each: title | system/concept | a sentence that says only what the chapter says.
+# The build reads each concept's status and sorts the line under "in the game today" or "designed".
+Today’s build is small: one village, River Yard, and the land around it. The rest is designed and not in the game yet.
 
-The homepage now opens on a riverbank from the game in development. Pick a land in the atlas to see what lives there, then return to the same land. Use Find from any chapter to jump straight to a place, animal or rule.
+Make a character | peoples/creator | Choose a people, a body and a face, spend your points on six attributes and pick four things you’re good at.
+Walk River Yard | world/walkable-land | Walk the village by its river, the land south of it and a stretch downstream. You can wade, swim and drown.
+Fight with a sword you aim | combat/melee | Attack from the left, the right, overhead or with a thrust. Hold to build charge, let go to strike, or feint.
+Mine rock and work it | materials/mining | Mine Granite at an outcrop. River Yard’s extractor, furnace and work table turn rock into metals, tools and parts.
+Cook, then rest at the tavern | food/tavern | The Common Room has a hearth, beds upstairs for a long rest and a bard in the evening.
+Hunt, tame and ride | creatures/riding | Hunt the first animals near the village, tame the kinds placed so far and ride a horse or a donkey.
+Wear armour in layers | armour/layers | A padded gambeson, then mail, then plate on top. Each step up costs more weight, coin and stamina.
+Cast from a spellbook | magic/book-magic | Ready a few spells, hold a stone as a focus and aim by hand. A cast takes time and breaks if you’re hit.
+Travel to other lands | world/the-lands | A ring of lands lies around an enclosed Middle Sea, from Skaldan in the north to Wuri in the south.
+Face a dragon | creatures/dragons | Twelve named dragons live in twelve lairs. Killing a coloured one is a serious group undertaking.
+Risk what you carry | inventory/losing-it | This is a full-loot world: what you carry can be taken from you. Today death has no cost.
 
-[Explore the atlas](world.html#the-lands) · [Try Find](#finder-title)
+== next
+# Where to go next: picture | title | sentence | link words | where | caption (optional).
+# The picture is a file under theme/assets. Where is a page of this site, or the id of a link in the source list.
+world-atlas.jpg | The world atlas | Pick a land on the map to read about its country, its people and what lives there. | Explore the atlas | world.html#the-lands | Planned world
+home-rabbit.jpg | Wildlife | Meet the animals around River Yard and see what lives in the lands beyond. | Browse creatures | creatures.html | Rabbit · Model preview
+chapters/peoples.jpg | A character of your own | Read how a character is made, then try a build in the planner. | Make a character | peoples.html#creator
 
 == detail
 **How to read the full detail.** Every concept names its authority: the design file where it is really kept. This site is a view of those files and never replaces them. A concept with no design file yet says so. Quoted words are the developer's own, with the date they were given. Numbers are working numbers until they are in the game.

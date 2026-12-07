@@ -5,9 +5,9 @@ How the design site holds a system and a concept. `build.py` enforces everything
 ## The idea
 
 - A **system** is a folder in `content/systems/`. A **concept** is one small text file in it.
-- The site is laid out as a **ledger**: a contents page, a chapter per system, and one line per concept.
-- Every page has two layers. In the **friend's view** (Overview) a line is a status seal, the title, the **first sentence** of the summary and the status. It shows the concept's picture, the title, the status beside the title and the **first sentence** of the summary. One tap opens the rest: the summary, the note and the detail. The **full detail** switch opens everything, with the quotes and the history folded until tapped. The same file feeds both.
-- **The seals are the progress bars.** The contents page shows each chapter’s one-line description. Inside a chapter the tally groups concepts by status, counted from the `status:` lines. Seals differ by shape as well as colour.
+- The site is laid out as a **field manual**: a front page, a chapter per system, and one entry per concept, grouped into topics.
+- Every chapter has two layers. In the **friend's view** (Overview) an entry shows its title and its status. One tap opens the summary, the facts and the note; a second tap opens the design details. The **full detail** switch opens everything, with the quotes and the history folded until tapped. The same file feeds both. The front page has no switch: its progress table sits in a fold under the contents.
+- **The seals are the progress marks.** The contents shows each chapter’s one-line description. Inside a chapter the tally groups concepts by status, counted from the `status:` lines. Seals differ by shape as well as colour.
 - **The half seal** means "decided, and partly in the game". It is not a sixth status: the build shows it when `status:` is `decided` and `note:` **starts** with `partly in the game:`.
 - So the first sentence of a summary **must make sense on its own** and say what the concept is.
 - Do not point a reader at section numbers or places inside a design file ("the plan, section 2.2"): they cannot open it. Do say whose a line is when it matters to its standing ("the plan's proposal", "not asked separately").
@@ -31,7 +31,7 @@ How the design site holds a system and a concept. `build.py` enforces everything
 | Line | Meaning |
 |---|---|
 | `title:` | Plain words. **checked**: required |
-| `icon:` | One emoji shown beside the title. Optional; without it the status seal is shown. A chapter's `_system.txt` takes one too |
+| `icon:` | No longer shown (Dec 7, 2026): an entry shows its title and status mark, and chapters show their engraving. Lines already in the files are ignored and can stay |
 | `status:` | `idea`, `proposed`, `decided`, `building` or `ingame`. **checked** |
 | `note:` | A few words that qualify the status ("starting numbers, to tune in play") |
 | `order:` | Position on the page |
@@ -47,7 +47,7 @@ How the design site holds a system and a concept. `build.py` enforces everything
 | `== facts` | Optional. Up to five tiles shown at the top of the open line, so the key facts can be read at a glance. One line each: `value \| what it is`, for example `6 \| attributes` or `about 100 \| a strong score`. Keep the value to a few characters, and take every fact from the concept's own text |
 | `== board` | Optional. Shown at the top of the chapter as one row per thing, with a picture and a four-part bar. One line each: `picture \| name \| in the game (yes/no) \| shape \| texture \| movement \| passed as a whole (yes/no) \| note`. Shape, texture and movement are each `yes` (the developer passed it), `look` (a fix waits for the developer's look) or `work` (being worked on). Leave the note off rather than ending a line with a bar |
 
-Chapters with grouped browsing use `== routes` in the chapter file. Each line holds a group title, a short description and space-separated concept IDs, separated by pipes. A borrowed entry uses its chapter prefix, such as `combat-frontier-camps`. Ungrouped entries appear under “More to explore”.
+Every chapter groups its entries into topics with `== routes` in the chapter file. Each line holds a group title, a short description and space-separated concept IDs, separated by pipes. A borrowed entry uses its chapter prefix, such as `combat-frontier-camps`. Ungrouped entries appear under “More to explore”. A chapter with no routes yet lists its entries in one open group.
 
 An optional `== opening` in a chapter file uses Markdown. Each level-two heading starts one entry point. Links can go to a concept, its detailed rules (`#concept-id--numbers`), or a route (`#route-` followed by the slug of its title). Armour and Interface also use `== demo` with three ordered rows of `label | description` for their illustrated states.
 
@@ -60,6 +60,17 @@ Chapter illustrations come from `theme/assets/chapters/<system-id>.jpg`. The con
 Links between concepts: `[[system/concept]]` or `[[system/concept|other words]]`. **checked**: the target must exist.
 
 Find uses a shared `docs/search-index.js` generated by the build. It indexes concept titles and public summaries, atlas lands, the animal board and the public planner and animal map. It does not index design details or source files. The build’s `aliases` give a few common phrases direct targets. Atlas and animal links use IDs derived from the published names.
+
+## The front page: `content/site.txt`
+
+| Part | Meaning |
+|---|---|
+| `name:`, `tagline:` | The name and the line under it |
+| `== intro` | What the game is, in a short paragraph beside the landscape |
+| `== play` | What a player does. A plain line is the introduction. Every other line is `title \| system/concept \| sentence`. The build reads the concept's status: `ingame` and partly in the game go under “In the game today”, everything else under “Designed, not in the game yet”, each with the concept's own mark. The sentence says only what the chapter says. **checked**: the concept must exist |
+| `== next` | Up to three pictured ways into the chapters: `picture \| title \| sentence \| link words \| where \| caption`. The picture is a file under `theme/assets`; where is a page of the site or a link id from `sources.txt`; the caption is optional. **checked** |
+| `== update` | Optional. A short notice about the site itself, shown above the contents. Leave it out when there is nothing a new reader needs |
+| `== detail` | How to read the full detail; shown in the progress fold |
 
 ## The five status words
 

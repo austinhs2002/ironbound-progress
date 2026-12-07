@@ -387,7 +387,8 @@ def load_site():
     return {"name": one(head, "name", "Middlerealm"),
             "tagline": one(head, "tagline"),
             "never": load_never(),
-            "intro": sec.get("intro", ""), "update": sec.get("update", ""), "detail": sec.get("detail", "")}
+            "intro": sec.get("intro", ""), "update": sec.get("update", ""), "detail": sec.get("detail", ""),
+            "play": sec.get("play", ""), "next": sec.get("next", "")}
 
 
 def load_systems():
@@ -539,8 +540,8 @@ def sha(b):
 
 # ---------------------------------------------------------------- templates
 
-# The page is a ledger: a contents page, a chapter per system, and one entry per
-# concept with a status seal. Seals differ by shape as well as colour.
+# The site is a field manual: a front page, a chapter per system, and one entry
+# per concept with a status seal. Seals differ by shape as well as colour.
 
 # (mark, short label, what it means in the key)
 MARKS = []
@@ -696,8 +697,10 @@ def page(site, systems, title, body, here="", up="", switch=True, desc="", home=
         '<button type="button" class="find-toggle" aria-controls="finder" aria-expanded="false" hidden>Find</button>'
         '</div>%s</div>' % (up, "".join(nav), up, sw),
         '<main id="main">', "" if home else finder_html(up), body, "</main>",
-        '<footer><p>A view of the design, not the design itself: each system\'s own design file is the authority. '
-        'Numbers are working numbers until they are in the game. What is marked as in the game comes from the installed game\'s code, not from a play-test.</p></footer>',
+        '<footer><p>%s is a game in the making. These pages are a view of its design, not the design files '
+        'themselves; where the two differ, the design file wins. Numbers are working numbers until they are in the game. '
+        'What is marked as in the game comes from the installed game’s code, not from a play-test.</p></footer>'
+        % esc(site["name"]),
         "</div>", "</body>", "</html>", ""])
 
 
@@ -885,7 +888,9 @@ def build(check_only=False, review=False):
                 err("%s: '%s' shows machinery in the friend's view; say it plainly or move it to '== detail'"
                     % (where, m.group(0)))
 
-    friend_check("site.txt intro", " ".join(site[key] for key in ("intro", "tagline", "update")))
+    friend_check("site.txt", " ".join([site["intro"], site["tagline"], site["update"]]
+                                      + [" ".join(r[::2]) for r in split_rows(site["play"])]
+                                      + [" ".join(r[1:4] + r[5:]) for r in split_rows(site["next"])]))
     for s in systems:
         friend_check(rel(s["file"]), " ".join([s["title"], s["line"], s["summary"], s["opening"], s["demo"]]))
         for c in s["concepts"]:
@@ -1021,9 +1026,9 @@ def build(check_only=False, review=False):
             for key in set(re.findall(r"\[\[peoples/([a-z0-9-]+)(?=\||\])", row[4])):
                 lands_by_people.setdefault(key, []).append(row[0])
 
-    def entry_html(c, key, borrowed=False, grouped=False):
-        """One line of the ledger. Closed: seal, name, first sentence. A tap
-        opens the rest; the numbers have their own tap. Full detail opens all."""
+    def entry_html(c, key, borrowed=False):
+        """One entry. Closed: name and status. A tap opens the rest; the
+        design details have their own tap. Full detail opens all."""
         mark = mark_of(c)
         paras = [p for p in re.split(r"\n\s*\n", c["summary"].strip()) if p.strip()]
         first = " ".join(x.strip() for x in paras[0].split("\n"))
@@ -1032,12 +1037,10 @@ def build(check_only=False, review=False):
         o = open_rows(c)
         h = ['<section class="entry%s" id="%s">' % (" borrowed" if borrowed else "", key),
              '<input type="checkbox" class="morecb" id="more-%s" aria-label="Open: %s">' % (key, esc(c["title"])),
-             '<div class="row">%s<div class="etext"><h2><label for="more-%s">%s</label></h2>'
+             '<div class="row"><div class="etext"><h2><label for="more-%s">%s</label></h2>'
              '<p class="estatus"><span class="chip m-%s">%s%s</span>%s</p>'
              '<p class="eline">%s%s</p></div><span class="chev" aria-hidden="true"></span></div>'
-             % ('<span class="eicon" aria-hidden="true">%s</span>' % esc(c["icon"]) if c["icon"]
-                else '<span class="eicon">%s</span>' % seal(mark, 22),
-                key, esc(c["title"]), mark, seal(mark, 13), MARK_LABEL[mark],
+             % (key, esc(c["title"]), mark, seal(mark, 13), MARK_LABEL[mark],
                 '<span class="opencount">%d still open</span>' % len(o) if o and not borrowed else "",
                 inline(lead), ' <span class="rest">%s</span>' % inline(tail) if tail else ""),
              '<div class="body">']
@@ -1058,11 +1061,8 @@ def build(check_only=False, review=False):
             att = attached_html(c)
             if att:
                 h.append('<p class="attach">%s</p>' % att)
-            if grouped:
-                h.append('<details class="numbers world-more" id="%s--numbers"><summary>Design details</summary>%s</details>'
-                         % (key, numbers_html(c)))
-            else:
-                h.append('<div class="numbers" id="%s--numbers">%s</div>' % (key, numbers_html(c)))
+            h.append('<details class="numbers world-more" id="%s--numbers"><summary>Design details</summary>%s</details>'
+                     % (key, numbers_html(c)))
         h.append("</div></section>")
         return "\n".join(h)
 
@@ -1125,7 +1125,7 @@ def build(check_only=False, review=False):
     def route_html(title, description, entries):
         return ('<details class="world-route" id="route-%s"><summary><strong>%s</strong><span>%s</span></summary>'
                 '<div class="route-entries">%s</div></details>' %
-                (slug(title), esc(title), esc(description), "".join(entry_html(c, key, borrowed, grouped=True)
+                (slug(title), esc(title), esc(description), "".join(entry_html(c, key, borrowed)
                                                        for key, c, borrowed in entries)))
 
     def grouped_chapter(s, borrowed):
@@ -1141,9 +1141,8 @@ def build(check_only=False, review=False):
             entries[key] = (key, c, True)
         heading = "Explore the world" if s["id"] == "world" else "Browse topics"
         parts.append('<section class="world-guides" id="chapter-concepts"><h2>%s</h2>' % heading)
-        for line in s["routes"].splitlines():
-            if not line.strip():
-                continue
+        routes = [line for line in s["routes"].splitlines() if line.strip()]
+        for line in routes:
             row = Md.cells(line)
             if len(row) != 3:
                 err("%s: a route needs a title, description and concept IDs" % rel(s["file"]))
@@ -1156,8 +1155,12 @@ def build(check_only=False, review=False):
                 else:
                     group.append(entries.pop(key))
             parts.append(route_html(title, description, group))
-        if entries:
+        if entries and routes:
             parts.append(route_html("More to explore", "", entries.values()))
+        elif entries:
+            # A chapter with no routes yet lists its entries in one open group.
+            parts.append('<div class="route-entries">%s</div>' % "".join(
+                entry_html(c, key, is_borrowed) for key, c, is_borrowed in entries.values()))
         parts.append("</section>")
         return "\n".join(parts)
 
@@ -1255,7 +1258,7 @@ def build(check_only=False, review=False):
         return "; ".join(out)
 
     all_open = []
-    for number, s in enumerate(systems, 1):
+    for s in systems:
         borrowed = [c for t in systems for c in t["concepts"] if s["id"] in c["also_in"]]
         s["borrowed"] = borrowed
         if s["id"] == "world":
@@ -1265,16 +1268,11 @@ def build(check_only=False, review=False):
                  (esc(s["title"]), Md().inline(s["line"]))]
         else:
             plate = chapter_plate(s)
-            art = '<img class="chapter-plate" src="%s" width="260" height="160" alt="">' % plate if plate else ""
-            if s["opening"] or s["demo"]:
-                if s["demo"] or s["id"] == "creatures":
-                    art = ""
-                b = ['<article class="book feature-book"><header class="feature-head"><div><h1>%s</h1>'
-                     '<p>%s</p></div>%s</header>' % (esc(s["title"]), Md().inline(s["line"]), art)]
-            else:
-                b = ['<article class="book"><header class="chaphead%s"><div><p class="chapno">Chapter %s</p>'
-                     '<h1>%s</h1></div><p class="chapline">%s</p>%s</header>'
-                     % (" illustrated" if plate else "", roman(number), esc(s["title"]), Md().inline(s["line"]), art)]
+            # A chapter that opens on its own demo or on the animal board leaves the plate out.
+            art = ('<img class="chapter-plate" src="%s" width="260" height="160" alt="">' % plate
+                   if plate and not s["demo"] and s["id"] != "creatures" else "")
+            b = ['<article class="book feature-book"><header class="feature-head"><div><h1>%s</h1>'
+                 '<p>%s</p></div>%s</header>' % (esc(s["title"]), Md().inline(s["line"]), art)]
         chapter_notes = []
         if s["concepts"] or s["summary"] or s["detail"] or s["home"]:
             chapter_notes.append('<details class="chapter-notes"><summary>Chapter notes and progress</summary>')
@@ -1288,52 +1286,99 @@ def build(check_only=False, review=False):
             if s["home"]:
                 chapter_notes.append('<p class="meta">Design file: %s.</p>' % home_html(s))
             chapter_notes.append('</details>')
-        guide = bool(s["routes"])
+        # What a reader can do comes first; the progress board follows it.
+        if s["opening"] or s["demo"]:
+            b.append(chapter_opening(s))
         boards = [c for c in s["concepts"] if c["board"]]
-        if guide and boards:
-            anchor = "creature-guides" if s["id"] == "creatures" else "chapter-concepts"
-            b.append('<a class="skip-board" href="#%s">Skip to habitats and guides</a>' % anchor)
+        if boards:
+            b.append('<a class="skip-board" href="#chapter-concepts">Skip to topics</a>')
             for c in boards:
                 b.append('<details class="board-drawer" open><summary>Animal art progress</summary>%s</details>'
                          % board_html(c))
-        if s["opening"] or s["demo"]:
-            b.append(chapter_opening(s))
-        if not guide:
-            b.extend(chapter_notes)
         if s["attached"] and not (s["opening"] and s["id"] in ("peoples", "creatures")):
             b.append('<p class="attach">%s</p>' % attached_html(s))
         if not s["filled"]:
             b.append('<p class="stub">Not yet written. The design exists; this chapter has not been written from it yet.</p>')
-        if guide:
+        if s["concepts"] or borrowed:
             b.append(grouped_chapter(s, borrowed))
-            b.extend(chapter_notes)
-        else:
-            if boards:
-                b.append('<a class="skip-board" href="#chapter-concepts">Jump to concepts</a>')
-            for c in boards:
-                b.append(board_html(c))
-            if s["concepts"] or borrowed:
-                b.append('<div class="reading" id="chapter-concepts">')
-                links = [(c["id"], c["title"]) for c in s["concepts"]]
-                links.extend((c["system"]["id"] + "-" + c["id"], c["title"]) for c in borrowed)
-                b.append('<details class="onpage"><summary>In this chapter</summary>'
-                         '<nav aria-label="In this chapter"><ol>%s</ol></nav></details>'
-                         % "".join('<li><a href="#%s">%s</a></li>' % (key, esc(title)) for key, title in links))
-                b.append('<div class="concepts">')
-            if s["concepts"]:
-                b.append('<div class="entries">%s</div>' % "\n".join(entry_html(c, c["id"]) for c in s["concepts"]))
-            if borrowed:
-                b.append('<h2 class="divider">Kept under other chapters</h2><div class="entries">%s</div>'
-                         % "\n".join(entry_html(c, c["system"]["id"] + "-" + c["id"], borrowed=True) for c in borrowed))
-            if s["concepts"] or borrowed:
-                b.append('</div></div>')
+        b.extend(chapter_notes)
         b.append('<p class="turn"><a href="index.html">Back to the contents</a></p></article>')
         for c in s["concepts"]:
             for r in open_rows(c):
                 all_open.append((s, c, r))
         files[s["id"] + ".html"] = page(site, systems, s["title"], "\n".join(b), here=s["id"], desc=s["line"])
 
-    # --- front page: the contents
+    # --- front page: what the game is, what a player does, where to go next
+    def play_html():
+        """'== play' in site.txt. Each line names a concept, and the concept's own
+        status decides whether the line sits under today's game or the design."""
+        inline = Md(wikilink=wikilink).inline
+        intro, today, planned = [], [], []
+        for raw in site["play"].splitlines():
+            raw = raw.strip()
+            if not raw or raw.startswith("#"):
+                continue
+            if " | " not in raw:
+                intro.append(raw)
+                continue
+            row = [x.strip() for x in raw.split(" | ")]
+            key = tuple(row[1].split("/")) if len(row) == 3 else ()
+            if key not in cmap:
+                err("site.txt: a '== play' line is 'title | system/concept | sentence': %s" % raw)
+                continue
+            mark = mark_of(cmap[key])
+            item = ('<li><a href="%s.html#%s"><span class="play-title">%s</span><span class="play-line">%s</span>'
+                    '<span class="chip m-%s">%s%s</span></a></li>'
+                    % (key[0], key[1], esc(row[0]), inline(row[2]), mark, seal(mark, 13), MARK_LABEL[mark]))
+            (today if mark in ("ingame", "partly") else planned).append(item)
+        if not today and not planned:
+            return ""
+        out = ['<section class="home-play" aria-labelledby="home-play-title"><h2 id="home-play-title">What you’ll do</h2>']
+        if intro:
+            out.append('<p class="play-intro">%s</p>' % inline(" ".join(intro)))
+        for label, items in (("In the game today", today), ("Designed, not in the game yet", planned)):
+            if items:
+                out.append('<h3 class="play-group">%s</h3><ul class="play-list">%s</ul>' % (label, "".join(items)))
+        out.append("</section>")
+        return "".join(out)
+
+    def next_rows():
+        return [row for row in split_rows(site["next"])]
+
+    def next_html():
+        """'== next' in site.txt: a few pictured ways into the chapters."""
+        inline = Md(wikilink=wikilink).inline
+        pages = {x["id"] + ".html" for x in systems} | {"open.html"}
+        cards = []
+        for row in next_rows():
+            if len(row) not in (5, 6):
+                err("site.txt: a '== next' line is 'picture | title | sentence | link words | where': %s" % " | ".join(row))
+                continue
+            picture, title, text, label, where = row[:5]
+            name = "assets/" + picture
+            if name not in files:
+                path = theme / name
+                if not re.fullmatch(r"[\w/-]+\.(?:jpg|png)", picture) or not path.is_file():
+                    err("site.txt: '== next' picture '%s' is not a file under theme/assets" % picture)
+                    continue
+                files[name] = path.read_bytes()
+            href = where
+            if where in sources and sources[where].get("href"):
+                href = sources[where]["href"]
+            elif where.partition("#")[0] not in pages or not re.fullmatch(r"[\w-]+\.html(#[\w-]+)?", where):
+                err("site.txt: '== next' leads to '%s', which is not a page of the site or a link in the source list" % where)
+                continue
+            caption = '<figcaption>%s</figcaption>' % inline(row[5]) if len(row) == 6 else ""
+            cards.append('<li><a href="%s"><figure><img class="%s" src="%s" alt="" loading="lazy">%s</figure>'
+                         '<span class="next-copy"><span class="next-title">%s</span><span class="next-line">%s</span>'
+                         '<span class="next-link">%s <span aria-hidden="true">→</span></span></span></a></li>'
+                         % (esc(href), "next-plate" if picture.startswith("chapters/") else "next-photo", name, caption,
+                            esc(title), inline(text), esc(label)))
+        if not cards:
+            return ""
+        return ('<section class="home-next" aria-labelledby="home-next-title"><h2 id="home-next-title">Where to go next</h2>'
+                '<ul>%s</ul></section>' % "".join(cards))
+
     allc = [c for s in systems for c in s["concepts"]]
     b = ['<header class="home-hero"><div class="home-lead"><h1>%s</h1>'
          '<p class="home-tagline">%s</p><div class="lede">%s</div></div>'
@@ -1346,12 +1391,8 @@ def build(check_only=False, review=False):
          '<a href="world.html#the-lands">Explore the world atlas</a></div></header>'
          % (esc(site["name"]), esc(site["tagline"]), md(site["intro"]))]
     b.append('<div class="book">')
-    b.append('<section class="home-wildlife" aria-labelledby="home-wildlife-title">'
-             '<figure><img src="assets/home-rabbit.jpg" alt="Close-up of Middlerealm’s rabbit model" '
-             'width="640" height="440" loading="lazy"><figcaption>Rabbit &middot; Model preview</figcaption></figure>'
-             '<div><h2 id="home-wildlife-title">Wildlife in Middlerealm</h2>'
-             '<p>Meet the animals around River Yard and see what lives in the lands beyond.</p>'
-             '<a href="creatures.html">Browse creatures <span aria-hidden="true">→</span></a></div></section>')
+    b.append(play_html())
+    b.append(next_html())
     b.append(finder_html(inline=True))
     # Use public summaries for discovery and give a few common questions direct answers.
     aliases = {
@@ -1396,11 +1437,11 @@ def build(check_only=False, review=False):
                  '<span class="toc-copy"><span class="ttl">%s</span>%s<span class="toc-line">%s</span></span></a></li>'
                  % (s["id"], roman(number), thumb, esc(s["title"]), unwritten, esc(plain(s["line"]))))
     b.append("</ol>")
-    b.append('<details class="fold key dense"><summary>What the marks mean</summary><dl class="legend">')
+    d = ['<details class="chapter-notes home-progress" id="progress"><summary>How far along the design is</summary>',
+         '<h3 class="sec">What the marks mean</h3><dl class="legend">']
     for k, _, what in MARKS:
-        b.append('<div><dt>%s%s</dt><dd>%s</dd></div>' % (seal(k, 18), KEY_LABEL[k], esc(what)))
-    b.append("</dl></details></div>")
-    d = ['<h2 class="sec">The whole design in numbers</h2>']
+        d.append('<div><dt>%s%s</dt><dd>%s</dd></div>' % (seal(k, 18), KEY_LABEL[k], esc(what)))
+    d.append('</dl><h3 class="sec">The whole design in numbers</h3>')
     d.append('<div class="tablewrap"><table><thead><tr><th>System</th>%s<th class="r">Open questions</th></tr></thead><tbody>'
              % "".join('<th class="r">%s</th>' % STATUS_LABEL[k] for k in STATUS_ORDER))
     for s in [x for x in systems if x["filled"]]:
@@ -1411,7 +1452,7 @@ def build(check_only=False, review=False):
     d.append("</tbody></table></div>")
     d.append('<p><a href="open.html">All %d open questions</a></p>' % len(all_open))
     if recent:
-        d.append('<h2 class="sec">Recent design decisions</h2><ul class="recent">')
+        d.append('<h3 class="sec">Recent design decisions</h3><ul class="recent">')
         for c in recent:
             d.append('<li><span class="when">%s</span> %s <a href="%s.html#%s">%s</a> <span class="in">%s</span></li>' % (
                 nice_date(c["updated"]), seal(mark_of(c), 14, KEY_LABEL[mark_of(c)]), c["system"]["id"], c["id"],
@@ -1419,13 +1460,15 @@ def build(check_only=False, review=False):
         d.append("</ul>")
     if site["detail"]:
         d.append(md(site["detail"]))
-    b.append('<div class="dense frontdense">%s</div>' % "\n".join(d))
-    files["index.html"] = page(site, systems, site["name"], "\n".join(b), home=True)
+    d.append("</details>")
+    b.append("\n".join(d))
+    b.append("</div>")
+    files["index.html"] = page(site, systems, site["name"], "\n".join(b), home=True, switch=False)
 
     # --- open questions
-    b = ['<article class="book"><header class="chaphead"><h1>Open questions</h1>'
-         '<p class="chapline">Everything still waiting on a decision, in one place. Each one links back to where it sits.</p>'
-         "</header>"]
+    b = ['<article class="book feature-book"><header class="feature-head"><div><h1>Open questions</h1>'
+         '<p>Everything still waiting on a decision, in one place. Each one links back to where it sits.</p>'
+         "</div></header>"]
     last = None
     for s, c, r in all_open:
         if s is not last:

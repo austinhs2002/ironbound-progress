@@ -2,7 +2,7 @@
 
 The ideas and concepts of Middlerealm, system by system, as a small static website.
 
-- **Read it:** open `docs/index.html`. Each page has two views, Overview and Full detail, on a switch at the top.
+- **Read it:** open `docs/index.html`. Each chapter has two views, Overview and Full detail, on a switch at the top.
 - **Change it:** content is small text files under `content/`; `python build.py` writes `docs/`. Nobody edits `docs/` by hand.
 - **How it is organised:** `SCHEMA.md`.
 

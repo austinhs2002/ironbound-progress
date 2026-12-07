@@ -12,7 +12,7 @@ function updateReadingView() {
 }
 if (full) {
   try {
-    full.checked = localStorage.getItem("ib-full") === "1";
+    full.checked = localStorage.getItem("middlerealm-full") === "1";
   } catch { /* Storage is optional for local files. */ }
   if (notes && full.checked) notes.open = true;
   updateReadingView();
@@ -20,16 +20,9 @@ if (full) {
     if (notes) notes.open = full.checked;
     updateReadingView();
     try {
-      localStorage.setItem("ib-full", full.checked ? "1" : "0");
+      localStorage.setItem("middlerealm-full", full.checked ? "1" : "0");
     } catch { /* The current page still responds. */ }
   });
-}
-
-const index = document.querySelector(".onpage");
-if (index) {
-  const wide = matchMedia("(min-width: 980px)");
-  index.open = wide.matches;
-  wide.addEventListener("change", event => { index.open = event.matches; });
 }
 
 function revealTarget() {
@@ -46,7 +39,6 @@ function revealTarget() {
   if (!target) return;
   const entry = target.closest(".entry");
   if (entry) entry.querySelector(".morecb").checked = true;
-  if (full && target.closest(".dense")) full.checked = true;
   if (target.matches(".brow[hidden]")) {
     const filters = target.closest(".board").querySelector(".board-filters");
     for (const input of filters.querySelectorAll("input:checked")) {

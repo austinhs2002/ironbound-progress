@@ -9,3 +9,7 @@ These are the people of the world that no player controls. Today they stand at t
 
 == detail
 The research paper on talking characters is a proposal. Rules about food and the tavern, banks and animals live with their own subjects.
+
+== routes
+Villagers and guards | See who works in the village and who keeps watch at a frontier camp. | people-at-work fixed-stats combat-frontier-camps
+Talking characters | Read the proposal for conversations and what people may one day offer you. | talking talk-window leads-and-access
