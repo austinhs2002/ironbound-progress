@@ -13,9 +13,12 @@
     --idea:#babbb3; --proposed:#d9b583; --decided:#adc9e0; --partly:#ceb5da; --building:#f39c86; --ingame:#afcbab;
   }
 :root[data-theme="dark"] :is(.portrait,.chapter-plate,.toc-plate,.next-plate){filter:invert(1);mix-blend-mode:screen}
-:root[data-theme="dark"] .portrait:is([src$="/bear-black.jpg"],[src$="/bear-polar.jpg"],[src$="/zebra.jpg"],[src$="/lion.jpg"],[src$="/lioness.jpg"]){
-  filter:sepia(.22) brightness(.94);mix-blend-mode:normal;background:white;border-radius:2px;padding:3px
-}
+/* Creature portraits come twice: the engraving on paper for light pages, and the same engraving
+   with its paper cut away for dark pages, where it keeps its true tones and gets a pale rim. */
+.dark-only{display:none}
+:root[data-theme="dark"] .light-only{display:none}
+:root[data-theme="dark"] .dark-only{display:block}
+:root[data-theme="dark"] .portrait.dark-only{mix-blend-mode:normal;filter:drop-shadow(0 0 1px rgba(238,233,219,.6)) drop-shadow(0 0 5px rgba(238,233,219,.16))}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans)}

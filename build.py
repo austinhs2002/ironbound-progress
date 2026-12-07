@@ -742,6 +742,16 @@ def build(check_only=False, review=False):
             files[name] = path.read_bytes()
         return name
 
+    def dark_portrait(subject):
+        # The same engraving with its paper cut away (local/cutout.ps1), shown in dark mode in its true tones.
+        name = "assets/animals-dark/%s.png" % slug(subject)
+        if name not in files:
+            path = theme / name
+            if not path.is_file():
+                return ""
+            files[name] = path.read_bytes()
+        return name
+
     def chapter_plate(system):
         if system["id"] == "creatures":
             return "assets/giant-beetle.png"
@@ -972,7 +982,10 @@ def build(check_only=False, review=False):
                              '<small>%s</small><i class="seg s-%s"></i><span class="state">%s</span></span>'
                              % (stage, words[state], stage, words[state], stage, state, words[state]))
             portrait = illustration("animals", name) or "assets/" + slug(name) + ".png"
-            picture = ('<img class="portrait" src="%s" alt="" loading="lazy" width="144" height="94">' % portrait
+            dark = dark_portrait(name)
+            picture = ('<img class="portrait%s" src="%s" alt="" loading="lazy" width="144" height="94">'
+                       % (" light-only" if dark else "", portrait)
+                       + ('<img class="portrait dark-only" src="%s" alt="" loading="lazy" width="144" height="94">' % dark if dark else "")
                        if portrait in files else '<span class="bicon" aria-hidden="true">%s</span>' % esc(icon))
             note = Md(wikilink=wikilink).inline(r[7]) if len(r) > 7 else ""
             rows.append('<li class="brow" id="%s" data-game="%d" data-review="%d"><div class="animal">%s<div><h3>%s</h3>'
