@@ -3,7 +3,7 @@ icon: 🐎
 status: decided
 note: partly in the game: riding horses and donkeys; the newer speeds and other mounts are not in
 order: 90
-updated: 2026-12-02
+updated: 2026-12-09
 authority: creatures > 5. Mounts
 authority: creatures-decisions > Creatures and animals
 
@@ -43,13 +43,13 @@ about 7 | metres a second for a player sprinting on foot
 | Elephant | 1.2 | 2.9 | 0.8 |
 | Barghest | 1.6 | 7.8 | 0.8 |
 
-The lioness's riding speeds are still to be chosen.
+The lioness's riding speeds were settled on Dec 2 (0.67 m/s walk, 2.98 m/s run, 0.67 m/s backing up), and the remaining mounts' working riding speeds were accepted on Dec 8.
 
-For comparison, a player on foot sprints at about 7. Other animals take their real speed scaled to the horse's, with anything far faster than the horse held back.
+For comparison, a player on foot sprints at about 7. Other animals take their real speed scaled to the horse's, with no speed cap against the horse.
 
-**Mounts** (decided Nov 18, with later changes): horse, donkey, zebra, camel, giraffe, elephant, hippo, rhino, bison, aurochs, the bears, tiger, lion and the other big cats, doe, stag, giant beetle, the sauropelta and Skullram dinosaurs, ostrich, giant sloth, crocodile, barghest, griffon, pegasus, dragon, tyrannosaur, elephant seal, komodo and velociraptor (both scaled up), the giant pangolin, and the oryx and wild boar (added Nov 29). The komodo's riding waits for its larger size.
+**Mounts** (decided Nov 18, with later changes): horse, donkey, zebra, camel, giraffe, elephant, hippo, rhino, bison, aurochs, the bears, tiger, lion and the other big cats, doe, stag, farm pig (added Dec 9), the sauropelta and Skullram dinosaurs, ostrich, giant sloth, crocodile, barghest, griffon, pegasus, dragon, tyrannosaur, elephant seal, komodo (scaled up about 2x to about 6.1 m on Dec 9, with a riding set and tired idle), velociraptor (scaled up), the giant pangolin, and the oryx and wild boar (added Nov 29).
 
-**Not mounts:** rabbit, fox, crow and other small animals, giant cricket, wolf, hyena, the jumping spider, pig, panda, gorilla, mantis and centaur.
+**Not mounts:** rabbit, fox, crow and other small animals, giant beetle (removed from mounts Dec 9; stays tamable), giant cricket, wolf, hyena, the jumping spider, panda, gorilla, mantis and centaur.
 
 **Bare** (decided Nov 30): a mount is ridden bare, with no invented saddles or pads. Only the horse comes with armour and saddles.
 
@@ -65,6 +65,10 @@ Nov 10, 2026 | "We really just mean put armor on it, put armor on yourself, and 
 Nov 18, 2026 | "A ridden nothing attacks, for now. We may step the game above Mortal Online 2 and provide for a ridden attack." | on mounted attacks
 Nov 30, 2026 | "At the basis, a animal mounted is mounted so bare." | on saddles and gear
 Nov 30, 2026 | "Yes, real size" | asked "Doe and stag as mounts: keep them real size, for light riders only?"
+Dec 9, 2026 | "We can backtrack on trying to make the beetle a mount. We can just not do that, and make the change that it is not a mount." | on removing the giant beetle from the mount list
+Dec 9, 2026 | "The pig should be a mount." | on making the farm pig a mount
+Dec 9, 2026 | "Let's remove that line 'nothing is faster than a horse' Tiger being 16 is fine. So archive that statement." | on removing the riding speed cap against the horse
+Dec 9, 2026 | "yeah let's do it it's a fantasy game, Let's scale that komodo up by that factor" | on scaling the komodo up about 2x for riding
 
 == open
 How far a whistle carries | Not yet decided
@@ -74,3 +78,4 @@ Which load limit and speeds the doe and stag get | To come with the riding work
 == history
 - The first planning speeds were 10 m/s travel and 16 m/s sprint (said as "10 travel, 16 sprint"). On Nov 30 the sprint came down to 13 to 14.
 - The canter was 3.0 m/s, then set to be about 5.0 on Nov 24, then about 6.0 on Nov 30.
+- Dec 9: the giant beetle was removed from the mount list (it stays tamable), the farm pig became a mount, the speed cap holding animals back against the horse was removed, and the komodo was scaled up about 2x (about 6.1 m) for riding.

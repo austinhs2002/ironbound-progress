@@ -3,32 +3,38 @@ icon: 🪽
 status: decided
 note: not in the game yet; a few points are leans, not firm rules
 order: 100
-updated: 2026-11-20
+updated: 2026-12-09
 authority: creatures > 3. Fantasy layer
+authority: creatures-decisions > Four answers from the standards review
 
 == summary
-The first flying mounts are the pegasus and the hippogriff, and with a rider they mostly leap and glide rather than truly fly. You can go a decent distance but never forever, you can't cast or shoot while airborne, and being shot down means a fall that usually kills. A few rare, larger creatures can fly freely within limits.
+The first flying mounts are the pegasus and the griffon, and with a rider they mostly leap and glide rather than truly fly. You can go a decent distance but never forever, you can't cast or shoot while airborne, and being shot down means a fall that usually kills. A few rare, larger creatures can fly freely within limits.
 
 == facts
 18 m/s | the pegasus's forward glide speed (as proposed)
 3 m/s | how fast it sinks while gliding (as proposed)
 
 == detail
-- **Anything around pegasus or hippogriff size** leaps and glides with a rider. Real large birds can't carry a person either, so gliding with a load is the baseline and free flight is the fantasy for the rare big ones.
+- **Anything around pegasus or griffon size** leaps and glides with a rider. Real large birds can't carry a person either, so gliding with a load is the baseline and free flight is the fantasy for the rare big ones.
 - **A flight bar** separate from stamina refills much more slowly, and flying drains stamina as well. This was said as "perhaps", so it is a strong lean.
 - Most can't fly very high.
 - **No casting and no bow** in the air: staying on takes all your attention. No fighting from the air.
 - **Shot down** means falling, with no safety net.
 - **Glide** (standing as proposed): 18 m/s forward and 3 m/s down for the pegasus.
-- **Where they live** (decided Nov 10): pegasi graze in herds on high mountain meadows, and hippogriffs nest in pairs on cliffs and hunt the valleys below. Reaching them is a climb, and they glide away if startled.
+- **Where they live** (decided Nov 10, corrected Dec 9): pegasi graze in herds on high mountain meadows, and griffons nest in pairs on cliffs and hunt the valleys below. Reaching them is a climb, and they glide away if startled.
 - The small tameable dragon-kin can be flown later; see [[creatures/wyvern-drake]].
 
-**The pegasus's look** (decided Nov 30): built on the whitest coat of the game's horse, with wings textured to match.
+**The pegasus's look** (decided Nov 30, refined Dec 9): built on the whitest coat of the game's horse (with its cream mane and tail, no whitening), and folded wings carried high along the flank and croup.
 
 == words
 Nov 10, 2026 | "Yes to recommended, but let's not make that the first flying mount. Let's do pegasus and hypogryph for that." | on the first flying mounts
 Nov 10, 2026 | "Most Long glides and hops, but some rare picks could fit the recommended option. Basically if it's around hypogryph or pegasus size, it's not really flying with you mounted. Perhaps even a separate bar from stamina that takes much longer to regenerate, and it also drains stamina. And most really can't fly very high. As long as you can't do no janky shit. like if you're on a flying mount, you can't be casting, or bowerying, You really have to be locked in to stay on it if you're using it in this way. If you get shot down, there's no coddling. You're probably dying from fall damage. Risky as hell, and not something you can spam and do combat from. You can fly a decent distance, but not forever." | on how flying works
+Dec 9, 2026 | "We have this already? It's the half bird half lion giant thing. Maybe I just one day said the wrong word and the animal is called something else, the gryffon." | on the griffon replacing "hippogriff" as the second first flying mount
 
 == open
 Which rare creatures truly fly | Not yet named
 The flight bar's size, and the height limit | Not yet set
+Whether the pegasus wears the horse's saddle or armour | Not yet decided
+
+== history
+- Dec 9: "hippogriff" in the earlier notes was corrected to the griffon.
